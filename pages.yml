@@ -11,7 +11,20 @@ content:
         fields:
           - { name: id, label: ID, type: string }
           - { name: slug, label: URL Slug, type: string }
-          - { name: category, label: Category, type: select, options: { values: [Self-Employed & Income, Appraisals & Rehab, First-Time Buyers & DPA, Underwriting & Credit, Real Estate Investing, High-Asset & Strategy, VA & FHA, Rates & Market, Homebuying] } }
+          - name: category
+            label: Category
+            type: select
+            options:
+              values:
+                - "Self-Employed & Income"
+                - "Appraisals & Rehab"
+                - "First-Time Buyers & DPA"
+                - "Underwriting & Credit"
+                - "Real Estate Investing"
+                - "High-Asset & Strategy"
+                - "VA & FHA"
+                - "Rates & Market"
+                - "Homebuying"
           - { name: title, label: Title, type: string }
           - { name: seoTitle, label: SEO Title, type: string }
           - { name: seoDesc, label: Meta Description, type: text }
