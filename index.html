@@ -3312,7 +3312,37 @@ ${notes}`);
       });
     }
 
-    function switchLoanTab(group, tabKey) {
+    const LOAN_TAB_TO_ROUTE = {
+      'guides:process': 'process',
+      'guides:partners': 'partners',
+      'guides:down-payment': 'loan-down-payment',
+      'guides:first-time-buyer': 'loan-first-time-buyer',
+      'standard:conventional': 'loan-conventional',
+      'standard:fha': 'loan-fha',
+      'standard:va': 'loan-va',
+      'standard:usda': 'loan-usda',
+      'standard:dpa': 'loan-dpa',
+      'nonqm:bank-statement': 'loan-bank-statement',
+      'nonqm:dscr': 'loan-dscr',
+      'nonqm:itin': 'loan-itin'
+    };
+
+    function syncRouteHash(route) {
+      try {
+        if (!route || route === 'home') {
+          if (location.hash) {
+            history.pushState(null, '', location.pathname + location.search);
+          }
+        } else {
+          const targetHash = '#' + route;
+          if (location.hash !== targetHash) {
+            history.pushState(null, '', targetHash);
+          }
+        }
+      } catch (e) {}
+    }
+
+    function switchLoanTab(group, tabKey, skipHash) {
       document.querySelectorAll(`[data-loan-panel="${group}"]`).forEach(p => {
         p.classList.toggle('hidden', p.id !== 'loanPanel-' + tabKey);
       });
@@ -3325,13 +3355,17 @@ ${notes}`);
         btn.classList.toggle('text-slate-700', !isActive);
         btn.classList.toggle('border-slate-300', !isActive);
       });
+      if (!skipHash) {
+        const route = LOAN_TAB_TO_ROUTE[`${group}:${tabKey}`];
+        if (route) syncRouteHash(route);
+      }
     }
 
-    function navigate(view) {
+    function navigate(view, skipHash) {
       const scrollToContact = (view === 'contact');
       const loanRoute = LOAN_ROUTE_MAP[view];
       const actualView = scrollToContact ? 'about' : (loanRoute ? loanRoute[0] : view);
-      if (loanRoute) switchLoanTab(loanRoute[1], loanRoute[2]);
+      if (loanRoute) switchLoanTab(loanRoute[1], loanRoute[2], true);
       document.querySelectorAll('.page-view').forEach(el => el.classList.add('hidden'));
       const target = document.getElementById('view-' + actualView);
       if (target) target.classList.remove('hidden');
@@ -3352,6 +3386,7 @@ ${notes}`);
       document.getElementById('seoMetaDesc').setAttribute('content', meta.desc);
       document.getElementById('seoOgTitle').setAttribute('content', meta.title);
       document.getElementById('seoOgDesc').setAttribute('content', meta.desc);
+      if (!skipHash) syncRouteHash(view);
       if (scrollToContact) {
         const cEl = document.getElementById('aboutContactAnchor');
         if (cEl) setTimeout(() => cEl.scrollIntoView({ behavior: 'smooth' }), 50);
@@ -3360,6 +3395,33 @@ ${notes}`);
       }
       updateMobileHeaderIdentity(actualView);
     }
+
+    function resolveHashRoute() {
+      const raw = (location.hash || '').replace(/^#/, '').trim();
+      if (!raw) {
+        navigate('home', true);
+        return;
+      }
+      if (raw === 'author') {
+        navigate('home', true);
+        openAuthorLogin();
+        return;
+      }
+      if (raw === 'dos-and-donts' || raw === 'docs-checklist' || /^phase-[1-7]$/.test(raw)) {
+        navigate('process', true);
+        setTimeout(() => {
+          const el = document.getElementById(raw);
+          if (el) el.scrollIntoView({ behavior: 'smooth' });
+        }, 80);
+        return;
+      }
+      if (raw === 'contact' || LOAN_ROUTE_MAP[raw] || document.getElementById('view-' + raw)) {
+        navigate(raw, true);
+        return;
+      }
+      navigate('home', true);
+    }
+    window.addEventListener('hashchange', resolveHashRoute);
 
     let activeView = 'home';
     function updateMobileHeaderIdentity(view) {
@@ -3800,10 +3862,11 @@ ${notes}`);
             <p class="mt-2 text-sm text-slate-600 leading-relaxed">${p.excerpt}</p>
           </div>
           <div class="mt-5">
-            <button onclick="openBlogModal('${p.id}')"
-                    class="inline-flex items-center justify-center px-4 py-2 rounded-xl bg-[#5C2D91] hover:bg-[#410161] text-white text-xs font-bold transition">
+            <a href="blog/${encodeURIComponent(p.slug || p.id)}/"
+               onclick="if(location.protocol==='file:'||location.protocol==='about:'||location.protocol==='blob:'||location.hostname==='localhost'||location.hostname==='127.0.0.1'){event.preventDefault();openBlogModal('${p.id}');}"
+               class="inline-flex items-center justify-center px-4 py-2 rounded-xl bg-[#5C2D91] hover:bg-[#410161] text-white text-xs font-bold transition">
               Read Article
-            </button>
+            </a>
           </div>
         </article>
       `).join('');
@@ -3825,7 +3888,9 @@ ${notes}`);
             <p class="mt-3 text-sm text-slate-600 leading-relaxed">${p.excerpt}</p>
           </div>
           <div class="mt-5 flex items-center justify-between pt-3 border-t border-slate-100">
-            <button onclick="openBlogModal('${p.id}')" class="text-sm font-bold text-[#0A192F] hover:text-[#5C2D91]">Read Article →</button>
+            <a href="blog/${encodeURIComponent(p.slug || p.id)}/"
+               onclick="if(location.protocol==='file:'||location.protocol==='about:'||location.protocol==='blob:'||location.hostname==='localhost'||location.hostname==='127.0.0.1'){event.preventDefault();openBlogModal('${p.id}');}"
+               class="text-sm font-bold text-[#0A192F] hover:text-[#5C2D91]">Read Article →</a>
             ${isAuthorLoggedIn ? `<div class="flex gap-2">
               <button onclick="editBlogPost('${p.id}')" class="text-xs font-semibold text-blue-700 hover:underline">Edit</button>
               <button onclick="deleteBlogPost('${p.id}')" class="text-xs font-semibold text-rose-600 hover:underline">Delete</button>
@@ -4309,9 +4374,8 @@ ${notes}`);
       loadBlogState();
       updateJsonLd();
       renderBlog('all');
-      navigate('home');
+      resolveHashRoute();
       mcCalculate();
-      if (location.hash === '#author') openAuthorLogin();
     })();
   </script>
 <script>
