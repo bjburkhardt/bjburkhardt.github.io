@@ -1,34 +1,35 @@
 content:
   - name: posts
     label: Blog Posts
-    type: file
-    path: posts.json
+    type: collection
+    path: posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, category, date]
+      default:
+        sort: date
+        order: desc
     fields:
-      - name: posts
-        label: Posts
-        type: object
-        list: true
-        fields:
-          - { name: id, label: ID, type: string }
-          - { name: slug, label: URL Slug, type: string }
-          - name: category
-            label: Category
-            type: select
-            options:
-              values:
-                - "Self-Employed & Income"
-                - "Appraisals & Rehab"
-                - "First-Time Buyers & DPA"
-                - "Underwriting & Credit"
-                - "Real Estate Investing"
-                - "High-Asset & Strategy"
-                - "VA & FHA"
-                - "Rates & Market"
-                - "Homebuying"
-          - { name: title, label: Title, type: string }
-          - { name: seoTitle, label: SEO Title, type: string }
-          - { name: seoDesc, label: Meta Description, type: text }
-          - { name: focusKw, label: Focus Keyword, type: string }
-          - { name: date, label: Publish Date, type: date }
-          - { name: excerpt, label: Excerpt, type: text }
-          - { name: body, label: Paragraphs, type: string, list: true }
+      - { name: title, label: Title, type: string, required: true }
+      - name: category
+        label: Category
+        type: select
+        required: true
+        options:
+          values:
+            - "Self-Employed & Income"
+            - "Appraisals & Rehab"
+            - "First-Time Buyers & DPA"
+            - "Underwriting & Credit"
+            - "Real Estate Investing"
+            - "High-Asset & Strategy"
+            - "VA & FHA"
+            - "Rates & Market"
+            - "Homebuying"
+      - { name: date, label: Publish Date, type: date, required: true }
+      - { name: slug, label: URL Slug, type: string }
+      - { name: excerpt, label: Short Excerpt, type: text }
+      - { name: body, label: Article Body, type: rich-text }
+      - { name: seoTitle, label: SEO Title (Optional), type: string }
+      - { name: seoDesc, label: Meta Description (Optional), type: text }
+      - { name: focusKw, label: Focus Keyword (Optional), type: string }

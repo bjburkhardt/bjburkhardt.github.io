@@ -3629,13 +3629,100 @@ ${notes}`);
     let isAuthorLoggedIn = false;
     let currentBlogCat = 'all';
 
+    function parseMarkdownPost(raw, fallbackId) {
+      const fmMatch = raw.match(/^---\s*\n([\s\S]*?)\n---\s*\n([\s\S]*)$/);
+      const meta = {};
+      let bodyText = raw;
+      if (fmMatch) {
+        bodyText = fmMatch[2];
+        fmMatch[1].split(/\r?\n/).forEach(line => {
+          const idx = line.indexOf(':');
+          if (idx > 0) {
+            const k = line.slice(0, idx).trim();
+            let v = line.slice(idx + 1).trim();
+            if ((v.startsWith('"') && v.endsWith('"')) || (v.startsWith("'") && v.endsWith("'"))) {
+              v = v.slice(1, -1).replace(/\\"/g, '"');
+            }
+            meta[k] = v;
+          }
+        });
+      }
+      const escHtml = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const inlineMd = s => escHtml(s)
+        .replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer" class="text-[#5C2D91] font-semibold underline">$1</a>')
+        .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+        .replace(/\*([^*]+)\*/g, '<em>$1</em>');
+      const blocks = bodyText.trim().split(/\n\s*\n/).filter(Boolean);
+      const bodyHtml = blocks.map(blk => {
+        const t = blk.trim();
+        if (t.startsWith('### ')) return `<h3 class="text-lg font-bold text-slate-900 pt-2">${inlineMd(t.slice(4))}</h3>`;
+        if (t.startsWith('## ')) return `<h2 class="text-xl font-extrabold text-slate-900 pt-3">${inlineMd(t.slice(3))}</h2>`;
+        if (t.startsWith('# ')) return `<h2 class="text-xl font-extrabold text-slate-900 pt-3">${inlineMd(t.slice(2))}</h2>`;
+        if (/^[-*]\s+/m.test(t)) {
+          const items = t.split(/\r?\n/).map(li => `<li>${inlineMd(li.replace(/^[-*]\s+/, ''))}</li>`).join('');
+          return `<ul class="list-disc pl-5 space-y-1">${items}</ul>`;
+        }
+        return `<p>${inlineMd(t.replace(/\r?\n/g, ' '))}</p>`;
+      }).join('');
+      const plainPars = blocks.map(b => b.replace(/[#*_`]/g, '').trim()).filter(Boolean);
+      return {
+        id: meta.slug || fallbackId,
+        slug: meta.slug || fallbackId,
+        category: meta.category || 'Homebuying',
+        title: meta.title || fallbackId,
+        seoTitle: meta.seoTitle || '',
+        seoDesc: meta.seoDesc || '',
+        focusKw: meta.focusKw || '',
+        date: meta.date || '2026-12-01',
+        excerpt: meta.excerpt || (plainPars[0] ? plainPars[0].slice(0, 160) + '...' : ''),
+        body: plainPars,
+        bodyHtml: bodyHtml
+      };
+    }
+
+    async function fetchMarkdownPosts() {
+      try {
+        const cacheKey = 'bb_md_posts_v1';
+        const cached = sessionStorage.getItem(cacheKey);
+        if (cached) {
+          const parsed = JSON.parse(cached);
+          if (parsed && parsed.ts && (Date.now() - parsed.ts < 300000) && Array.isArray(parsed.posts) && parsed.posts.length) {
+            blogPosts = parsed.posts;
+            updateJsonLd();
+            renderBlog(currentBlogCat);
+            return;
+          }
+        }
+        const res = await fetch('https://api.github.com/repos/bjburkhardt/bjburkhardt.github.io/contents/posts');
+        if (!res.ok) return;
+        const files = await res.json();
+        const mdFiles = Array.isArray(files) ? files.filter(f => f.name && f.name.endsWith('.md')) : [];
+        if (!mdFiles.length) return;
+        const loaded = await Promise.all(mdFiles.map(async f => {
+          const r = await fetch(f.download_url || ('posts/' + f.name));
+          if (!r.ok) return null;
+          const txt = await r.text();
+          return parseMarkdownPost(txt, f.name.replace(/\.md$/, ''));
+        }));
+        const clean = loaded.filter(Boolean).sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+        if (clean.length) {
+          blogPosts = clean;
+          try { sessionStorage.setItem(cacheKey, JSON.stringify({ ts: Date.now(), posts: clean })); } catch (e) {}
+          updateJsonLd();
+          renderBlog(currentBlogCat);
+        }
+      } catch (e) {}
+    }
+
     function loadBlogState() {
       try {
-        const saved = localStorage.getItem('bb_blog_posts');
-        blogPosts = saved ? JSON.parse(saved) : DEFAULT_POSTS.slice();
-      } catch (e) {
-        blogPosts = DEFAULT_POSTS.slice();
-      }
+        const saved = localStorage.getItem('bb_blog_posts_v1');
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (Array.isArray(parsed) && parsed.length) blogPosts = parsed;
+        }
+      } catch (e) {}
+      fetchMarkdownPosts();
     }
 
     function saveBlogState() {
@@ -3767,7 +3854,7 @@ ${notes}`);
       document.getElementById('bmCat').textContent = post.category;
       document.getElementById('bmTitle').textContent = post.title;
       document.getElementById('bmDate').textContent = post.date;
-      document.getElementById('bmBody').innerHTML = post.body.map(par => `<p>${par}</p>`).join('');
+      document.getElementById('bmBody').innerHTML = post.bodyHtml || post.body.map(par => `<p>${par}</p>`).join('');
       document.title = post.seoTitle || post.title;
       document.getElementById('seoMetaDesc').setAttribute('content', post.seoDesc || post.excerpt);
       document.getElementById('blogModal').classList.remove('hidden');
