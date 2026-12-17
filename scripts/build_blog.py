@@ -158,6 +158,13 @@ def render_post_page(post: dict[str, str], base_url: str) -> str:
   <meta property="og:title" content="{seo_title}">
   <meta property="og:description" content="{seo_desc}">
   <meta property="og:url" content="{canonical}">
+  <meta property="og:image" content="{base_url}/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="{base_url}/og-image.png">
+  <link rel="icon" type="image/png" href="{base_url}/favicon.png">
+  <link rel="apple-touch-icon" href="{base_url}/favicon.png">
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
   <style>
@@ -200,7 +207,7 @@ def render_post_page(post: dict[str, str], base_url: str) -> str:
       <div>
         <p class="text-xs uppercase tracking-wider text-[#A6CE39] font-bold mb-1">Have a Scenario Like This?</p>
         <h2 class="text-xl font-extrabold">Talk Through Your Numbers With Brandon</h2>
-        <p class="text-sm text-slate-300 mt-1">Serving Cedar Park, Austin, and all of Central Texas.</p>
+        <p class="text-sm text-slate-300 mt-1">Serving Austin, Leander, and all of Central Texas.</p>
       </div>
       <div class="flex flex-wrap gap-2.5 shrink-0">
         <a href="tel:5125853153" class="px-4 py-2.5 rounded-xl bg-white text-[#0A192F] text-sm font-bold hover:bg-slate-100">Call (512) 585-3153</a>
@@ -228,7 +235,7 @@ def main() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
 
     # Copy root static files into _site
-    for name in ["index.html", "robots.txt", "CNAME"]:
+    for name in ["index.html", "robots.txt", "CNAME", "og-image.png", "favicon.png"]:
         src = ROOT / name
         if src.exists():
             shutil.copy2(src, OUT_DIR / name)
