@@ -7,6 +7,7 @@ import json
 import os
 import re
 import shutil
+from urllib.parse import quote
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -131,6 +132,7 @@ def render_post_page(post: dict[str, str], base_url: str) -> str:
     seo_title = html.escape(post["seoTitle"])
     seo_desc = html.escape(post["seoDesc"])
     category = html.escape(post["category"])
+    category_url = f'../../?cat={quote(post["category"])}#blog'
     date = html.escape(post["date"])
     canonical = f'{base_url}/blog/{post["slug"]}/'
     ld_json = json.dumps(
@@ -194,7 +196,7 @@ def render_post_page(post: dict[str, str], base_url: str) -> str:
   <main class="flex-1 max-w-3xl w-full mx-auto px-4 py-10">
     <article class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-10">
       <div class="flex flex-wrap items-center gap-2 mb-4">
-        <span class="px-2.5 py-1 rounded-full bg-[#F3EDFC] text-[#5C2D91] text-xs font-bold">{category}</span>
+        <a href="{category_url}" class="px-2.5 py-1 rounded-full bg-[#F3EDFC] hover:bg-[#5C2D91] text-[#5C2D91] hover:text-white text-xs font-bold transition">{category}</a>
         <span class="text-xs text-slate-400 font-medium">{date}</span>
       </div>
       <h1 class="font-serif-display text-3xl sm:text-4xl font-extrabold text-[#0A192F] leading-tight mb-6">{title}</h1>
