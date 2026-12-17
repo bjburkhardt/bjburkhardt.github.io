@@ -3423,6 +3423,14 @@ ${notes}`);
         }, 80);
         return;
       }
+      if (raw === 'blog') {
+        navigate('blog', true);
+        try {
+          const catParam = new URLSearchParams(location.search).get('cat');
+          if (catParam) filterBlog(catParam);
+        } catch (e) {}
+        return;
+      }
       if (raw === 'contact' || LOAN_ROUTE_MAP[raw] || document.getElementById('view-' + raw)) {
         navigate(raw, true);
         return;
@@ -3855,29 +3863,50 @@ ${notes}`);
       if (el) el.textContent = JSON.stringify(schema);
     }
 
+    function openBlogPostUrl(slug, id) {
+      if (location.protocol === 'file:' || location.protocol === 'about:' || location.protocol === 'blob:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1') {
+        openBlogModal(id);
+      } else {
+        window.location.href = 'blog/' + encodeURIComponent(slug || id) + '/';
+      }
+    }
+
+    function openBlogByCategory(cat) {
+      navigate('blog');
+      filterBlog(cat);
+      const grid = document.getElementById('blogGrid');
+      if (grid) setTimeout(() => grid.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
+    }
+
     function renderHomeLatestPosts() {
       const homeGrid = document.getElementById('homeLatestBlogGrid');
       if (!homeGrid) return;
       const latest = blogPosts.slice(0, 3);
-      homeGrid.innerHTML = latest.map(p => `
-        <article class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col justify-between">
+      homeGrid.innerHTML = latest.map(p => {
+        const slugAttr = (p.slug || p.id).replace(/'/g, "\'");
+        const catAttr = (p.category || '').replace(/'/g, "\'");
+        return `
+        <article onclick="openBlogPostUrl('${slugAttr}', '${p.id}')"
+                 class="group cursor-pointer bg-white rounded-2xl p-6 border border-slate-200 hover:border-[#5C2D91] shadow-sm hover:shadow-md transition flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between gap-2">
-              <span class="text-xs font-bold uppercase tracking-wider text-[#5C2D91]">${p.category}</span>
-              <span class="text-[11px] text-slate-400">${p.date}</span>
+              <button type="button" onclick="event.stopPropagation(); openBlogByCategory('${catAttr}')"
+                      class="text-xs font-bold uppercase tracking-wider text-[#5C2D91] hover:underline text-left cursor-pointer"
+                      title="View all ${p.category} articles">${p.category}</button>
+              <span class="text-[11px] text-slate-400 shrink-0">${p.date}</span>
             </div>
-            <h3 class="mt-2 text-lg font-bold text-slate-900">${p.title}</h3>
+            <h3 class="mt-2 text-lg font-bold text-slate-900 group-hover:text-[#5C2D91] transition">${p.title}</h3>
             <p class="mt-2 text-sm text-slate-600 leading-relaxed">${p.excerpt}</p>
           </div>
           <div class="mt-5">
             <a href="blog/${encodeURIComponent(p.slug || p.id)}/"
-               onclick="if(location.protocol==='file:'||location.protocol==='about:'||location.protocol==='blob:'||location.hostname==='localhost'||location.hostname==='127.0.0.1'){event.preventDefault();openBlogModal('${p.id}');}"
-               class="inline-flex items-center justify-center px-4 py-2 rounded-xl bg-[#5C2D91] hover:bg-[#410161] text-white text-xs font-bold transition">
+               onclick="event.stopPropagation(); if(location.protocol==='file:'||location.protocol==='about:'||location.protocol==='blob:'||location.hostname==='localhost'||location.hostname==='127.0.0.1'){event.preventDefault();openBlogModal('${p.id}');}"
+               class="inline-flex items-center justify-center px-4 py-2 rounded-xl bg-[#5C2D91] group-hover:bg-[#410161] text-white text-xs font-bold transition">
               Read Article
             </a>
           </div>
-        </article>
-      `).join('');
+        </article>`;
+      }).join('');
     }
 
     function renderBlog(cat) {
@@ -3885,27 +3914,33 @@ ${notes}`);
       currentBlogCat = cat;
       const grid = document.getElementById('blogGrid');
       const items = cat === 'all' ? blogPosts : blogPosts.filter(p => p.category === cat);
-      grid.innerHTML = items.map(p => `
-        <article class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col justify-between">
+      grid.innerHTML = items.map(p => {
+        const slugAttr = (p.slug || p.id).replace(/'/g, "\'");
+        const catAttr = (p.category || '').replace(/'/g, "\'");
+        return `
+        <article onclick="openBlogPostUrl('${slugAttr}', '${p.id}')"
+                 class="group cursor-pointer bg-white rounded-2xl p-6 border border-slate-200 hover:border-[#5C2D91] shadow-sm hover:shadow-md transition flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between gap-2">
-              <span class="text-xs font-bold uppercase tracking-wider text-[#5C2D91]">${p.category}</span>
-              <span class="text-[11px] text-slate-400">${p.date}</span>
+              <button type="button" onclick="event.stopPropagation(); openBlogByCategory('${catAttr}')"
+                      class="text-xs font-bold uppercase tracking-wider text-[#5C2D91] hover:underline text-left cursor-pointer"
+                      title="View all ${p.category} articles">${p.category}</button>
+              <span class="text-[11px] text-slate-400 shrink-0">${p.date}</span>
             </div>
-            <h2 class="mt-2 text-lg font-bold text-slate-900">${p.title}</h2>
+            <h2 class="mt-2 text-lg font-bold text-slate-900 group-hover:text-[#5C2D91] transition">${p.title}</h2>
             <p class="mt-3 text-sm text-slate-600 leading-relaxed">${p.excerpt}</p>
           </div>
           <div class="mt-5 flex items-center justify-between pt-3 border-t border-slate-100">
             <a href="blog/${encodeURIComponent(p.slug || p.id)}/"
-               onclick="if(location.protocol==='file:'||location.protocol==='about:'||location.protocol==='blob:'||location.hostname==='localhost'||location.hostname==='127.0.0.1'){event.preventDefault();openBlogModal('${p.id}');}"
-               class="text-sm font-bold text-[#0A192F] hover:text-[#5C2D91]">Read Article →</a>
+               onclick="event.stopPropagation(); if(location.protocol==='file:'||location.protocol==='about:'||location.protocol==='blob:'||location.hostname==='localhost'||location.hostname==='127.0.0.1'){event.preventDefault();openBlogModal('${p.id}');}"
+               class="text-sm font-bold text-[#0A192F] group-hover:text-[#5C2D91] transition">Read Article →</a>
             ${isAuthorLoggedIn ? `<div class="flex gap-2">
-              <button onclick="editBlogPost('${p.id}')" class="text-xs font-semibold text-blue-700 hover:underline">Edit</button>
-              <button onclick="deleteBlogPost('${p.id}')" class="text-xs font-semibold text-rose-600 hover:underline">Delete</button>
+              <button type="button" onclick="event.stopPropagation(); editBlogPost('${p.id}')" class="text-xs font-semibold text-blue-700 hover:underline">Edit</button>
+              <button type="button" onclick="event.stopPropagation(); deleteBlogPost('${p.id}')" class="text-xs font-semibold text-rose-600 hover:underline">Delete</button>
             </div>` : ''}
           </div>
-        </article>
-      `).join('');
+        </article>`;
+      }).join('');
     }
 
     function filterBlog(cat) {
