@@ -3734,6 +3734,43 @@
         </div>
       </div>
     </section>
+    <!-- ==================== HIDDEN ADMIN VIEW (#admin) ==================== -->
+    <section id="view-admin" class="page-view hidden bg-slate-50 min-h-[calc(100vh-4rem)]">
+      <div class="bg-gradient-to-br from-[#0A192F] via-[#0F2342] to-[#410161] text-white py-10 sm:py-12 px-4 sm:px-6">
+        <div class="max-w-3xl mx-auto">
+          <span class="inline-block px-3 py-1 rounded-full bg-[#A6CE39]/15 text-[#A6CE39] text-xs font-bold mb-2">Internal Tools</span>
+          <h1 class="text-3xl font-extrabold">Admin Quick Links</h1>
+          <p class="mt-2 text-slate-200 text-sm">Shortcuts for managing content and recording videos. External dashboards require your login.</p>
+        </div>
+      </div>
+
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 py-8 sm:py-10 space-y-4">
+        <button type="button" onclick="navigate('teleprompter'); tpInitDraft();" class="w-full text-left bg-white rounded-2xl p-5 border border-slate-200 hover:border-[#5C2D91] shadow-sm transition flex items-center justify-between gap-4">
+          <div>
+            <h2 class="text-base font-extrabold text-[#0A192F]">Teleprompter</h2>
+            <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Open the built-in video script teleprompter tool.</p>
+          </div>
+          <span class="text-sm font-bold text-[#5C2D91] shrink-0">Open →</span>
+        </button>
+
+        <a href="https://github.com/login" target="_blank" rel="noopener noreferrer" class="block bg-white rounded-2xl p-5 border border-slate-200 hover:border-[#5C2D91] shadow-sm transition flex items-center justify-between gap-4">
+          <div>
+            <h2 class="text-base font-extrabold text-[#0A192F]">GitHub</h2>
+            <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Sign in to GitHub to upload site files and manage your repository.</p>
+          </div>
+          <span class="text-sm font-bold text-[#5C2D91] shrink-0">Log In ↗</span>
+        </a>
+
+        <a href="https://app.pagescms.org" target="_blank" rel="noopener noreferrer" class="block bg-white rounded-2xl p-5 border border-slate-200 hover:border-[#5C2D91] shadow-sm transition flex items-center justify-between gap-4">
+          <div>
+            <h2 class="text-base font-extrabold text-[#0A192F]">Pages CMS</h2>
+            <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Sign in to Pages CMS to write, edit, and publish blog posts.</p>
+          </div>
+          <span class="text-sm font-bold text-[#5C2D91] shrink-0">Log In ↗</span>
+        </a>
+      </div>
+    </section>
+
   </main>
 
   <!-- Blog Article Modal -->
@@ -3769,7 +3806,7 @@
           <p>NMLS: 917247</p>
           <p>1320 Arrow Point Dr., Suite 501 Office#8, Cedar Park, TX 78613</p>
           <p class="pt-1 text-slate-400 text-xs">
-            NMLS#174457 - <a href="https://www.nmlsconsumeraccess.org/" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#A6CE39]">NMLS Consumer Access</a> | ©2009-2026 loanDepot.com, LLC all rights reserved <button type="button" onclick="navigate('teleprompter'); tpInitDraft();" aria-label="Teleprompter" title="Teleprompter" class="ml-1 text-slate-600 hover:text-[#A6CE39] transition cursor-pointer">•</button>
+            NMLS#174457 - <a href="https://www.nmlsconsumeraccess.org/" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#A6CE39]">NMLS Consumer Access</a> | ©2009-2026 loanDepot.com, LLC all rights reserved <button type="button" onclick="navigate('admin')" aria-label="Admin" title="Admin" class="ml-1 text-slate-600 hover:text-[#A6CE39] transition cursor-pointer">•</button>
           </p>
           <div class="pt-2 inline-flex items-center justify-center sm:justify-start gap-2 text-slate-200 text-xs font-semibold">
             <svg class="w-6 h-6 shrink-0 text-white" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -4085,6 +4122,10 @@
       process: {
         title: 'The Complete Mortgage Loan Process | Brandon Burkhardt',
         desc: 'Step-by-step mortgage flowchart from pre-qualification and underwriting to closing day and post-close.'
+      },
+      admin: {
+        title: 'Admin | Brandon Burkhardt',
+        desc: 'Hidden quick-links page for site tools and logins.'
       },
       teleprompter: {
         title: 'Teleprompter | Brandon Burkhardt',
