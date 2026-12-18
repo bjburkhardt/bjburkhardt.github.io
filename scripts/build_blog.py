@@ -46,14 +46,64 @@ def slugify(text: str) -> str:
 
 def inline_md(text: str) -> str:
     escaped = html.escape(text)
+    placeholders: list[str] = []
+
+    def stash(html_snip: str) -> str:
+        idx = len(placeholders)
+        placeholders.append(html_snip)
+        return f"\x00PH{idx}\x00"
+
+    # Images: ![alt](src)
+    def repl_img(m: re.Match[str]) -> str:
+        alt = m.group(1).strip()
+        src = m.group(2).strip()
+        if not re.match(r"^(https?://|/|\.{1,2}/)", src):
+            return m.group(0)
+        alt_attr = html.escape(alt, quote=True)
+        src_attr = html.escape(src, quote=True)
+        cap = f'<figcaption class="mt-2 text-xs text-slate-500 text-center italic">{alt}</figcaption>' if alt else ""
+        return stash(
+            f'<figure class="my-6"><img src="{src_attr}" alt="{alt_attr}" loading="lazy" '
+            f'class="w-full rounded-2xl border border-slate-200 shadow-sm object-cover" />{cap}</figure>'
+        )
+
+    escaped = re.sub(r"!\[([^\]]*)\]\(([^)\s]+)\)", repl_img, escaped)
+
+    # Markdown links: [label](url) supporting http(s), /, #, mailto:, tel:
+    def repl_link(m: re.Match[str]) -> str:
+        label = m.group(1)
+        url = m.group(2).strip()
+        if not re.match(r"^(https?://|/|#|mailto:|tel:|\.{1,2}/)", url):
+            return m.group(0)
+        is_ext = bool(re.match(r"^https?://", url))
+        extra = ' target="_blank" rel="noopener noreferrer"' if is_ext else ""
+        return stash(
+            f'<a href="{url}"{extra} class="text-[#5C2D91] underline font-semibold hover:text-[#44206d] break-words">{label}</a>'
+        )
+
+    escaped = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", repl_link, escaped)
+
+    # Bare URLs: https://... or http://...
+    def repl_bare_url(m: re.Match[str]) -> str:
+        raw_url = m.group(1)
+        trailing = ""
+        while raw_url and raw_url[-1] in ".,;:!?)":
+            trailing = raw_url[-1] + trailing
+            raw_url = raw_url[:-1]
+        return stash(
+            f'<a href="{raw_url}" target="_blank" rel="noopener noreferrer" '
+            f'class="text-[#5C2D91] underline font-semibold hover:text-[#44206d] break-words">{raw_url}</a>'
+        ) + trailing
+
+    escaped = re.sub(r"(https?://[^\s<]+)", repl_bare_url, escaped)
+
+    # Inline formatting
     escaped = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", escaped)
     escaped = re.sub(r"\*(.+?)\*", r"<em>\1</em>", escaped)
     escaped = re.sub(r"`(.+?)`", r'<code class="bg-slate-100 px-1.5 py-0.5 rounded text-sm">\1</code>', escaped)
-    escaped = re.sub(
-        r"\[([^\]]+)\]\((https?://[^)]+)\)",
-        r'<a href="\2" target="_blank" rel="noopener" class="text-[#5C2D91] underline font-semibold hover:text-[#44206d]">\1</a>',
-        escaped,
-    )
+
+    for idx, val in enumerate(placeholders):
+        escaped = escaped.replace(f"\x00PH{idx}\x00", val)
     return escaped
 
 
@@ -115,6 +165,10 @@ def md_to_html(md: str) -> str:
                 in_ol = True
             item_text = re.sub(r"^\d+\.\s+", "", s)
             out.append(f"<li>{inline_md(item_text)}</li>")
+        elif re.match(r"^!\[[^\]]*\]\([^)\s]+\)$", s):
+            flush_para()
+            close_lists()
+            out.append(inline_md(s))
         elif s.startswith("> "):
             flush_para()
             close_lists()
@@ -135,6 +189,13 @@ def render_post_page(post: dict[str, str], all_posts: list[dict[str, str]], base
     category_url = f'../../?cat={quote(post["category"])}#blog'
     date = html.escape(post["date"])
     canonical = f'{base_url}/blog/{post["slug"]}/'
+    cover = post.get("coverImage", "").strip()
+    if cover:
+        og_img_url = cover if cover.startswith("http") else f'{base_url}/{cover.lstrip("/")}'
+        cover_html = f'<div class="mb-6"><img src="{html.escape(cover, quote=True)}" alt="{title}" class="w-full max-h-[420px] object-cover rounded-2xl border border-slate-200 shadow-sm" /></div>'
+    else:
+        og_img_url = f"{base_url}/og-image.png"
+        cover_html = ""
     ld_json = json.dumps(
         {
             "@context": "https://schema.org",
@@ -144,6 +205,7 @@ def render_post_page(post: dict[str, str], all_posts: list[dict[str, str]], base
             "datePublished": post["date"],
             "author": {"@type": "Person", "name": "Brandon Burkhardt"},
             "publisher": {"@type": "Organization", "name": "loanDepot.com, LLC"},
+            "image": og_img_url,
             "mainEntityOfPage": canonical,
         },
         ensure_ascii=False,
@@ -194,11 +256,11 @@ def render_post_page(post: dict[str, str], all_posts: list[dict[str, str]], base
   <meta property="og:title" content="{seo_title}">
   <meta property="og:description" content="{seo_desc}">
   <meta property="og:url" content="{canonical}">
-  <meta property="og:image" content="{base_url}/og-image.png">
+  <meta property="og:image" content="{og_img_url}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="{base_url}/og-image.png">
+  <meta name="twitter:image" content="{og_img_url}">
   <link rel="icon" type="image/png" href="{base_url}/favicon.png">
   <link rel="apple-touch-icon" href="{base_url}/favicon.png">
   <script src="https://cdn.tailwindcss.com"></script>
@@ -248,13 +310,20 @@ def render_post_page(post: dict[str, str], all_posts: list[dict[str, str]], base
                       <a href="../../#loan-itin" class="block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">Non-QM ITIN</a>
                     </div>
                   </div>
-                  <div>
-                    <div class="px-2.5 pb-1.5 mb-1.5 text-xs font-extrabold uppercase tracking-wider text-[#A6CE39] border-b border-slate-700/80">Standard &amp; Zero-Down</div>
-                    <a href="../../#loan-conventional" class="block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">Conventional</a>
-                    <a href="../../#loan-fha" class="block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">FHA</a>
-                    <a href="../../#loan-va" class="block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">VA</a>
-                    <a href="../../#loan-usda" class="block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">USDA</a>
-                    <a href="../../#loan-dpa" class="block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">DPA &amp; Zero Down Options</a>
+                  <div class="space-y-4">
+                    <div>
+                      <div class="px-2.5 pb-1.5 mb-1.5 text-xs font-extrabold uppercase tracking-wider text-[#A6CE39] border-b border-slate-700/80">Standard &amp; Zero-Down</div>
+                      <a href="../../#loan-conventional" class="block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">Conventional</a>
+                      <a href="../../#loan-fha" class="block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">FHA</a>
+                      <a href="../../#loan-va" class="block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">VA</a>
+                      <a href="../../#loan-usda" class="block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">USDA</a>
+                      <a href="../../#loan-dpa" class="block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">Down Payment Assistance</a>
+                    </div>
+                    <div>
+                      <div class="px-2.5 pb-1.5 mb-1.5 text-xs font-extrabold uppercase tracking-wider text-[#A6CE39] border-b border-slate-700/80">Your Home</div>
+                      <a href="../../#home-search" class="block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">Home Search Launcher</a>
+                      <a href="../../#homebot" class="block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">Homebot</a>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -279,10 +348,9 @@ def render_post_page(post: dict[str, str], all_posts: list[dict[str, str]], base
         </nav>
 
         <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
-          <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer"
+          <a href="../../#get-started"
              class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#A6CE39] hover:bg-[#96BE2B] text-[#0A192F] text-sm font-bold shadow-sm transition">
-            Apply Now
-            <span aria-hidden="true">↗</span>
+            Get Started
           </a>
           <button id="mobileMenuBtn" type="button" onclick="toggleMobileMenu()" aria-label="Toggle Menu" aria-expanded="false"
                   class="md:hidden inline-flex items-center justify-center p-2 rounded-lg border border-slate-700 text-slate-200 hover:bg-white/10 focus:outline-none">
@@ -315,11 +383,14 @@ def render_post_page(post: dict[str, str], all_posts: list[dict[str, str]], base
             <a href="../../#loan-fha" class="block w-full text-left px-3 py-1 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">FHA</a>
             <a href="../../#loan-va" class="block w-full text-left px-3 py-1 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">VA</a>
             <a href="../../#loan-usda" class="block w-full text-left px-3 py-1 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">USDA</a>
-            <a href="../../#loan-dpa" class="block w-full text-left px-3 py-1 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">DPA &amp; Zero Down Options</a>
+            <a href="../../#loan-dpa" class="block w-full text-left px-3 py-1 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">Down Payment Assistance</a>
             <div class="px-3 pt-3 pb-1 mb-1 text-xs font-extrabold uppercase tracking-wider text-[#A6CE39] border-b border-slate-700/80">Non-QM &amp; Creative</div>
             <a href="../../#loan-bank-statement" class="block w-full text-left px-3 py-1 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">Non-QM Bank Statement</a>
             <a href="../../#loan-dscr" class="block w-full text-left px-3 py-1 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">Non-QM DSCR</a>
             <a href="../../#loan-itin" class="block w-full text-left px-3 py-1 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">Non-QM ITIN</a>
+            <div class="px-3 pt-3 pb-1 mb-1 text-xs font-extrabold uppercase tracking-wider text-[#A6CE39] border-b border-slate-700/80">Your Home</div>
+            <a href="../../#home-search" class="block w-full text-left px-3 py-1 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">Home Search Launcher</a>
+            <a href="../../#homebot" class="block w-full text-left px-3 py-1 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">Homebot</a>
           </div>
         </div>
         <div>
@@ -336,9 +407,9 @@ def render_post_page(post: dict[str, str], all_posts: list[dict[str, str]], base
         <a href="../../#quick-match" class="block w-full text-left px-3 py-2.5 rounded-lg text-sm font-semibold text-[#A6CE39] hover:bg-white/10">4-Tap Quick Match</a>
         <a href="../../#about" class="block w-full text-left px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-200 hover:bg-white/10">About &amp; Contact</a>
         <div class="pt-2">
-          <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer"
+          <a href="../../#get-started"
              class="block w-full text-center px-4 py-2.5 rounded-lg bg-[#A6CE39] hover:bg-[#96BE2B] text-[#0A192F] text-sm font-bold">
-            Get Pre-Qualified ↗
+            Get Started
           </a>
         </div>
       </div>
@@ -354,7 +425,8 @@ def render_post_page(post: dict[str, str], all_posts: list[dict[str, str]], base
       </div>
       <h1 class="font-serif-display text-3xl sm:text-4xl font-extrabold text-[#0A192F] leading-tight mb-6">{title}</h1>
       <div class="border-t border-slate-100 pt-6">
-        {post["body_html"]}
+        {cover_html}
+          {post["body_html"]}
       </div>
     </article>
 
@@ -367,7 +439,7 @@ def render_post_page(post: dict[str, str], all_posts: list[dict[str, str]], base
       <div class="flex flex-wrap gap-2.5 shrink-0">
         <a href="tel:5125853153" class="px-4 py-2.5 rounded-xl bg-white text-[#0A192F] text-sm font-bold hover:bg-slate-100">Call (512) 585-3153</a>
         <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener"
-          class="px-4 py-2.5 rounded-xl bg-[#A6CE39] text-[#0A192F] text-sm font-extrabold hover:bg-[#95bc2e]">Get Pre-Qualified ↗</a>
+          class="px-4 py-2.5 rounded-xl bg-[#A6CE39] text-[#0A192F] text-sm font-extrabold hover:bg-[#95bc2e]">Get Started</a>
       </div>
     </section>
     {related_html}
@@ -405,9 +477,9 @@ def render_post_page(post: dict[str, str], all_posts: list[dict[str, str]], base
             <a href="../../#partners" class="hover:text-[#A6CE39] transition">Agents &amp; Builders</a>
             <a href="../../#about" class="hover:text-[#A6CE39] transition">About &amp; Contact</a>
           </div>
-          <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer"
+          <a href="../../#get-started"
              class="inline-flex justify-center items-center px-4 py-2 rounded-lg bg-[#A6CE39] hover:bg-[#96BE2B] text-[#0A192F] text-xs font-bold transition">
-            Get Pre-Qualified ↗
+            Get Started
           </a>
           <div class="flex flex-wrap items-center justify-center sm:justify-end gap-x-3 gap-y-2 text-xs text-slate-300">
             <a href="tel:5125853153" class="inline-flex items-center gap-1 font-semibold hover:text-[#A6CE39] transition"><span>📞</span><span>Call Me</span></a>
@@ -477,6 +549,9 @@ def main() -> None:
 
     if POSTS_DIR.exists():
         shutil.copytree(POSTS_DIR, OUT_DIR / "posts")
+    images_dir = ROOT / "images"
+    if images_dir.exists():
+        shutil.copytree(images_dir, OUT_DIR / "images")
 
     posts: list[dict[str, str]] = []
     for md_file in sorted(POSTS_DIR.glob("*.md"), reverse=True):
@@ -493,6 +568,7 @@ def main() -> None:
             "date": meta.get("date") or "",
             "seoTitle": seo_title,
             "seoDesc": seo_desc,
+            "coverImage": meta.get("coverImage", "").strip(),
             "body_html": md_to_html(body),
         }
         posts.append(post)
