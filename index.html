@@ -4,6 +4,10 @@
 
 
 
+
+
+
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title id="seoDocTitle">Teleprompter | Brandon Burkhardt</title>
@@ -49,6 +53,25 @@
     .tab-active { background-color: #0A192F; color: #ffffff; border-color: #0A192F; }
     .mc-current { outline: 2px solid #0A192F; font-weight: 700; }
     #tpEditor:empty:before { content: attr(data-placeholder); color: #64748b; }
+      header .group.nav-dd-closed > div { display: none !important; }
+    .loan-tab-btn,
+    .mc-tab {
+      background: linear-gradient(135deg, rgba(10, 25, 47, 0.06), rgba(92, 45, 145, 0.08), rgba(166, 206, 57, 0.10));
+      color: #0A192F;
+      border-color: rgba(92, 45, 145, 0.22);
+    }
+    .loan-tab-btn:hover,
+    .mc-tab:hover {
+      background: linear-gradient(135deg, rgba(10, 25, 47, 0.12), rgba(92, 45, 145, 0.15), rgba(166, 206, 57, 0.18));
+      border-color: rgba(92, 45, 145, 0.45);
+    }
+    .loan-tab-btn.kb-tab-active,
+    .mc-tab.tab-active {
+      background: linear-gradient(135deg, rgba(10, 25, 47, 0.18), rgba(92, 45, 145, 0.24), rgba(166, 206, 57, 0.22));
+      color: #0A192F;
+      border-color: rgba(92, 45, 145, 0.65);
+      box-shadow: inset 0 0 0 1px rgba(92, 45, 145, 0.65), 0 1px 4px rgba(10, 25, 47, 0.10);
+    }
   </style>
 <style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width: 640px){.container{max-width:640px}}@media (min-width: 768px){.container{max-width:768px}}@media (min-width: 1024px){.container{max-width:1024px}}@media (min-width: 1280px){.container{max-width:1280px}}@media (min-width: 1536px){.container{max-width:1536px}}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.left-0{left:0px}.top-0{top:0px}.top-full{top:100%}.left-3{left:0.75rem}.top-1\/2{top:50%}.right-2\.5{right:0.625rem}.bottom-5{bottom:1.25rem}.right-0{right:0px}.right-5{right:1.25rem}.top-\[34\%\]{top:34%}.z-40{z-index:40}.z-50{z-index:50}.z-10{z-index:10}.mx-auto{margin-left:auto;margin-right:auto}.my-1{margin-top:0.25rem;margin-bottom:0.25rem}.mb-0\.5{margin-bottom:0.125rem}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-3{margin-bottom:0.75rem}.mb-6{margin-bottom:1.5rem}.ml-1{margin-left:0.25rem}.ml-3{margin-left:0.75rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.mt-6{margin-top:1.5rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mt-1\.5{margin-top:0.375rem}.mt-3{margin-top:0.75rem}.mb-8{margin-bottom:2rem}.mt-10{margin-top:2.5rem}.mt-7{margin-top:1.75rem}.mt-8{margin-top:2rem}.mr-1{margin-right:0.25rem}.mt-2\.5{margin-top:0.625rem}.mt-auto{margin-top:auto}.line-clamp-2{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-1{height:0.25rem}.h-1\.5{height:0.375rem}.h-16{height:4rem}.h-20{height:5rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-6{height:1.5rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-5{height:1.25rem}.h-10{height:2.5rem}.h-24{height:6rem}.h-2{height:0.5rem}.h-full{height:100%}.max-h-\[55vh\]{max-height:55vh}.max-h-\[85vh\]{max-height:85vh}.min-h-\[2\.25rem\]{min-height:2.25rem}.min-h-\[96px\]{min-height:96px}.min-h-screen{min-height:100vh}.min-h-\[1rem\]{min-height:1rem}.min-h-\[580px\]{min-height:580px}.min-h-\[340px\]{min-height:340px}.min-h-\[calc\(100vh-4rem\)\]{min-height:calc(100vh - 4rem)}.w-20{width:5rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-6{width:1.5rem}.w-60{width:15rem}.w-7{width:1.75rem}.w-8{width:2rem}.w-\[480px\]{width:480px}.w-auto{width:auto}.w-full{width:100%}.w-5{width:1.25rem}.w-10{width:2.5rem}.w-24{width:6rem}.w-28{width:7rem}.w-9{width:2.25rem}.min-w-0{min-width:0px}.min-w-\[88px\]{min-width:88px}.max-w-6xl{max-width:72rem}.max-w-2xl{max-width:42rem}.max-w-5xl{max-width:64rem}.max-w-3xl{max-width:48rem}.max-w-4xl{max-width:56rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.border-collapse{border-collapse:collapse}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.flex-row{flex-direction:row}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.items-stretch{align-items:stretch}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-8{gap:2rem}.gap-6{gap:1.5rem}.gap-x-3{column-gap:0.75rem}.gap-x-4{column-gap:1rem}.gap-y-1\.5{row-gap:0.375rem}.gap-y-2{row-gap:0.5rem}.space-y-0\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.125rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.125rem * var(--tw-space-y-reverse))}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-8 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2rem * var(--tw-space-y-reverse))}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-3\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.875rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.875rem * var(--tw-space-y-reverse))}.divide-y > :not([hidden]) ~ :not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px * calc(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px * var(--tw-divide-y-reverse))}.divide-slate-100 > :not([hidden]) ~ :not([hidden]){--tw-divide-opacity:1;border-color:rgb(241 245 249 / var(--tw-divide-opacity, 1))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.scroll-auto{scroll-behavior:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-nowrap{white-space:nowrap}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.rounded{border-radius:0.25rem}.rounded-md{border-radius:0.375rem}.border{border-width:1px}.border-2{border-width:2px}.border-y{border-top-width:1px;border-bottom-width:1px}.border-b{border-bottom-width:1px}.border-l{border-left-width:1px}.border-t{border-top-width:1px}.border-l-4{border-left-width:4px}.border-t-2{border-top-width:2px}.border-dashed{border-style:dashed}.border-\[\#A6CE39\]{--tw-border-opacity:1;border-color:rgb(166 206 57 / var(--tw-border-opacity, 1))}.border-\[\#A6CE39\]\/50{border-color:rgb(166 206 57 / 0.5)}.border-\[\#CBB2F5\]\/30{border-color:rgb(203 178 245 / 0.3)}.border-\[\#CBB2F5\]\/40{border-color:rgb(203 178 245 / 0.4)}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85 / var(--tw-border-opacity, 1))}.border-slate-700\/80{border-color:rgb(51 65 85 / 0.8)}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.border-white\/10{border-color:rgb(255 255 255 / 0.1)}.border-white\/15{border-color:rgb(255 255 255 / 0.15)}.border-\[\#0A192F\]{--tw-border-opacity:1;border-color:rgb(10 25 47 / var(--tw-border-opacity, 1))}.border-\[\#5C2D91\]{--tw-border-opacity:1;border-color:rgb(92 45 145 / var(--tw-border-opacity, 1))}.border-\[\#5C2D91\]\/25{border-color:rgb(92 45 145 / 0.25)}.border-\[\#A6CE39\]\/60{border-color:rgb(166 206 57 / 0.6)}.border-\[\#A6CE39\]\/70{border-color:rgb(166 206 57 / 0.7)}.border-\[\#CBB2F5\]\/25{border-color:rgb(203 178 245 / 0.25)}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-rose-400\/40{border-color:rgb(251 113 133 / 0.4)}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-\[\#410161\]{--tw-border-opacity:1;border-color:rgb(65 1 97 / var(--tw-border-opacity, 1))}.border-\[\#5C2D91\]\/30{border-color:rgb(92 45 145 / 0.3)}.border-\[\#5C2D91\]\/40{border-color:rgb(92 45 145 / 0.4)}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-white\/20{border-color:rgb(255 255 255 / 0.2)}.border-white\/40{border-color:rgb(255 255 255 / 0.4)}.border-\[\#A6CE39\]\/35{border-color:rgb(166 206 57 / 0.35)}.border-\[\#A6CE39\]\/40{border-color:rgb(166 206 57 / 0.4)}.bg-\[\#0A192F\]{--tw-bg-opacity:1;background-color:rgb(10 25 47 / var(--tw-bg-opacity, 1))}.bg-\[\#0A192F\]\/95{background-color:rgb(10 25 47 / 0.95)}.bg-\[\#0F2342\]{--tw-bg-opacity:1;background-color:rgb(15 35 66 / var(--tw-bg-opacity, 1))}.bg-\[\#5C2D91\]{--tw-bg-opacity:1;background-color:rgb(92 45 145 / var(--tw-bg-opacity, 1))}.bg-\[\#A6CE39\]{--tw-bg-opacity:1;background-color:rgb(166 206 57 / var(--tw-bg-opacity, 1))}.bg-slate-100\/90{background-color:rgb(241 245 249 / 0.9)}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-\[\#5C2D91\]\/10{background-color:rgb(92 45 145 / 0.1)}.bg-\[\#5C2D91\]\/15{background-color:rgb(92 45 145 / 0.15)}.bg-\[\#5C2D91\]\/5{background-color:rgb(92 45 145 / 0.05)}.bg-\[\#A6CE39\]\/15{background-color:rgb(166 206 57 / 0.15)}.bg-\[\#A6CE39\]\/20{background-color:rgb(166 206 57 / 0.2)}.bg-\[\#A6CE39\]\/25{background-color:rgb(166 206 57 / 0.25)}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-emerald-950\/50{background-color:rgb(2 44 34 / 0.5)}.bg-rose-500{--tw-bg-opacity:1;background-color:rgb(244 63 94 / var(--tw-bg-opacity, 1))}.bg-rose-950\/60{background-color:rgb(76 5 25 / 0.6)}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.bg-slate-50\/70{background-color:rgb(248 250 252 / 0.7)}.bg-white\/5{background-color:rgb(255 255 255 / 0.05)}.bg-\[\#0A192F\]\/10{background-color:rgb(10 25 47 / 0.1)}.bg-\[\#410161\]{--tw-bg-opacity:1;background-color:rgb(65 1 97 / var(--tw-bg-opacity, 1))}.bg-\[\#CBB2F5\]\/20{background-color:rgb(203 178 245 / 0.2)}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-\[\#050B14\]{--tw-bg-opacity:1;background-color:rgb(5 11 20 / var(--tw-bg-opacity, 1))}.bg-\[\#0A192F\]\/70{background-color:rgb(10 25 47 / 0.7)}.bg-\[\#A6CE39\]\/5{background-color:rgb(166 206 57 / 0.05)}.bg-\[\#F3EDFC\]\/50{background-color:rgb(243 237 252 / 0.5)}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-\[\#0A192F\]{--tw-gradient-from:#0A192F var(--tw-gradient-from-position);--tw-gradient-to:rgb(10 25 47 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#410161\]{--tw-gradient-from:#410161 var(--tw-gradient-from-position);--tw-gradient-to:rgb(65 1 97 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-\[\#0F2342\]{--tw-gradient-to:rgb(15 35 66 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #0F2342 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-\[\#5C2D91\]{--tw-gradient-to:rgb(92 45 145 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #5C2D91 var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-\[\#410161\]{--tw-gradient-to:#410161 var(--tw-gradient-to-position)}.to-\[\#A6CE39\]{--tw-gradient-to:#A6CE39 var(--tw-gradient-to-position)}.to-\[\#0F2342\]{--tw-gradient-to:#0F2342 var(--tw-gradient-to-position)}.object-contain{object-fit:contain}.object-cover{object-fit:cover}.object-top{object-position:top}.p-1\.5{padding:0.375rem}.p-2{padding:0.5rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-5{padding:1.25rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-10{padding-top:2.5rem;padding-bottom:2.5rem}.py-12{padding-top:3rem;padding-bottom:3rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-1{padding-bottom:0.25rem}.pb-1\.5{padding-bottom:0.375rem}.pb-2{padding-bottom:0.5rem}.pb-4{padding-bottom:1rem}.pl-1{padding-left:0.25rem}.pl-3{padding-left:0.75rem}.pt-1\.5{padding-top:0.375rem}.pt-2{padding-top:0.5rem}.pt-3{padding-top:0.75rem}.pl-7{padding-left:1.75rem}.pr-3{padding-right:0.75rem}.pt-1{padding-top:0.25rem}.pt-5{padding-top:1.25rem}.pt-6{padding-top:1.5rem}.pt-8{padding-top:2rem}.pb-\[65vh\]{padding-bottom:65vh}.pt-4{padding-top:1rem}.pt-\[32vh\]{padding-top:32vh}.pr-2{padding-right:0.5rem}.text-left{text-align:left}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-base{font-size:1rem;line-height:1.5rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.font-black{font-weight:900}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.leading-\[1\.55\]{line-height:1.55}.tracking-tight{letter-spacing:-0.025em}.tracking-wider{letter-spacing:0.05em}.tracking-wide{letter-spacing:0.025em}.text-\[\#0A192F\]{--tw-text-opacity:1;color:rgb(10 25 47 / var(--tw-text-opacity, 1))}.text-\[\#A6CE39\]{--tw-text-opacity:1;color:rgb(166 206 57 / var(--tw-text-opacity, 1))}.text-\[\#CBB2F5\]{--tw-text-opacity:1;color:rgb(203 178 245 / var(--tw-text-opacity, 1))}.text-slate-100{--tw-text-opacity:1;color:rgb(241 245 249 / var(--tw-text-opacity, 1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-\[\#5C2D91\]{--tw-text-opacity:1;color:rgb(92 45 145 / var(--tw-text-opacity, 1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175 / var(--tw-text-opacity, 1))}.text-rose-400{--tw-text-opacity:1;color:rgb(251 113 133 / var(--tw-text-opacity, 1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-\[\#0A192F\]\/90{color:rgb(10 25 47 / 0.9)}.text-\[\#410161\]{--tw-text-opacity:1;color:rgb(65 1 97 / var(--tw-text-opacity, 1))}.text-amber-950{--tw-text-opacity:1;color:rgb(69 26 3 / var(--tw-text-opacity, 1))}.text-emerald-950{--tw-text-opacity:1;color:rgb(2 44 34 / var(--tw-text-opacity, 1))}.text-\[\#A6CE39\]\/70{color:rgb(166 206 57 / 0.7)}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60 / var(--tw-text-opacity, 1))}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.decoration-\[\#A6CE39\]{-webkit-text-decoration-color:#A6CE39;text-decoration-color:#A6CE39}.decoration-2{text-decoration-thickness:2px}.underline-offset-4{text-underline-offset:4px}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.accent-\[\#5C2D91\]{accent-color:#5C2D91}.accent-\[\#A6CE39\]{accent-color:#A6CE39}.accent-\[\#CBB2F5\]{accent-color:#CBB2F5}.opacity-80{opacity:0.8}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-150{transition-duration:150ms}.duration-300{transition-duration:300ms}.hover\:border-\[\#A6CE39\]\/60:hover{border-color:rgb(166 206 57 / 0.6)}.hover\:border-\[\#5C2D91\]:hover{--tw-border-opacity:1;border-color:rgb(92 45 145 / var(--tw-border-opacity, 1))}.hover\:border-\[\#5C2D91\]\/50:hover{border-color:rgb(92 45 145 / 0.5)}.hover\:bg-\[\#0F2342\]:hover{--tw-bg-opacity:1;background-color:rgb(15 35 66 / var(--tw-bg-opacity, 1))}.hover\:bg-\[\#410161\]:hover{--tw-bg-opacity:1;background-color:rgb(65 1 97 / var(--tw-bg-opacity, 1))}.hover\:bg-\[\#5C2D91\]:hover{--tw-bg-opacity:1;background-color:rgb(92 45 145 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/10:hover{background-color:rgb(255 255 255 / 0.1)}.hover\:bg-white\/15:hover{background-color:rgb(255 255 255 / 0.15)}.hover\:bg-white\/20:hover{background-color:rgb(255 255 255 / 0.2)}.hover\:bg-white\/25:hover{background-color:rgb(255 255 255 / 0.25)}.hover\:bg-\[\#96BE2B\]:hover{--tw-bg-opacity:1;background-color:rgb(150 190 43 / var(--tw-bg-opacity, 1))}.hover\:bg-\[\#A6CE39\]:hover{--tw-bg-opacity:1;background-color:rgb(166 206 57 / var(--tw-bg-opacity, 1))}.hover\:bg-\[\#CBB2F5\]\/20:hover{background-color:rgb(203 178 245 / 0.2)}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.hover\:bg-\[\#5C2D91\]\/5:hover{background-color:rgb(92 45 145 / 0.05)}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-800:hover{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:text-\[\#0A192F\]:hover{--tw-text-opacity:1;color:rgb(10 25 47 / var(--tw-text-opacity, 1))}.hover\:text-\[\#410161\]:hover{--tw-text-opacity:1;color:rgb(65 1 97 / var(--tw-text-opacity, 1))}.hover\:text-\[\#A6CE39\]:hover{--tw-text-opacity:1;color:rgb(166 206 57 / var(--tw-text-opacity, 1))}.hover\:text-\[\#5C2D91\]:hover{--tw-text-opacity:1;color:rgb(92 45 145 / var(--tw-text-opacity, 1))}.hover\:text-slate-700:hover{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.hover\:opacity-95:hover{opacity:0.95}.hover\:shadow-md:hover{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.focus\:border-\[\#A6CE39\]:focus{--tw-border-opacity:1;border-color:rgb(166 206 57 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-\[\#5C2D91\]:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(92 45 145 / var(--tw-ring-opacity, 1))}.focus\:ring-\[\#A6CE39\]:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(166 206 57 / var(--tw-ring-opacity, 1))}.group:focus-within .group-focus-within\:block{display:block}.group:hover .group-hover\:block{display:block}.group:hover .group-hover\:bg-\[\#410161\]{--tw-bg-opacity:1;background-color:rgb(65 1 97 / var(--tw-bg-opacity, 1))}.group:hover .group-hover\:text-\[\#5C2D91\]{--tw-text-opacity:1;color:rgb(92 45 145 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}@media (min-width: 640px){.sm\:left-auto{left:auto}.sm\:right-0{right:0px}.sm\:col-span-2{grid-column:span 2 / span 2}.sm\:mt-1\.5{margin-top:0.375rem}.sm\:inline{display:inline}.sm\:inline-flex{display:inline-flex}.sm\:hidden{display:none}.sm\:h-10{height:2.5rem}.sm\:h-32{height:8rem}.sm\:h-28{height:7rem}.sm\:w-32{width:8rem}.sm\:w-64{width:16rem}.sm\:w-auto{width:auto}.sm\:w-28{width:7rem}.sm\:w-24{width:6rem}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:flex-wrap{flex-wrap:wrap}.sm\:items-end{align-items:flex-end}.sm\:items-center{align-items:center}.sm\:justify-start{justify-content:flex-start}.sm\:justify-end{justify-content:flex-end}.sm\:justify-between{justify-content:space-between}.sm\:gap-2{gap:0.5rem}.sm\:gap-7{gap:1.75rem}.sm\:gap-4{gap:1rem}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:p-7{padding:1.75rem}.sm\:p-8{padding:2rem}.sm\:p-4{padding:1rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-12{padding-top:3rem;padding-bottom:3rem}.sm\:py-16{padding-top:4rem;padding-bottom:4rem}.sm\:px-3{padding-left:0.75rem;padding-right:0.75rem}.sm\:py-14{padding-top:3.5rem;padding-bottom:3.5rem}.sm\:px-12{padding-left:3rem;padding-right:3rem}.sm\:px-5{padding-left:1.25rem;padding-right:1.25rem}.sm\:py-10{padding-top:2.5rem;padding-bottom:2.5rem}.sm\:text-left{text-align:left}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}}@media (min-width: 768px){.md\:flex{display:flex}.md\:hidden{display:none}.md\:w-auto{width:auto}.md\:max-w-md{max-width:28rem}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}}@media (min-width: 1024px){.lg\:left-0{left:0px}.lg\:right-auto{right:auto}.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:flex{display:flex}.lg\:hidden{display:none}.lg\:w-\[370px\]{width:370px}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.lg\:grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:flex-row{flex-direction:row}.lg\:items-center{align-items:center}.lg\:justify-between{justify-content:space-between}.lg\:px-3{padding-left:0.75rem;padding-right:0.75rem}}.\[\&_em\]\:italic em{font-style:italic}.\[\&_h1\]\:text-2xl h1{font-size:1.5rem;line-height:2rem}.\[\&_h1\]\:font-extrabold h1{font-weight:800}.\[\&_h1\]\:text-\[\#A6CE39\] h1{--tw-text-opacity:1;color:rgb(166 206 57 / var(--tw-text-opacity, 1))}.\[\&_h2\]\:text-xl h2{font-size:1.25rem;line-height:1.75rem}.\[\&_h2\]\:font-bold h2{font-weight:700}.\[\&_h2\]\:text-\[\#CBB2F5\] h2{--tw-text-opacity:1;color:rgb(203 178 245 / var(--tw-text-opacity, 1))}.\[\&_h3\]\:text-lg h3{font-size:1.125rem;line-height:1.75rem}.\[\&_h3\]\:font-bold h3{font-weight:700}.\[\&_h3\]\:text-white h3{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.\[\&_ol\]\:list-decimal ol{list-style-type:decimal}.\[\&_ol\]\:pl-10 ol{padding-left:2.5rem}.\[\&_ol\]\:pl-6 ol{padding-left:1.5rem}.\[\&_strong\]\:font-bold strong{font-weight:700}.\[\&_strong\]\:font-extrabold strong{font-weight:800}.\[\&_strong\]\:text-\[\#A6CE39\] strong{--tw-text-opacity:1;color:rgb(166 206 57 / var(--tw-text-opacity, 1))}.\[\&_strong\]\:text-white strong{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.\[\&_ul\]\:list-disc ul{list-style-type:disc}.\[\&_ul\]\:pl-10 ul{padding-left:2.5rem}.\[\&_ul\]\:pl-6 ul{padding-left:1.5rem}</style></head>
 <body class="bg-slate-50 text-slate-900 antialiased flex flex-col min-h-screen">
@@ -93,6 +116,7 @@
                       <button onclick="navigate('loan-down-payment')" data-nav="loan-down-payment" class="nav-link block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">Down Payment (20% Myth)</button>
                       <button onclick="navigate('loan-first-time-buyer')" data-nav="loan-first-time-buyer" class="nav-link block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">First-Time Homebuyer</button>
                       <button onclick="navigate('process')" data-nav="process" class="nav-link block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">Loan Process &amp; Docs</button>
+                      <button onclick="navigate('dos-donts')" data-nav="dos-donts" class="nav-link block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">Do's &amp; Don'ts</button>
                       <button onclick="navigate('partners')" data-nav="partners" class="nav-link block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">Agents &amp; Builders</button>
                       <button onclick="navigate('events')" data-nav="events" class="nav-link block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">Seminars &amp; Events</button>
                     </div>
@@ -103,13 +127,20 @@
                       <button onclick="navigate('loan-itin')" data-nav="loan-itin" class="nav-link block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">Non-QM ITIN</button>
                     </div>
                   </div>
-                  <div>
-                    <div class="px-2.5 pb-1.5 mb-1.5 text-xs font-extrabold uppercase tracking-wider text-[#A6CE39] border-b border-slate-700/80">Standard &amp; Zero-Down</div>
-                    <button onclick="navigate('loan-conventional')" data-nav="loan-conventional" class="nav-link block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">Conventional</button>
-                    <button onclick="navigate('loan-fha')" data-nav="loan-fha" class="nav-link block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">FHA</button>
-                    <button onclick="navigate('loan-va')" data-nav="loan-va" class="nav-link block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">VA</button>
-                    <button onclick="navigate('loan-usda')" data-nav="loan-usda" class="nav-link block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">USDA</button>
-                    <button onclick="navigate('loan-dpa')" data-nav="loan-dpa" class="nav-link block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">DPA &amp; Zero Down Options</button>
+                  <div class="space-y-4">
+                    <div>
+                      <div class="px-2.5 pb-1.5 mb-1.5 text-xs font-extrabold uppercase tracking-wider text-[#A6CE39] border-b border-slate-700/80">Standard &amp; Zero-Down</div>
+                      <button onclick="navigate('loan-conventional')" data-nav="loan-conventional" class="nav-link block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">Conventional</button>
+                      <button onclick="navigate('loan-fha')" data-nav="loan-fha" class="nav-link block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">FHA</button>
+                      <button onclick="navigate('loan-va')" data-nav="loan-va" class="nav-link block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">VA</button>
+                      <button onclick="navigate('loan-usda')" data-nav="loan-usda" class="nav-link block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">USDA</button>
+                      <button onclick="navigate('loan-dpa')" data-nav="loan-dpa" class="nav-link block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">Down Payment Assistance</button>
+                    </div>
+                    <div>
+                      <div class="px-2.5 pb-1.5 mb-1.5 text-xs font-extrabold uppercase tracking-wider text-[#A6CE39] border-b border-slate-700/80">Your Home</div>
+                      <button onclick="navigate('home-search')" data-nav="home-search" class="nav-link block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">Home Search Launcher</button>
+                      <button onclick="navigate('homebot')" data-nav="homebot" class="nav-link block w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">Homebot</button>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -125,8 +156,8 @@
             <div class="hidden group-hover:block group-focus-within:block absolute left-0 top-full pt-1.5 w-60 z-50">
               <div class="bg-[#0A192F] border border-slate-700 rounded-xl shadow-2xl p-1.5 space-y-0.5">
                 <button onclick="navigate('calculator')" data-nav="calculator" class="nav-link block w-full text-left px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">Payment Calculator</button>
-                <button onclick="navigate('refinance')" data-nav="refinance" class="nav-link block w-full text-left px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">Refinance &amp; Live Rates</button>
-                <button onclick="navigate('home-search')" data-nav="home-search" class="nav-link block w-full text-left px-3.5 py-2 rounded-lg text-xs font-semibold text-[#A6CE39] hover:bg-[#5C2D91] hover:text-white transition">Home Search Launcher</button>
+                <button onclick="navigate('refinance')" data-nav="refinance" class="nav-link block w-full text-left px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">Refinance Comparison</button>
+                <button onclick="navigate('live-rates')" data-nav="live-rates" class="nav-link block w-full text-left px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-200 hover:bg-[#5C2D91] hover:text-white transition">Live Mortgage Rates</button>
               </div>
             </div>
           </div>
@@ -138,10 +169,7 @@
 
         <!-- Header CTAs + Mobile Hamburger -->
         <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
-          <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-ld-lime text-sm font-bold shadow-sm transition">
-            Apply Now
-            <span aria-hidden="true">↗</span>
-          </a>
+          <button type="button" onclick="navigate('get-started')" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-ld-lime text-sm font-bold shadow-sm transition">Get Started</button>
           <button id="mobileMenuBtn" onclick="toggleMobileMenu()" aria-label="Toggle Menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center p-2 rounded-lg border border-slate-700 text-slate-200 hover:bg-white/10 focus:outline-none">
             <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
@@ -166,6 +194,7 @@
             <button onclick="navigate('loan-down-payment'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-1 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">Down Payment (20% Myth)</button>
             <button onclick="navigate('loan-first-time-buyer'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-1 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">First-Time Homebuyer</button>
             <button onclick="navigate('process'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-1 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">Loan Process &amp; Docs</button>
+            <button onclick="navigate('dos-donts'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-1 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">Do's &amp; Don'ts</button>
             <button onclick="navigate('partners'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-1 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">Agents &amp; Builders</button>
             <button onclick="navigate('events'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-1 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">Seminars &amp; Events</button>
             <div class="px-3 pt-3 pb-1 mb-1 text-xs font-extrabold uppercase tracking-wider text-[#A6CE39] border-b border-slate-700/80">Standard &amp; Zero-Down</div>
@@ -173,11 +202,14 @@
             <button onclick="navigate('loan-fha'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-1 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">FHA</button>
             <button onclick="navigate('loan-va'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-1 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">VA</button>
             <button onclick="navigate('loan-usda'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-1 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">USDA</button>
-            <button onclick="navigate('loan-dpa'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-1 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">DPA &amp; Zero Down Options</button>
+            <button onclick="navigate('loan-dpa'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-1 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">Down Payment Assistance</button>
             <div class="px-3 pt-3 pb-1 mb-1 text-xs font-extrabold uppercase tracking-wider text-[#A6CE39] border-b border-slate-700/80">Non-QM &amp; Creative</div>
             <button onclick="navigate('loan-bank-statement'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-1 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">Non-QM Bank Statement</button>
             <button onclick="navigate('loan-dscr'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-1 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">Non-QM DSCR</button>
             <button onclick="navigate('loan-itin'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-1 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">Non-QM ITIN</button>
+            <div class="px-3 pt-3 pb-1 mb-1 text-xs font-extrabold uppercase tracking-wider text-[#A6CE39] border-b border-slate-700/80">Your Home</div>
+            <button onclick="navigate('home-search'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-1 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">Home Search Launcher</button>
+            <button onclick="navigate('homebot'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-1 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">Homebot</button>
           </div>
         </div>
         <div>
@@ -187,17 +219,15 @@
           </button>
           <div id="mobileCalcSub" class="hidden pl-3 space-y-0.5 border-l border-slate-700 ml-3 my-1">
             <button onclick="navigate('calculator'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">Payment Calculator</button>
-            <button onclick="navigate('refinance'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">Refinance &amp; Live Rates</button>
-            <button onclick="navigate('home-search'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-1.5 rounded-lg text-xs font-semibold text-[#A6CE39] hover:bg-white/10">Home Search Launcher</button>
+            <button onclick="navigate('refinance'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">Refinance Comparison</button>
+            <button onclick="navigate('live-rates'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:bg-white/10">Live Mortgage Rates</button>
           </div>
         </div>
         <button onclick="navigate('blog'); toggleMobileMenu(false)" data-nav="blog" class="nav-link block w-full text-left px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-200 hover:bg-white/10">Blog</button>
         <button onclick="navigate('quick-match'); toggleMobileMenu(false)" data-nav="quick-match" class="nav-link block w-full text-left px-3 py-2.5 rounded-lg text-sm font-semibold text-[#A6CE39] hover:bg-white/10">4-Tap Quick Match</button>
         <button onclick="navigate('about'); toggleMobileMenu(false)" data-nav="about" class="nav-link block w-full text-left px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-200 hover:bg-white/10">About &amp; Contact</button>
         <div class="pt-2">
-          <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="block w-full text-center px-4 py-2.5 rounded-lg bg-ld-lime text-sm font-bold">
-            Get Pre-Qualified ↗
-          </a>
+          <button type="button" onclick="navigate('get-started')" class="block w-full text-center px-4 py-2.5 rounded-lg bg-ld-lime text-sm font-bold">Get Started</button>
         </div>
       </div>
     </div>
@@ -242,32 +272,17 @@
               <div class="lg:hidden mt-4">
                 <a href="https://maps.app.goo.gl/eirjrSnhV8ohFEjFA" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 px-3.5 py-3 rounded-xl bg-white/10 border border-[#A6CE39]/50 text-xs text-slate-100 hover:bg-white/15 transition">
                   <span class="px-2 py-0.5 rounded-full bg-[#A6CE39] text-[#0A192F] font-extrabold shrink-0">5.0 ★</span>
-                  <span id="mobileHeroReviewText" class="flex-1 italic leading-snug line-clamp-2 min-h-[2.25rem]">"Excellent very well done job thanks again I greatly appreciate it."</span>
-                  <span id="mobileHeroReviewAuthor" class="text-[11px] font-semibold text-[#CBB2F5] shrink-0">Robert S. *</span>
+                  <span id="mobileHeroReviewText" class="flex-1 italic leading-snug line-clamp-2 min-h-[2.25rem]">"Brandon and the team are great, and made the process easy by keeping us informed and updated. Also answering questions that we had which helps a great deal. Thank you very much have a blessed day."</span>
+                  <span id="mobileHeroReviewAuthor" class="text-[11px] font-semibold text-[#CBB2F5] shrink-0">Albert G. *</span>
                 </a>
                 <p id="mobileHeroReviewNote" class="mt-1 pl-1 text-[10px] text-slate-300">* Pulled from Birdeye</p>
               </div>
 
               <div class="mt-6 flex flex-col sm:flex-row sm:flex-wrap gap-3">
-                <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="inline-flex justify-center items-center gap-2 px-5 py-3.5 rounded-xl bg-ld-lime font-bold shadow-lg transition">
-                  Get Pre-Qualified ↗
-                </a>
+                <button type="button" onclick="navigate('get-started')" class="inline-flex justify-center items-center gap-2 px-5 py-3.5 rounded-xl bg-ld-lime font-bold shadow-lg transition">Get Started</button>
                 <button onclick="navigate('calculator')" class="inline-flex justify-center items-center gap-2 px-5 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-[#CBB2F5]/30 text-white font-semibold transition">
                   Payment Estimator
                 </button>
-                <div class="relative" id="heroSituationWrap">
-                  <button type="button" onclick="toggleHeroSituation()" aria-expanded="false" id="heroSituationBtn" class="w-full sm:w-auto inline-flex justify-center items-center gap-2 px-5 py-3.5 rounded-xl bg-[#5C2D91] hover:bg-[#410161] border border-[#CBB2F5]/40 text-white font-semibold shadow transition">
-                    <span>What's Your Situation?</span>
-                    <svg class="w-4 h-4 text-[#A6CE39]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"></path></svg>
-                  </button>
-                  <div id="heroSituationMenu" class="hidden absolute left-0 sm:left-auto sm:right-0 lg:left-0 lg:right-auto mt-2 w-full sm:w-64 bg-[#0A192F] border border-[#CBB2F5]/40 rounded-xl shadow-2xl p-1.5 z-40 space-y-0.5">
-                    <button type="button" onclick="toggleHeroSituation(false); navigate('quick-match')" class="block w-full text-left px-3.5 py-2.5 rounded-lg text-xs sm:text-sm font-extrabold text-[#A6CE39] hover:bg-[#5C2D91] hover:text-white border-b border-white/10 pb-2 mb-0.5 transition">4-Tap Quick Match →</button>
-                    <button type="button" onclick="toggleHeroSituation(false); navigate('loan-first-time-buyer')" class="block w-full text-left px-3.5 py-2.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-100 hover:bg-[#5C2D91] transition">Buying My First Home</button>
-                    <button type="button" onclick="toggleHeroSituation(false); navigate('loan-va')" class="block w-full text-left px-3.5 py-2.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-100 hover:bg-[#5C2D91] transition">Veteran (0% Down)</button>
-                    <button type="button" onclick="toggleHeroSituation(false); navigate('loan-bank-statement')" class="block w-full text-left px-3.5 py-2.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-100 hover:bg-[#5C2D91] transition">Self-Employed / Non-QM</button>
-                    <button type="button" onclick="toggleHeroSituation(false); navigate('refinance')" class="block w-full text-left px-3.5 py-2.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-100 hover:bg-[#5C2D91] transition">Thinking of Refinancing</button>
-                  </div>
-                </div>
               </div>
             </div>
 
@@ -277,10 +292,10 @@
                 <span class="text-xs font-bold uppercase tracking-wider text-[#A6CE39] group-hover:underline">Google Reviews ↗</span>
                 <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#A6CE39] text-[#0A192F] text-xs font-extrabold">5.0 ★</span>
               </div>
-              <blockquote id="desktopHeroReviewQuote" class="text-sm text-slate-100 leading-relaxed italic min-h-[96px] flex items-center">"Excellent very well done job thanks again I greatly appreciate it."</blockquote>
+              <blockquote id="desktopHeroReviewQuote" class="text-sm text-slate-100 leading-relaxed italic min-h-[96px] flex items-center">"Brandon and the team are great, and made the process easy by keeping us informed and updated. Also answering questions that we had which helps a great deal. Thank you very much have a blessed day."</blockquote>
               <div class="flex items-center justify-between gap-2 pt-2 border-t border-white/15">
                 <div>
-                  <span id="desktopHeroReviewMeta" class="text-xs font-semibold text-[#CBB2F5]">Robert S. *</span>
+                  <span id="desktopHeroReviewMeta" class="text-xs font-semibold text-[#CBB2F5]">Albert G. *</span>
                   <p id="desktopHeroReviewNote" class="text-[10px] text-slate-300 mt-0.5">* Pulled from Birdeye</p>
                 </div>
                 <div class="flex items-center gap-1.5">
@@ -293,42 +308,46 @@
         </div>
       </div>
 
-      <!-- Quick-Start Situation Strip + Quick Value Cards -->
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-12 space-y-8">
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col justify-between">
-            <div>
-              <span class="inline-block w-8 h-1 rounded-full bg-[#5C2D91] mb-3"></span>
-              <h2 class="text-lg font-bold text-slate-900">Loan Options</h2>
-              <p class="mt-2 text-sm text-slate-600 leading-relaxed">Guidelines for down payments and DTIs across Conventional, FHA, VA, USDA, DPA, and Non-QM (Bank Statement, DSCR, ITIN).</p>
-            </div>
-            <div class="mt-5">
-              <button onclick="navigate('loan-programs')" class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-[#5C2D91] hover:bg-[#410161] text-white text-xs sm:text-sm font-bold transition">
-                Explore Loan Options
-              </button>
-            </div>
+      <!-- Asymmetric Site Navigation Strip (breaks up 3-over-3 grid above Latest Blog) -->
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+          <!-- Left: Compact horizontal row links inside one crisp white panel -->
+          <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 shadow-sm divide-y divide-slate-100 overflow-hidden">
+            <button type="button" onclick="navigate('loan-programs')" style="border-left: 4px solid #5C2D91;" class="group w-full text-left px-6 py-4 sm:py-5 hover:bg-slate-50 transition flex items-center justify-between gap-4">
+              <div>
+                <h2 class="text-base font-extrabold text-slate-900 group-hover:text-[#5C2D91] transition">Loan Options</h2>
+                <p class="mt-0.5 text-xs sm:text-sm text-slate-600">Conventional, FHA, VA, USDA, DPA, and Non-QM (Bank Statement, DSCR, ITIN).</p>
+              </div>
+              <span class="shrink-0 text-lg font-bold text-[#5C2D91] group-hover:translate-x-0.5 transition-transform">→</span>
+            </button>
+
+            <button type="button" onclick="navigate('calculator')" style="border-left: 4px solid #A6CE39;" class="group w-full text-left px-6 py-4 sm:py-5 hover:bg-slate-50 transition flex items-center justify-between gap-4">
+              <div>
+                <h2 class="text-base font-extrabold text-slate-900 group-hover:text-[#5C2D91] transition">Interactive Payment Calculator</h2>
+                <p class="mt-0.5 text-xs sm:text-sm text-slate-600">Real-time PITI, PMI/MIP, VA funding fee, rate heatmap, and cost-of-waiting math.</p>
+              </div>
+              <span class="shrink-0 text-lg font-bold text-[#0A192F] group-hover:translate-x-0.5 transition-transform">→</span>
+            </button>
+
+            <button type="button" onclick="navigate('loan-down-payment')" style="border-left: 4px solid #0A192F;" class="group w-full text-left px-6 py-4 sm:py-5 hover:bg-slate-50 transition flex items-center justify-between gap-4">
+              <div>
+                <h2 class="text-base font-extrabold text-slate-900 group-hover:text-[#5C2D91] transition">The 20% Down Payment Myth</h2>
+                <p class="mt-0.5 text-xs sm:text-sm text-slate-600">Compare 0%–5% down now vs. waiting to save 20%.</p>
+              </div>
+              <span class="shrink-0 text-lg font-bold text-[#0A192F] group-hover:translate-x-0.5 transition-transform">→</span>
+            </button>
           </div>
-          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col justify-between">
-            <div>
-              <span class="inline-block w-8 h-1 rounded-full bg-[#A6CE39] mb-3"></span>
-              <h2 class="text-lg font-bold text-slate-900">Interactive Payment Calculator</h2>
-              <p class="mt-2 text-sm text-slate-600 leading-relaxed">Run real-time PITI, PMI/MIP, VA funding fee, rate heatmap, and 5-year cost-of-waiting scenarios before you shop.</p>
+
+          <!-- Right: Subtle tinted Quick-Start Card -->
+          <div style="background-color: #EEF3F8; border-color: rgba(10, 25, 47, 0.14);" class="lg:col-span-5 text-[#0A192F] rounded-2xl border shadow-sm p-6 sm:p-7 flex flex-col justify-between gap-5">
+            <div class="space-y-2">
+              <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-[#0A192F]">Quick Start</span>
+              <h2 class="text-xl font-extrabold leading-snug text-[#0A192F]">Not sure which loan fits best?</h2>
+              <p class="text-sm text-slate-600 leading-relaxed">Answer 4 quick taps to match with the right loan program for your situation.</p>
             </div>
-            <div class="mt-5">
-              <button onclick="navigate('calculator')" class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">
-                Open Calculator
-              </button>
-            </div>
-          </div>
-          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col justify-between">
-            <div>
-              <span class="inline-block w-8 h-1 rounded-full bg-[#0A192F] mb-3"></span>
-              <h2 class="text-lg font-bold text-slate-900">The 20% Down Payment Myth</h2>
-              <p class="mt-2 text-sm text-slate-600 leading-relaxed">See how little you can actually put down (0%–5%) and compare 3.5% down now vs. saving 20% later.</p>
-            </div>
-            <div class="mt-5">
-              <button onclick="navigate('loan-down-payment')" class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-[#0A192F] hover:bg-[#0F2342] text-white text-xs sm:text-sm font-bold transition">
-                Explore Down Payments
+            <div class="flex flex-wrap gap-2.5">
+              <button type="button" onclick="navigate('quick-match')" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold shadow-sm transition">
+                4-Tap Loan Type Match →
               </button>
             </div>
           </div>
@@ -530,7 +549,7 @@
         <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col justify-between hover:border-[#5C2D91]/50 transition">
           <div>
             <span class="inline-block px-2.5 py-0.5 rounded-full bg-[#5C2D91]/10 text-[#5C2D91] text-[11px] font-bold mb-2">Down Payment Assistance &amp; Grants</span>
-            <h2 class="text-lg font-extrabold text-slate-900">DPA &amp; Zero Down Options</h2>
+            <h2 class="text-lg font-extrabold text-slate-900">Down Payment Assistance</h2>
             <p class="mt-2 text-sm text-slate-600 leading-relaxed">Buy with little to no down payment out of pocket by pairing VA, USDA, or state/local Down Payment Assistance with your mortgage.</p>
           </div>
           <div class="mt-5">
@@ -601,45 +620,28 @@
       <div class="max-w-5xl mx-auto px-4 sm:px-6 py-8 space-y-6">
         <div class="flex flex-wrap items-center justify-between gap-3">
           <div class="flex flex-wrap gap-2" role="tablist" aria-label="Buyer Guide Tabs">
-            <button type="button" onclick="switchLoanTab('guides','down-payment')" data-loan-tab="guides:down-payment" class="loan-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition bg-[#5C2D91] text-white border-[#5C2D91]">
+            <button type="button" onclick="switchLoanTab('guides','down-payment')" data-loan-tab="guides:down-payment" class="loan-tab-btn kb-tab-active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition">
               Down Payment (20% Myth)
             </button>
-            <button type="button" onclick="switchLoanTab('guides','first-time-buyer')" data-loan-tab="guides:first-time-buyer" class="loan-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition bg-white text-slate-700 border-slate-300 hover:border-[#5C2D91]">
+            <button type="button" onclick="switchLoanTab('guides','first-time-buyer')" data-loan-tab="guides:first-time-buyer" class="loan-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition">
               First-Time Homebuyer
             </button>
-            <button type="button" onclick="switchLoanTab('guides','process')" data-loan-tab="guides:process" class="loan-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition bg-white text-slate-700 border-slate-300 hover:border-[#5C2D91]">
+            <button type="button" onclick="switchLoanTab('guides','process')" data-loan-tab="guides:process" class="loan-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition">
               Loan Process &amp; Docs
             </button>
-            <button type="button" onclick="switchLoanTab('guides','partners')" data-loan-tab="guides:partners" class="loan-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition bg-white text-slate-700 border-slate-300 hover:border-[#5C2D91]">
+            <button type="button" onclick="switchLoanTab('guides','dos-donts')" data-loan-tab="guides:dos-donts" class="loan-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition">
+              Do's &amp; Don'ts
+            </button>
+            <button type="button" onclick="switchLoanTab('guides','partners')" data-loan-tab="guides:partners" class="loan-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition">
               Agents &amp; Builders
             </button>
-            <button type="button" onclick="navigate('events')" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition bg-[#0A192F] text-[#A6CE39] border-[#0A192F] hover:bg-[#5C2D91] hover:text-white">
+            <button type="button" onclick="navigate('events')" class="loan-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition">
               Seminars &amp; Events →
             </button>
-          </div>
-          <div class="flex items-center gap-3 text-xs font-semibold">
-            <button onclick="navigate('loan-standard')" class="text-[#5C2D91] hover:underline">Standard &amp; Zero-Down →</button>
-            <button onclick="navigate('loan-nonqm')" class="text-[#5C2D91] hover:underline">Non-QM &amp; Creative →</button>
           </div>
         </div>
 
         <div id="loanPanel-down-payment" data-loan-panel="guides" class="space-y-6">
-<!-- Quick Snapshot Strip -->
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-          <div class="bg-white rounded-xl p-3.5 border border-slate-200 shadow-sm">
-            <div class="text-[10px] font-bold uppercase tracking-wider text-slate-500">Min. Down Payment</div>
-            <div class="text-base font-extrabold text-[#0A192F] mt-0.5">0% – 5% Down</div>
-          </div>
-          <div class="bg-white rounded-xl p-3.5 border border-slate-200 shadow-sm">
-            <div class="text-[10px] font-bold uppercase tracking-wider text-slate-500">Typical DTI</div>
-            <div class="text-base font-extrabold text-[#5C2D91] mt-0.5">Program-Dependent</div>
-          </div>
-          <div class="bg-white rounded-xl p-3.5 border border-slate-200 shadow-sm">
-            <div class="text-[10px] font-bold uppercase tracking-wider text-slate-500">MI / Key Rule</div>
-            <div class="text-base font-extrabold text-emerald-700 mt-0.5">20% Down Is Optional</div>
-          </div>
-        </div>
-
         <!-- The 20% Myth Section -->
         <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-4">
           <span class="text-xs font-bold uppercase tracking-wider text-[#5C2D91]">Busting the Biggest Myth in Real Estate</span>
@@ -780,7 +782,7 @@
                 <span class="px-2.5 py-0.5 rounded-full bg-[#A6CE39]/25 text-[#0A192F] text-[11px] font-bold">Zero Down Payment</span>
               </div>
               <p class="text-sm text-slate-700 leading-relaxed">
-                Eligible buyers can purchase with zero down payment through <button onclick="navigate('loan-va')" class="text-[#5C2D91] font-bold underline">VA loans</button> (veterans and active-duty military, with no monthly PMI), <button onclick="navigate('loan-usda')" class="text-[#5C2D91] font-bold underline">USDA loans</button> (eligible rural and suburban areas), or <button onclick="navigate('loan-dpa')" class="text-[#5C2D91] font-bold underline">DPA &amp; Zero Down Options</button> that pair grants or second liens with FHA or Conventional financing.
+                Eligible buyers can purchase with zero down payment through <button onclick="navigate('loan-va')" class="text-[#5C2D91] font-bold underline">VA loans</button> (veterans and active-duty military, with no monthly PMI), <button onclick="navigate('loan-usda')" class="text-[#5C2D91] font-bold underline">USDA loans</button> (eligible rural and suburban areas), or <button onclick="navigate('loan-dpa')" class="text-[#5C2D91] font-bold underline">Down Payment Assistance</button> that pair grants or second liens with FHA or Conventional financing.
               </p>
             </div>
 
@@ -845,29 +847,11 @@
             <button onclick="navigate('calculator'); if (typeof mcSetProgram === 'function') mcSetProgram('conv');" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-semibold transition">
               Open Calculator
             </button>
-            <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">
-              Get Pre-Qualified ↗
-            </a>
+            <button type="button" onclick="navigate('get-started')" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">Get Started</button>
           </div>
         </div>
         </div>
         <div id="loanPanel-first-time-buyer" data-loan-panel="guides" class="hidden space-y-6">
-<!-- Quick Snapshot Strip -->
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-          <div class="bg-white rounded-xl p-3.5 border border-slate-200 shadow-sm">
-            <div class="text-[10px] font-bold uppercase tracking-wider text-slate-500">Min. Down Payment</div>
-            <div class="text-base font-extrabold text-[#0A192F] mt-0.5">0% – 3.5% Down</div>
-          </div>
-          <div class="bg-white rounded-xl p-3.5 border border-slate-200 shadow-sm">
-            <div class="text-[10px] font-bold uppercase tracking-wider text-slate-500">Typical DTI</div>
-            <div class="text-base font-extrabold text-[#5C2D91] mt-0.5">45% – 56.9%*</div>
-          </div>
-          <div class="bg-white rounded-xl p-3.5 border border-slate-200 shadow-sm">
-            <div class="text-[10px] font-bold uppercase tracking-wider text-slate-500">MI / Key Rule</div>
-            <div class="text-base font-extrabold text-emerald-700 mt-0.5">3-Year Ownership Rule</div>
-          </div>
-        </div>
-
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-3">
             <span class="text-xs font-bold uppercase tracking-wider text-[#5C2D91]">The 3-Year Rule</span>
@@ -922,9 +906,7 @@
             <button onclick="navigate('calculator'); if (typeof mcSetProgram === 'function') mcSetProgram('fha');" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-semibold transition">
               Open Calculator
             </button>
-            <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">
-              Get Pre-Qualified ↗
-            </a>
+            <button type="button" onclick="navigate('get-started')" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">Get Started</button>
           </div>
         </div>
         </div>
@@ -1309,12 +1291,70 @@
             <button onclick="navigate('calculator')" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-semibold transition">
               Payment Estimator
             </button>
-            <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">
-              Get Pre-Qualified ↗
-            </a>
+            <button type="button" onclick="navigate('get-started')" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">Get Started</button>
           </div>
         </div>
         </div>
+        <div id="loanPanel-dos-donts" data-loan-panel="guides" class="hidden space-y-6">
+        <!-- PROMINENT DO'S & DON'TS (AFTER YOU APPLY) -->
+        <div class="rounded-2xl bg-[#0A192F] text-white border-2 border-[#A6CE39] shadow-xl p-5 sm:p-7 space-y-5">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-white/15">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-[#A6CE39] text-[#0A192F] text-[11px] font-extrabold uppercase tracking-wider mb-1.5">Critical Rules After You Apply</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold">Mortgage Do's &amp; Don'ts (Until Keys Are in Hand)</h2>
+              <p class="text-xs sm:text-sm text-slate-300 mt-1">Your pre-qualification is a snapshot of today's credit, income, and assets. Keep it steady until closing.</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <!-- DON'Ts -->
+            <div class="rounded-xl bg-rose-950/60 border border-rose-400/40 p-4 sm:p-5 space-y-3">
+              <div class="flex items-center gap-2 text-rose-300 text-xs font-extrabold uppercase tracking-wider">
+                <span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-rose-500 text-white text-xs">✕</span>
+                <span>DON'T Do This</span>
+              </div>
+              <ul class="space-y-2.5 text-xs sm:text-sm text-slate-100">
+                <li class="flex items-start gap-2"><span class="text-rose-400 font-bold shrink-0">✕</span><span><strong>Don't open new credit</strong> (cards, auto loans, furniture, Buy-Now-Pay-Later, or co-signing).</span></li>
+                <li class="flex items-start gap-2"><span class="text-rose-400 font-bold shrink-0">✕</span><span><strong>Don't deposit unverified cash</strong> or shuffle money between accounts without a paper trail.</span></li>
+                <li class="flex items-start gap-2"><span class="text-rose-400 font-bold shrink-0">✕</span><span><strong>Don't change jobs</strong>, switch from W-2 to 1099/commission, or cut your work hours.</span></li>
+                <li class="flex items-start gap-2"><span class="text-rose-400 font-bold shrink-0">✕</span><span><strong>Don't close old credit cards</strong> or miss any monthly bill payments.</span></li>
+                <li class="flex items-start gap-2"><span class="text-rose-400 font-bold shrink-0">✕</span><span><strong>Don't rack up card balances</strong> or spend your down payment / closing reserves.</span></li>
+                <li class="flex items-start gap-2"><span class="text-rose-400 font-bold shrink-0">✕</span><span><strong>Don't let other places pull your credit</strong> before talking with Brandon.</span></li>
+                <li class="flex items-start gap-2"><span class="text-rose-400 font-bold shrink-0">✕</span><span><strong>Don't try to work on your credit score or pay off/settle debts</strong> in any way you haven't discussed with Brandon first—some moves can actually drop your score or delay closing.</span></li>
+              </ul>
+            </div>
+
+            <!-- DO's (Affirmative Opposites) -->
+            <div class="rounded-xl bg-emerald-950/50 border border-[#A6CE39]/60 p-4 sm:p-5 space-y-3">
+              <div class="flex items-center gap-2 text-[#A6CE39] text-xs font-extrabold uppercase tracking-wider">
+                <span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-[#A6CE39] text-[#0A192F] text-xs">✓</span>
+                <span>DO This Instead</span>
+              </div>
+              <ul class="space-y-2.5 text-xs sm:text-sm text-slate-100">
+                <li class="flex items-start gap-2"><span class="text-[#A6CE39] font-bold shrink-0">✓</span><span><strong>Wait until after closing</strong> to buy furniture, appliances, or a vehicle—and keep credit frozen as-is.</span></li>
+                <li class="flex items-start gap-2"><span class="text-[#A6CE39] font-bold shrink-0">✓</span><span><strong>Keep funds seasoned in one account</strong> and save full PDFs/receipts for any necessary transfers.</span></li>
+                <li class="flex items-start gap-2"><span class="text-[#A6CE39] font-bold shrink-0">✓</span><span><strong>Keep your current job &amp; pay structure steady</strong>—and call Brandon first if anything changes.</span></li>
+                <li class="flex items-start gap-2"><span class="text-[#A6CE39] font-bold shrink-0">✓</span><span><strong>Pay every bill on time</strong> and leave existing credit lines open and undisturbed.</span></li>
+                <li class="flex items-start gap-2"><span class="text-[#A6CE39] font-bold shrink-0">✓</span><span><strong>Keep card utilization low</strong> and leave your cash-to-close + reserve funds untouched.</span></li>
+                <li class="flex items-start gap-2"><span class="text-[#A6CE39] font-bold shrink-0">✓</span><span><strong>Check with Brandon first</strong> before authorizing any new credit inquiry or financial move.</span></li>
+                <li class="flex items-start gap-2"><span class="text-[#A6CE39] font-bold shrink-0">✓</span><span><strong>Follow Brandon's game plan on credit &amp; debts</strong>—ask first before paying off collections, disputing items, or paying down balances so every move helps your loan.</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+          <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <h3 class="text-base sm:text-lg font-extrabold text-[#0A192F]">Not Sure About a Financial Move?</h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Call or text Brandon first before opening accounts, moving funds, or paying off debts—a 2-minute check can save weeks of delays.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2.5">
+              <button type="button" onclick="switchLoanTab('guides','process')" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-[#0A192F] text-xs sm:text-sm font-bold transition">View Full Loan Process →</button>
+              <button type="button" onclick="navigate('get-started')" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">Get Started</button>
+            </div>
+          </div>
+        </div>
+
         <div id="loanPanel-partners" data-loan-panel="guides" class="hidden space-y-6">
           <div class="bg-[#0A192F] text-white rounded-2xl p-6 sm:p-7 flex flex-col md:flex-row md:items-center justify-between gap-4 border border-[#CBB2F5]/30">
             <div>
@@ -1393,15 +1433,11 @@
       <div class="max-w-5xl mx-auto px-4 sm:px-6 py-8 space-y-6">
         <div class="flex flex-wrap items-center justify-between gap-3">
           <div class="flex flex-wrap gap-2" role="tablist" aria-label="Standard Loan Tabs">
-            <button type="button" onclick="switchLoanTab('standard','conventional')" data-loan-tab="standard:conventional" class="loan-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition bg-[#5C2D91] text-white border-[#5C2D91]">Conventional</button>
-            <button type="button" onclick="switchLoanTab('standard','fha')" data-loan-tab="standard:fha" class="loan-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition bg-white text-slate-700 border-slate-300 hover:border-[#5C2D91]">FHA</button>
-            <button type="button" onclick="switchLoanTab('standard','va')" data-loan-tab="standard:va" class="loan-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition bg-white text-slate-700 border-slate-300 hover:border-[#5C2D91]">VA (0% Down)</button>
-            <button type="button" onclick="switchLoanTab('standard','usda')" data-loan-tab="standard:usda" class="loan-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition bg-white text-slate-700 border-slate-300 hover:border-[#5C2D91]">USDA (0% Down)</button>
-            <button type="button" onclick="switchLoanTab('standard','dpa')" data-loan-tab="standard:dpa" class="loan-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition bg-white text-slate-700 border-slate-300 hover:border-[#5C2D91]">DPA &amp; Zero Down</button>
-          </div>
-          <div class="flex items-center gap-3 text-xs font-semibold">
-            <button onclick="navigate('loan-guides')" class="text-[#5C2D91] hover:underline">Buyer Guides →</button>
-            <button onclick="navigate('loan-nonqm')" class="text-[#5C2D91] hover:underline">Non-QM &amp; Creative →</button>
+            <button type="button" onclick="switchLoanTab('standard','conventional')" data-loan-tab="standard:conventional" class="loan-tab-btn kb-tab-active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition">Conventional</button>
+            <button type="button" onclick="switchLoanTab('standard','fha')" data-loan-tab="standard:fha" class="loan-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition">FHA</button>
+            <button type="button" onclick="switchLoanTab('standard','va')" data-loan-tab="standard:va" class="loan-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition">VA (0% Down)</button>
+            <button type="button" onclick="switchLoanTab('standard','usda')" data-loan-tab="standard:usda" class="loan-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition">USDA (0% Down)</button>
+            <button type="button" onclick="switchLoanTab('standard','dpa')" data-loan-tab="standard:dpa" class="loan-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition">DPA &amp; Zero Down</button>
           </div>
         </div>
 
@@ -1466,9 +1502,7 @@
             <button onclick="navigate('calculator'); if (typeof mcSetProgram === 'function') mcSetProgram('conv');" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-semibold transition">
               Open Calculator
             </button>
-            <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">
-              Apply Now ↗
-            </a>
+            <button type="button" onclick="navigate('get-started')" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">Get Started</button>
           </div>
         </div>
         </div>
@@ -1532,9 +1566,7 @@
             <button onclick="navigate('calculator'); if (typeof mcSetProgram === 'function') mcSetProgram('fha');" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-semibold transition">
               Open Calculator
             </button>
-            <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">
-              Apply Now ↗
-            </a>
+            <button type="button" onclick="navigate('get-started')" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">Get Started</button>
           </div>
         </div>
         </div>
@@ -1596,9 +1628,7 @@
             <button onclick="navigate('calculator'); if (typeof mcSetProgram === 'function') mcSetProgram('va');" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-semibold transition">
               Open Calculator
             </button>
-            <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">
-              Apply Now ↗
-            </a>
+            <button type="button" onclick="navigate('get-started')" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">Get Started</button>
           </div>
         </div>
         </div>
@@ -1660,9 +1690,7 @@
             <button onclick="navigate('calculator'); if (typeof mcSetProgram === 'function') mcSetProgram('usda');" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-semibold transition">
               Open Calculator
             </button>
-            <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">
-              Apply Now ↗
-            </a>
+            <button type="button" onclick="navigate('get-started')" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">Get Started</button>
           </div>
         </div>
         </div>
@@ -1717,16 +1745,14 @@
 
         <div class="bg-[#0A192F] text-white rounded-2xl p-6 flex flex-wrap items-center justify-between gap-4">
           <div>
-            <h3 class="text-lg font-bold">Ready to run numbers for DPA &amp; Zero Down Options?</h3>
+            <h3 class="text-lg font-bold">Ready to run numbers for Down Payment Assistance?</h3>
             <p class="text-xs sm:text-sm text-slate-300 mt-0.5">Estimate your monthly payment or get pre-qualified.</p>
           </div>
           <div class="flex flex-wrap gap-2.5">
             <button onclick="navigate('calculator'); if (typeof mcSetProgram === 'function') mcSetProgram('fha');" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-semibold transition">
               Open Calculator
             </button>
-            <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">
-              Apply Now ↗
-            </a>
+            <button type="button" onclick="navigate('get-started')" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">Get Started</button>
           </div>
         </div>
         </div>
@@ -1753,13 +1779,9 @@
       <div class="max-w-5xl mx-auto px-4 sm:px-6 py-8 space-y-6">
         <div class="flex flex-wrap items-center justify-between gap-3">
           <div class="flex flex-wrap gap-2" role="tablist" aria-label="Non-QM Loan Tabs">
-            <button type="button" onclick="switchLoanTab('nonqm','bank-statement')" data-loan-tab="nonqm:bank-statement" class="loan-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition bg-[#5C2D91] text-white border-[#5C2D91]">Bank Statement</button>
-            <button type="button" onclick="switchLoanTab('nonqm','dscr')" data-loan-tab="nonqm:dscr" class="loan-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition bg-white text-slate-700 border-slate-300 hover:border-[#5C2D91]">DSCR Investor</button>
-            <button type="button" onclick="switchLoanTab('nonqm','itin')" data-loan-tab="nonqm:itin" class="loan-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition bg-white text-slate-700 border-slate-300 hover:border-[#5C2D91]">ITIN Loans</button>
-          </div>
-          <div class="flex items-center gap-3 text-xs font-semibold">
-            <button onclick="navigate('loan-guides')" class="text-[#5C2D91] hover:underline">Buyer Guides →</button>
-            <button onclick="navigate('loan-standard')" class="text-[#5C2D91] hover:underline">Standard &amp; Zero-Down →</button>
+            <button type="button" onclick="switchLoanTab('nonqm','bank-statement')" data-loan-tab="nonqm:bank-statement" class="loan-tab-btn kb-tab-active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition">Bank Statement</button>
+            <button type="button" onclick="switchLoanTab('nonqm','dscr')" data-loan-tab="nonqm:dscr" class="loan-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition">DSCR Investor</button>
+            <button type="button" onclick="switchLoanTab('nonqm','itin')" data-loan-tab="nonqm:itin" class="loan-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition">ITIN Loans</button>
           </div>
         </div>
 
@@ -1821,9 +1843,7 @@
             <button onclick="navigate('calculator'); if (typeof mcSetProgram === 'function') { mcSetProgram('conv'); const dp = document.getElementById('mcDownPct'); if (dp) { dp.value = 20; if (typeof mcCalculate === 'function') mcCalculate(); } }" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-semibold transition">
               Open Calculator
             </button>
-            <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">
-              Apply Now ↗
-            </a>
+            <button type="button" onclick="navigate('get-started')" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">Get Started</button>
           </div>
         </div>
         </div>
@@ -1884,9 +1904,7 @@
             <button onclick="navigate('calculator'); if (typeof mcSetProgram === 'function') { mcSetProgram('conv'); const dp = document.getElementById('mcDownPct'); if (dp) { dp.value = 20; if (typeof mcCalculate === 'function') mcCalculate(); } }" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-semibold transition">
               Open Calculator
             </button>
-            <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">
-              Apply Now ↗
-            </a>
+            <button type="button" onclick="navigate('get-started')" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">Get Started</button>
           </div>
         </div>
         </div>
@@ -1946,9 +1964,7 @@
             <button onclick="navigate('calculator'); if (typeof mcSetProgram === 'function') { mcSetProgram('conv'); const dp = document.getElementById('mcDownPct'); if (dp) { dp.value = 20; if (typeof mcCalculate === 'function') mcCalculate(); } }" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-semibold transition">
               Open Calculator
             </button>
-            <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">
-              Apply Now ↗
-            </a>
+            <button type="button" onclick="navigate('get-started')" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">Get Started</button>
           </div>
         </div>
         </div>
@@ -1965,18 +1981,17 @@
             <p class="text-sm text-slate-600 mt-1">Estimate your monthly payment across Conventional, FHA, VA, and USDA financing.</p>
           </div>
           <div class="flex flex-wrap gap-2">
-            <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg bg-ld-lime text-xs sm:text-sm font-bold shadow-sm">Apply Now ↗</a>
-            <a href="tel:5125853153" class="px-3 py-2 rounded-lg bg-[#0A192F] text-white text-xs sm:text-sm font-semibold">Call</a>
+                        <a href="tel:5125853153" class="px-3 py-2 rounded-lg bg-[#0A192F] text-white text-xs sm:text-sm font-semibold">Call</a>
             <a href="sms:5125853153?body=I%20have%20questions%20about%20a%20mortgage%20payment" class="px-3 py-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs sm:text-sm font-semibold">Text</a>
           </div>
         </div>
 
         <!-- Program Tabs -->
         <div id="mcProgTabs" class="grid grid-cols-4 gap-2 mb-6" role="tablist">
-          <button type="button" onclick="mcSetProgram('conv')" data-prog="conv" class="mc-tab tab-active py-2.5 px-2 sm:px-3 rounded-xl border border-slate-300 text-xs sm:text-sm font-bold transition"><span class="sm:hidden">Conv.</span><span class="hidden sm:inline">Conventional</span></button>
-          <button type="button" onclick="mcSetProgram('fha')" data-prog="fha" class="mc-tab bg-white text-slate-700 py-2.5 px-3 rounded-xl border border-slate-300 text-xs sm:text-sm font-bold transition">FHA</button>
-          <button type="button" onclick="mcSetProgram('va')" data-prog="va" class="mc-tab bg-white text-slate-700 py-2.5 px-3 rounded-xl border border-slate-300 text-xs sm:text-sm font-bold transition">VA</button>
-          <button type="button" onclick="mcSetProgram('usda')" data-prog="usda" class="mc-tab bg-white text-slate-700 py-2.5 px-3 rounded-xl border border-slate-300 text-xs sm:text-sm font-bold transition">USDA</button>
+          <button type="button" onclick="mcSetProgram('conv')" data-prog="conv" class="mc-tab tab-active py-2.5 px-2 sm:px-3 rounded-xl border text-xs sm:text-sm font-bold transition"><span class="sm:hidden">Conv.</span><span class="hidden sm:inline">Conventional</span></button>
+          <button type="button" onclick="mcSetProgram('fha')" data-prog="fha" class="mc-tab py-2.5 px-3 rounded-xl border text-xs sm:text-sm font-bold transition">FHA</button>
+          <button type="button" onclick="mcSetProgram('va')" data-prog="va" class="mc-tab py-2.5 px-3 rounded-xl border text-xs sm:text-sm font-bold transition">VA</button>
+          <button type="button" onclick="mcSetProgram('usda')" data-prog="usda" class="mc-tab py-2.5 px-3 rounded-xl border text-xs sm:text-sm font-bold transition">USDA</button>
         </div>
 
         <!-- Calculator Grid -->
@@ -2100,9 +2115,7 @@
               </div>
 
               <div class="mt-6 space-y-2.5">
-                <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="block w-full text-center py-3 px-4 rounded-xl bg-ld-lime font-bold text-sm transition">
-                  Apply Now ↗
-                </a>
+                <button type="button" onclick="navigate('get-started')" class="block w-full text-center py-3 px-4 rounded-xl bg-ld-lime font-bold text-sm transition">Get Started</button>
                 <button type="button" onclick="sendCalcToBrandon()" class="block w-full text-center py-2.5 px-4 rounded-xl bg-white/10 hover:bg-white/20 border border-[#CBB2F5]/30 text-white font-semibold text-xs sm:text-sm transition">
                   Send These Numbers to Brandon
                 </button>
@@ -2197,12 +2210,14 @@
     <!-- ==================== REFINANCE CALCULATOR VIEW ==================== -->
     <section id="view-refinance" class="page-view hidden">
       <div class="bg-gradient-to-br from-[#0A192F] via-[#0F2342] to-[#410161] text-white py-10 sm:py-12">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6">
-          <span class="inline-block px-3 py-1 rounded-full bg-[#A6CE39]/15 text-[#A6CE39] text-xs font-bold mb-2">Break-Even &amp; True Net Wealth Analysis</span>
-          <h1 class="text-3xl sm:text-4xl font-extrabold">Should I Refinance?</h1>
-          <p class="mt-3 text-slate-200 max-w-2xl text-sm sm:text-base">
-            Look beyond just the monthly payment drop. Compare your break-even timeline, amortization reset, PMI removal, and true net equity impact over how long you plan to keep the home.
-          </p>
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-[#A6CE39]/15 text-[#A6CE39] text-xs font-bold mb-2">Break-Even &amp; True Net Wealth Analysis</span>
+            <h1 class="text-3xl sm:text-4xl font-extrabold">Should I Refinance?</h1>
+            <p class="mt-3 text-slate-200 max-w-2xl text-sm sm:text-base">
+              Look beyond just the monthly payment drop. Compare your break-even timeline, amortization reset, PMI removal, and true net equity impact over how long you plan to keep the home.
+            </p>
+          </div>
         </div>
       </div>
 
@@ -2218,17 +2233,14 @@
             <button type="button" onclick="sendRefiToBrandon()" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white text-xs sm:text-sm font-semibold transition">
               Send Numbers to Brandon
             </button>
-            <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">
-              Get Pre-Qualified ↗
-            </a>
           </div>
         </div>
 
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-          <!-- Inputs Column -->
-          <div class="lg:col-span-5 space-y-5">
-            <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm space-y-4">
-              <h2 class="text-base font-extrabold text-[#0A192F] border-b border-slate-100 pb-2">1. Your Current Mortgage</h2>
+        <div class="space-y-6">
+          <!-- Inputs Row (1 & 2 side-by-side on desktop, stacked 1 → 2 on mobile) -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
+            <div class="rounded-2xl p-5 sm:p-6 border shadow-sm space-y-4" style="background-color: #EEF3F8; border-color: rgba(10, 25, 47, 0.14);">
+              <h2 class="text-base font-extrabold text-[#0A192F] border-b border-[#0A192F]/10 pb-2">1. Your Current Mortgage</h2>
               <div class="grid grid-cols-2 gap-3">
                 <div>
                   <label for="rfCurBal" class="block text-xs font-bold text-slate-700 mb-1">Current Balance ($)</label>
@@ -2253,8 +2265,8 @@
               </div>
             </div>
 
-            <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm space-y-4">
-              <h2 class="text-base font-extrabold text-[#5C2D91] border-b border-slate-100 pb-2">2. New Refinance Scenario</h2>
+            <div class="rounded-2xl p-5 sm:p-6 border shadow-sm space-y-4" style="background-color: #F4EFFA; border-color: rgba(92, 45, 145, 0.18);">
+              <h2 class="text-base font-extrabold text-[#5C2D91] border-b border-[#5C2D91]/15 pb-2">2. New Refinance Scenario</h2>
               <div class="grid grid-cols-2 gap-3">
                 <div>
                   <label for="rfNewRate" class="block text-xs font-bold text-slate-700 mb-1">New Rate (%)</label>
@@ -2294,26 +2306,28 @@
             </div>
           </div>
 
-          <!-- Results Column -->
-          <div class="lg:col-span-7 space-y-5">
-            <!-- 4 KPI Cards -->
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-              <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+          <!-- Results Row (3 full-width below 1 & 2) -->
+          <div>
+            <div class="rounded-2xl p-4 sm:p-5 border shadow-sm space-y-4" style="background-color: #F3F8E9; border-color: rgba(166, 206, 57, 0.45);">
+              <h2 class="text-base font-extrabold text-[#0A192F] border-b border-[#A6CE39]/35 pb-2">3. Compare</h2>
+              <!-- 4 KPI Cards -->
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+              <div class="bg-white rounded-xl p-3 border border-slate-200 shadow-sm">
                 <div class="text-[11px] font-bold text-slate-500 uppercase">Monthly Savings</div>
                 <div id="rfKpiMoSave" class="text-xl font-extrabold mt-1 text-emerald-700">+$308/mo</div>
                 <div id="rfKpiLtv" class="text-[11px] text-slate-500 mt-0.5">New LTV: 76.4%</div>
               </div>
-              <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+              <div class="bg-white rounded-xl p-3 border border-slate-200 shadow-sm">
                 <div class="text-[11px] font-bold text-slate-500 uppercase">Break-Even</div>
                 <div id="rfKpiBreakEven" class="text-xl font-extrabold text-[#5C2D91] mt-1">15 mos</div>
                 <div id="rfKpiBreakYrs" class="text-[11px] text-slate-500 mt-0.5">1.3 yrs</div>
               </div>
-              <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+              <div class="bg-white rounded-xl p-3 border border-slate-200 shadow-sm">
                 <div class="text-[11px] font-bold text-slate-500 uppercase">Net Wealth @ Yr <span class="rfStayTxt">7</span></div>
                 <div id="rfKpiNetStay" class="text-xl font-extrabold mt-1 text-emerald-700">+$20,090</div>
                 <div class="text-[11px] text-slate-500 mt-0.5">Incl. balance diff</div>
               </div>
-              <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+              <div class="bg-white rounded-xl p-3 border border-slate-200 shadow-sm">
                 <div class="text-[11px] font-bold text-slate-500 uppercase">Lifetime Interest</div>
                 <div id="rfKpiLifeInt" class="text-xl font-extrabold text-slate-900 mt-1">+$29,713</div>
                 <div id="rfKpiLifeNote" class="text-[11px] text-slate-500 mt-0.5">Interest saved</div>
@@ -2321,7 +2335,7 @@
             </div>
 
             <!-- Side-by-Side Comparison Table -->
-            <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm overflow-x-auto">
+            <div class="bg-white rounded-xl p-4 sm:p-5 border border-slate-200 shadow-sm overflow-x-auto">
               <h3 class="text-base font-extrabold text-slate-900 mb-3">Side-by-Side Comparison</h3>
               <table class="w-full text-xs sm:text-sm text-left">
                 <thead>
@@ -2362,7 +2376,7 @@
             </div>
 
             <!-- Rate Sensitivity Grid -->
-            <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm overflow-x-auto">
+            <div class="bg-white rounded-xl p-4 sm:p-5 border border-slate-200 shadow-sm overflow-x-auto">
               <h3 class="text-base font-extrabold text-slate-900 mb-1">Rate Sensitivity: What If Rates Move?</h3>
               <p class="text-xs text-slate-500 mb-3">See how each 0.25% rate change impacts your monthly payment and break-even timeline.</p>
               <table class="w-full text-xs sm:text-sm text-left">
@@ -2402,6 +2416,7 @@
         </tr></tbody>
               </table>
             </div>
+            </div>
           </div>
         </div>
 
@@ -2409,12 +2424,34 @@
           *Illustrative refinance analysis only; excludes escrow items (property taxes and homeowners insurance, which carry over regardless of loan). New PMI is estimated at 0.50%/yr if new LTV exceeds 80%.
         </p>
 
+      </div>
+    </section>
+
+    <!-- ==================== LIVE MORTGAGE RATES VIEW ==================== -->
+    <section id="view-live-rates" class="page-view hidden">
+      <div class="bg-gradient-to-br from-[#0A192F] via-[#0F2342] to-[#410161] text-white py-10 sm:py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-[#A6CE39]/15 text-[#A6CE39] text-xs font-bold mb-2">Daily Market Snapshot · OBMMI™</span>
+            <h1 class="text-3xl sm:text-4xl font-extrabold">Live Mortgage Rates</h1>
+            <p class="mt-3 text-slate-200 max-w-2xl text-sm sm:text-base">
+              Real locked-rate averages updated daily from Optimal Blue Mortgage Market Indices — check the market pulse, then test any rate directly in your refinance scenario.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-3">
+            <button type="button" onclick="navigate('calculator')" class="shrink-0 inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-slate-100 text-sm font-semibold transition">Payment Calculator</button>
+            <button type="button" onclick="navigate('get-started')" class="shrink-0 inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-ld-lime text-sm font-bold transition">Get Started</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-8 sm:py-10 space-y-6">
         <!-- ==================== WHERE MORTGAGE RATES STAND TODAY (OBMMI™) ==================== -->
-        <div class="pt-6 border-t-2 border-slate-200 space-y-6">
+        <div class="space-y-6">
           <div class="bg-gradient-to-br from-[#0A192F] via-[#0F2342] to-[#410161] text-white rounded-2xl p-6 sm:p-8 shadow-lg space-y-4">
             <div>
               <span class="inline-block px-3 py-1 rounded-full bg-[#A6CE39]/15 text-[#A6CE39] text-xs font-bold mb-2">Daily Market Snapshot · OBMMI™</span>
-              <h2 class="text-2xl sm:text-3xl font-extrabold">Where Mortgage Rates Stand Today</h2>
+              <h2 class="text-2xl sm:text-3xl font-extrabold scroll-mt-24">Where Mortgage Rates Stand Today</h2>
               <p class="mt-2 text-slate-200 text-sm sm:text-base max-w-3xl">
                 Real rate trends, updated daily — not a rough estimate, and not a teaser rate. See the actual market before we talk about your specific scenario.
               </p>
@@ -2437,15 +2474,15 @@
               </div>
               <div class="flex flex-wrap items-center gap-2">
                 <div class="relative">
-                  <input id="obmmiCustomRate" type="number" min="2" max="12" step="0.001" value="7.136" aria-label="Rate from Optimal Blue widget" class="w-24 px-3 py-1.5 rounded-lg bg-white text-[#0A192F] text-xs sm:text-sm font-extrabold">
+                  <input id="liveRatesObmmiRate" type="number" min="2" max="12" step="0.001" value="7.136" aria-label="Rate from Optimal Blue widget" class="w-24 px-3 py-1.5 rounded-lg bg-white text-[#0A192F] text-xs sm:text-sm font-extrabold">
                   <span class="absolute right-2.5 top-1/2 -translate-y-1/2 text-xs font-bold text-slate-500">%</span>
                 </div>
-                <select id="obmmiCustomTerm" aria-label="Loan term" class="px-2.5 py-1.5 rounded-lg bg-white/10 border border-white/20 text-white text-xs sm:text-sm font-bold">
+                <select id="liveRatesObmmiTerm" aria-label="Loan term" class="px-2.5 py-1.5 rounded-lg bg-white/10 border border-white/20 text-white text-xs sm:text-sm font-bold">
                   <option value="30" class="text-slate-900" selected="">30-Yr</option>
                   <option value="15" class="text-slate-900">15-Yr</option>
                 </select>
-                <button type="button" onclick="applyCustomObmmiRate()" class="px-4 py-1.5 rounded-lg bg-ld-lime text-xs sm:text-sm font-bold transition">
-                  Use This Rate in Calculator ↑
+                <button type="button" onclick="applyCustomObmmiRate('liveRatesObmmiRate', 'liveRatesObmmiTerm', true)" class="px-4 py-1.5 rounded-lg bg-ld-lime text-xs sm:text-sm font-bold transition">
+                  Test in Refinance Calculator →
                 </button>
               </div>
             </div>
@@ -2491,9 +2528,7 @@
               <h3 class="text-lg font-bold">Want to Know What This Looks Like for Your File?</h3>
               <p class="text-xs sm:text-sm text-slate-300 mt-0.5">Rates move daily — let's run your actual numbers and see where you land.</p>
             </div>
-            <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">
-              Get My Personalized Rate ↗
-            </a>
+            <button type="button" onclick="navigate('get-started')" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">Get Started</button>
           </div>
 
           <div class="text-[11px] text-slate-500 space-y-1">
@@ -2586,9 +2621,7 @@
             <button onclick="navigate('contact')" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-semibold transition">
               Contact Brandon
             </button>
-            <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">
-              Get Pre-Qualified ↗
-            </a>
+            <button type="button" onclick="navigate('get-started')" class="px-5 py-2.5 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">Get Started</button>
           </div>
         </div>
       </div>
@@ -2830,11 +2863,6 @@
           <img src="https://marketingdata.loandepot.com/associates/bburkhardt.png" alt="Brandon Burkhardt" onerror="this.style.display='none'" class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl object-cover object-top border-2 border-[#5C2D91] shadow-md bg-slate-200 shrink-0">
           <div>
             <h1 class="text-3xl font-extrabold text-slate-900">About Brandon Burkhardt</h1>
-            <p class="mt-1 text-sm font-semibold text-[#5C2D91]">Central Texas</p>
-            <div class="mt-3 flex flex-wrap gap-2.5">
-              <a href="https://bookings.cloud.microsoft/bookwithme/user/5f343589fcd0452d8298f276ba52e118%40loandepot.com?anonymous&amp;ismsaljsauthenabled" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold shadow-sm">Book Time With Me ↗</a>
-              <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-[#0A192F] text-white text-xs sm:text-sm font-semibold">Get Pre-Qualified ↗</a>
-            </div>
           </div>
         </div>
 
@@ -2853,10 +2881,6 @@
             <p>In 2018, I leaped into the mortgage industry. It wasn't an overnight success story; I spent the early days grinding-driving Uber and waiting tables to keep the lights on while building my business. That season taught me exactly what it takes to grit it out and deliver results. Today, I use that same hustle, deep industry knowledge, and banking background to help families navigate the biggest financial decisions of their lives.</p>
           </div>
 
-          <div class="pt-2 flex flex-wrap gap-3">
-            <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-ld-lime text-sm font-bold">Get Pre-Qualified ↗</a>
-            <a href="https://maps.app.goo.gl/eirjrSnhV8ohFEjFA" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-[#0A192F] text-white text-sm font-semibold">Google Business Profile ↗</a>
-          </div>
         </div>
 
         <div id="aboutContactAnchor" class="mt-10 pt-8 border-t border-slate-200">
@@ -2873,9 +2897,7 @@
             <p class="text-sm"><strong>Hours:</strong> Mon–Sat 9:00 AM – 6:00 PM · Sun Closed</p>
             <p class="text-sm"><strong>Google Rating:</strong> 5.0 ★ · <a href="https://maps.app.goo.gl/eirjrSnhV8ohFEjFA" target="_blank" rel="noopener noreferrer" class="text-[#5C2D91] font-semibold hover:underline">View on Google Maps ↗</a></p>
             <div class="pt-2 flex flex-wrap gap-2.5">
-              <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-ld-lime text-sm font-bold">
-                Get Pre-Qualified ↗
-              </a>
+              <button type="button" onclick="navigate('get-started')" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-ld-lime text-sm font-bold">Get Started</button>
               <a href="https://bookings.cloud.microsoft/bookwithme/user/5f343589fcd0452d8298f276ba52e118%40loandepot.com?anonymous&amp;ismsaljsauthenabled" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#5C2D91] hover:bg-[#410161] text-white text-sm font-semibold">
                 Book Time With Me ↗
               </a>
@@ -3022,12 +3044,7 @@
               <button type="button" id="qmOpenProgBtn" class="px-5 py-3 rounded-xl bg-[#5C2D91] hover:bg-[#410161] text-white text-xs sm:text-sm font-bold transition">
                 Explore Recommended Program →
               </button>
-              <button type="button" onclick="qmOpenCalc()" class="px-5 py-3 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">
-                Run in Payment Estimator
-              </button>
-              <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-900 text-xs sm:text-sm font-bold transition">
-                Get Pre-Qualified ↗
-              </a>
+              <button type="button" onclick="navigate('get-started')" class="px-5 py-3 rounded-xl bg-ld-lime text-xs sm:text-sm font-bold transition">Get Started</button>
             </div>
 
             <!-- Send Summary to Brandon -->
@@ -3051,7 +3068,6 @@
     <section id="view-home-search" class="page-view hidden">
       <div class="bg-gradient-to-br from-[#0A192F] via-[#0F2342] to-[#410161] text-white py-10 sm:py-12 px-4 sm:px-6">
         <div class="max-w-5xl mx-auto">
-          <span class="inline-block px-3 py-1 rounded-full bg-[#A6CE39]/20 border border-[#A6CE39]/40 text-[#A6CE39] text-xs font-bold uppercase tracking-wider mb-3">Central Texas Home Search</span>
           <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Search Homes &amp; Check Your Real Payment</h1>
           <p class="mt-2 text-slate-200 max-w-2xl text-sm sm:text-base">Filter by area, price, and loan type—then jump straight to live listings or pre-load that exact price into the Payment Estimator.</p>
         </div>
@@ -3126,21 +3142,501 @@
           <p class="text-xs text-slate-500">Tip: Run your target price in the <strong>Payment Estimator</strong> first so you know your real monthly number (including Central Texas property taxes, HOA, and insurance) before falling in love with a listing.</p>
         </div>
 
-        <!-- Homebot Buyer Search Embed Slot -->
-        <div class="rounded-2xl border-2 border-dashed border-[#5C2D91]/40 bg-[#F3EDFC]/50 p-6 sm:p-8">
-          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
-            <div class="space-y-1.5 max-w-2xl">
-              <span class="inline-block px-2.5 py-0.5 rounded-full bg-[#5C2D91] text-white text-[11px] font-bold uppercase tracking-wider">Coming Soon · Homebot Branded Search</span>
-              <h2 class="text-xl font-extrabold text-[#0A192F]">Ad-Free MLS Search Powered by Homebot</h2>
-              <p class="text-sm text-slate-700 leading-relaxed">
-                Once your Homebot account is active, drop your <strong>Buyer Embed Widget</strong> code right here (from Homebot → <strong>Share → Embed a Widget → Buyer</strong>). Visitors get your branded, ad-free nationwide MLS search with assumable-loan and seller-concession filters—and every lead flows straight into your Homebot dashboard.
-              </p>
+        <!-- Compact link to dedicated Homebot page -->
+        <div class="rounded-2xl border border-[#5C2D91]/25 bg-[#F3EDFC]/50 px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <p class="text-sm text-slate-700"><strong class="text-[#0A192F]">Want ad-free MLS search or monthly equity tracking?</strong> Check out Homebot under <em>Your Home</em>.</p>
+          <button type="button" onclick="navigate('homebot')" class="shrink-0 inline-flex items-center justify-center px-4 py-2 rounded-xl bg-[#5C2D91] hover:bg-[#410161] text-white text-xs font-bold transition">
+            Explore Homebot →
+          </button>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==================== HOMEBOT HOME DIGEST VIEW (#homebot) ==================== -->
+    <section id="view-homebot" class="page-view hidden">
+      <div class="bg-gradient-to-br from-[#0A192F] via-[#0F2342] to-[#410161] text-white py-10 sm:py-12 px-4 sm:px-6">
+        <div class="max-w-5xl mx-auto">
+          <span class="inline-block px-3 py-1 rounded-full bg-[#A6CE39]/20 border border-[#A6CE39]/40 text-[#A6CE39] text-xs font-bold uppercase tracking-wider mb-3">Your Home · Powered by Homebot</span>
+          <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Track Your Home Wealth &amp; Search Smarter</h1>
+          <p class="mt-2 text-slate-200 max-w-2xl text-sm sm:text-base">Free, personalized insights for Central Texas homeowners and buyers—no spam, no pop-up ads, and real math tailored to your actual numbers.</p>
+        </div>
+      </div>
+
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-10 space-y-8">
+        <!-- Benefits Grid -->
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-7 space-y-4">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#5C2D91]/10 text-[#5C2D91] text-xs font-bold uppercase tracking-wider">For Homeowners</div>
+            <h2 class="text-xl font-extrabold text-[#0A192F]">Your Monthly Home Finance Digest</h2>
+            <p class="text-sm text-slate-600 leading-relaxed">Think of it like a personalized monthly statement for your biggest asset—helping you see exactly where your equity stands and when a smart move opens up.</p>
+            <ul class="space-y-2.5 text-sm text-slate-700">
+              <li class="flex items-start gap-2.5"><span class="text-[#A6CE39] font-extrabold">✓</span><span><strong>Estimated Home Value &amp; Equity:</strong> Track monthly value swings, net equity, and payoff progress in one glance.</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-[#A6CE39] font-extrabold">✓</span><span><strong>Refinance &amp; Cash-Out Scenarios:</strong> Run quick "what-if" math on extra principal payments, lowering your rate, or tapping equity.</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-[#A6CE39] font-extrabold">✓</span><span><strong>Rental &amp; Purchasing Power:</strong> See estimated short- and long-term rental potential or what upgrading could look like.</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-[#A6CE39] font-extrabold">✓</span><span><strong>Neighborhood Market Pulse:</strong> Keep tabs on local Central Texas buyer demand without digging through MLS spreadsheets.</span></li>
+            </ul>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-7 space-y-4">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#A6CE39]/20 text-[#0A192F] text-xs font-bold uppercase tracking-wider">For Homebuyers</div>
+            <h2 class="text-xl font-extrabold text-[#0A192F]">Ad-Free Search Built Around Real Math</h2>
+            <p class="text-sm text-slate-600 leading-relaxed">Skip cluttered portals that sell your phone number to five random agents. Browse live listings with financing clarity built directly into every home.</p>
+            <ul class="space-y-2.5 text-sm text-slate-700">
+              <li class="flex items-start gap-2.5"><span class="text-[#A6CE39] font-extrabold">✓</span><span><strong>Nationwide, Ad-Free Listings:</strong> Clean browsing focused on the home and neighborhood—zero competing lender ads.</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-[#A6CE39] font-extrabold">✓</span><span><strong>Creative Financing Filters:</strong> Spot listings open to seller concessions, rate buydowns, or assumable loans faster.</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-[#A6CE39] font-extrabold">✓</span><span><strong>Per-Listing Payment Breakdown:</strong> Compare estimated monthly costs side-by-side before scheduling a tour.</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-[#A6CE39] font-extrabold">✓</span><span><strong>Direct Line to Brandon:</strong> Flag a home you love and get a custom payment &amp; pre-qualification scenario fast.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Homebot Join Now Widget Placeholders -->
+        <div class="grid md:grid-cols-2 gap-6">
+          <!-- Homeowner Join Now Widget Slot -->
+          <div class="rounded-2xl border-2 border-dashed border-[#5C2D91]/40 bg-[#F3EDFC]/50 p-6 sm:p-7 flex flex-col justify-between gap-5">
+            <div class="space-y-2">
+              <span class="inline-block px-2.5 py-0.5 rounded-full bg-[#5C2D91] text-white text-[11px] font-bold uppercase tracking-wider">Widget Slot · Homeowners</span>
+              <h3 class="text-lg font-extrabold text-[#0A192F]">Join Homebot for Your Free Home Report</h3>
+              <p class="text-sm text-slate-700 leading-relaxed">Paste your Homebot <strong>Homeowner Join Now</strong> embed widget right here (from Homebot → <strong>Share → Embed a Widget → Homeowner</strong>) so owners can enter their address and start getting monthly equity reports.</p>
             </div>
-            <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center justify-center px-5 py-3 rounded-xl bg-[#0A192F] hover:bg-slate-800 text-white text-sm font-bold transition">
-              Get Pre-Qualified ↗
+            <!-- HOMEBOT HOMEOWNER WIDGET EMBED SLOT: Paste your Homeowner widget script/embed snippet directly below -->
+            <div class="rounded-xl bg-white/80 border border-dashed border-[#5C2D91]/30 px-4 py-6 text-center text-xs font-semibold text-slate-500">
+              Homeowner "Join Now" Widget Placeholder
+            </div>
+          </div>
+
+          <!-- Buyer Join Now Widget Slot -->
+          <div class="rounded-2xl border-2 border-dashed border-[#A6CE39]/70 bg-[#A6CE39]/10 p-6 sm:p-7 flex flex-col justify-between gap-5">
+            <div class="space-y-2">
+              <span class="inline-block px-2.5 py-0.5 rounded-full bg-[#0A192F] text-[#A6CE39] text-[11px] font-bold uppercase tracking-wider">Widget Slot · Buyers</span>
+              <h3 class="text-lg font-extrabold text-[#0A192F]">Join Homebot for Ad-Free Home Search</h3>
+              <p class="text-sm text-slate-700 leading-relaxed">Paste your Homebot <strong>Buyer Join Now</strong> embed widget right here (from Homebot → <strong>Share → Embed a Widget → Buyer</strong>) so buyers can jump straight into your branded MLS search experience.</p>
+            </div>
+            <!-- HOMEBOT BUYER WIDGET EMBED SLOT: Paste your Buyer widget script/embed snippet directly below -->
+            <div class="rounded-xl bg-white/80 border border-dashed border-[#0A192F]/25 px-4 py-6 text-center text-xs font-semibold text-slate-500">
+              Buyer "Join Now" Widget Placeholder
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Cross-Links -->
+        <div class="bg-[#0A192F] text-white rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-5">
+          <div class="space-y-1.5 max-w-xl">
+            <h2 class="text-xl font-extrabold">Want to Run Numbers Right Now?</h2>
+            <p class="text-sm text-slate-300">Start exploring Central Texas listings or plug a target price straight into the Payment Estimator—no signup required.</p>
+          </div>
+          <div class="flex flex-wrap gap-3 shrink-0">
+            <button type="button" onclick="navigate('home-search')" class="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-sm font-bold transition">Home Search Launcher</button>
+            <button type="button" onclick="navigate('calculator')" class="px-5 py-2.5 rounded-xl bg-[#A6CE39] hover:bg-[#96BE2B] text-[#0A192F] text-sm font-extrabold transition">Payment Estimator →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==================== GET STARTED INTAKE QUESTIONNAIRE (#get-started) ==================== -->
+    <section id="view-get-started" class="page-view hidden bg-slate-50 min-h-[calc(100vh-4rem)]">
+      <div class="bg-gradient-to-br from-[#0A192F] via-[#0F2342] to-[#410161] text-white py-8 sm:py-10 px-4 sm:px-6">
+        <div class="max-w-2xl mx-auto text-center">
+          <span class="inline-block px-3 py-1 rounded-full bg-[#A6CE39]/20 border border-[#A6CE39]/40 text-[#A6CE39] text-xs font-bold uppercase tracking-wider mb-2">Loan Questionnaire</span>
+          <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Get Started with Brandon</h1>
+          <p class="mt-1.5 text-sm text-slate-200">Quick 2–3 minute questionnaire so I can run accurate numbers before we talk.</p>
+        </div>
+      </div>
+
+      <div class="max-w-2xl mx-auto px-4 sm:px-6 py-8 sm:py-10">
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <!-- Progress Bar -->
+          <div id="gsProgressWrap" class="hidden px-6 pt-5 pb-2">
+            <div class="flex items-center justify-between text-xs font-semibold text-slate-500 mb-1.5">
+              <span id="gsStepLabel">Step 1 of 11</span>
+              <span id="gsStepPct" class="text-[#5C2D91] font-bold">9%</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-slate-100 overflow-hidden">
+              <div id="gsProgressBar" class="h-full bg-gradient-to-r from-[#5C2D91] to-[#A6CE39] transition-all duration-300" style="width:9%"></div>
+            </div>
+          </div>
+
+          <!-- STEP 0: Welcome -->
+          <div data-gs-step="0" class="gs-step p-7 sm:p-10 text-center space-y-5">
+            <div class="w-16 h-16 mx-auto rounded-2xl bg-[#5C2D91]/10 flex items-center justify-center text-3xl" aria-hidden="true">🏡</div>
+            <div class="space-y-2.5 max-w-md mx-auto">
+              <h2 class="text-2xl font-extrabold text-[#0A192F]">I'm Brandon with loanDepot</h2>
+              <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                Fill out my quick Loan Questionnaire below. It takes about <strong>2–3 minutes</strong> and lets me pull together tailored loan options and real payment numbers before we hop on a call.
+              </p>
+              <div class="inline-block px-4 py-2 rounded-xl bg-amber-50 border border-amber-200 text-amber-900 text-xs font-semibold">
+                This is <strong>NOT</strong> a loan application or credit check. No SSN or bank info collected.
+              </div>
+            </div>
+            <div class="pt-2 flex flex-col items-center gap-3">
+              <button type="button" onclick="gsGo(1)" class="w-full sm:w-auto px-10 py-3.5 rounded-xl bg-[#A6CE39] hover:bg-[#96BE2B] text-[#0A192F] text-base font-extrabold shadow-sm transition">
+                START →
+              </button>
+              <button id="gsResumeBtn" type="button" onclick="gsLoadDraft()" class="hidden text-xs font-bold text-[#5C2D91] hover:underline">
+                Resume your saved draft →
+              </button>
+            </div>
+          </div>
+
+          <!-- STEP 1: Goal -->
+          <div data-gs-step="1" class="gs-step hidden p-6 sm:p-8 space-y-5">
+            <h2 class="text-xl font-extrabold text-[#0A192F]">What are you looking to do?</h2>
+            <div class="grid sm:grid-cols-2 gap-3">
+              <button type="button" onclick="gsPick('goal','Buy a Home',2)" class="gs-opt text-left p-4 rounded-xl border-2 border-slate-200 hover:border-[#5C2D91] hover:bg-[#5C2D91]/5 transition font-semibold text-slate-800">🏠 Buy a primary home</button>
+              <button type="button" onclick="gsPick('goal','Refinance',2)" class="gs-opt text-left p-4 rounded-xl border-2 border-slate-200 hover:border-[#5C2D91] hover:bg-[#5C2D91]/5 transition font-semibold text-slate-800">🔄 Refinance my current home</button>
+              <button type="button" onclick="gsPick('goal','Investment / Second Home',2)" class="gs-opt text-left p-4 rounded-xl border-2 border-slate-200 hover:border-[#5C2D91] hover:bg-[#5C2D91]/5 transition font-semibold text-slate-800">📈 Investment or second home</button>
+              <button type="button" onclick="gsPick('goal','Just Exploring Options',2)" class="gs-opt text-left p-4 rounded-xl border-2 border-slate-200 hover:border-[#5C2D91] hover:bg-[#5C2D91]/5 transition font-semibold text-slate-800">💡 Just exploring options</button>
+            </div>
+            <div class="pt-2 flex justify-between items-center">
+              <button type="button" onclick="gsGo(0)" class="text-sm font-semibold text-slate-500 hover:text-slate-800">← Back</button>
+              <button type="button" onclick="gsSaveDraft(this)" class="text-xs font-semibold text-[#5C2D91] hover:underline">Save draft</button>
+            </div>
+          </div>
+
+          <!-- STEP 2: Property Type -->
+          <div data-gs-step="2" class="gs-step hidden p-6 sm:p-8 space-y-5">
+            <div>
+              <h2 class="text-xl font-extrabold text-[#0A192F]">What type of home are you looking to buy?</h2>
+              <p class="mt-1 text-sm text-slate-600">What type of property are you thinking? 🏠</p>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-3">
+              <button type="button" onclick="gsPick('propertyType','Single Family Home',3)" class="gs-opt text-left p-4 rounded-xl border-2 border-slate-200 hover:border-[#5C2D91] hover:bg-[#5C2D91]/5 transition font-semibold text-slate-800">🏡 Single Family Home</button>
+              <button type="button" onclick="gsPick('propertyType','Townhouse/Condo',3)" class="gs-opt text-left p-4 rounded-xl border-2 border-slate-200 hover:border-[#5C2D91] hover:bg-[#5C2D91]/5 transition font-semibold text-slate-800">🏘️ Townhouse/Condo</button>
+              <button type="button" onclick="gsPick('propertyType','Multi-Unit (2-4 Unit)',3)" class="gs-opt text-left p-4 rounded-xl border-2 border-slate-200 hover:border-[#5C2D91] hover:bg-[#5C2D91]/5 transition font-semibold text-slate-800">🏢 Multi-Unit (2-4 Unit)</button>
+              <button type="button" onclick="gsPick('propertyType','Raw Land',3)" class="gs-opt text-left p-4 rounded-xl border-2 border-slate-200 hover:border-[#5C2D91] hover:bg-[#5C2D91]/5 transition font-semibold text-slate-800">🌿 Raw Land</button>
+            </div>
+            <div class="pt-2 flex justify-between items-center">
+              <button type="button" onclick="gsGo(1)" class="text-sm font-semibold text-slate-500 hover:text-slate-800">← Back</button>
+              <button type="button" onclick="gsSaveDraft(this)" class="text-xs font-semibold text-[#5C2D91] hover:underline">Save draft</button>
+            </div>
+          </div>
+
+          <!-- STEP 3: Why are you looking to buy? -->
+          <div data-gs-step="3" class="gs-step hidden p-6 sm:p-8 space-y-5">
+            <div>
+              <h2 class="text-xl font-extrabold text-[#0A192F]">Why are you looking to buy?</h2>
+              <p class="mt-1 text-sm text-slate-600">What's sparking the move? Understanding your 'why' helps us find the perfect fit for your needs! 🎯</p>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-3">
+              <button type="button" onclick="gsPickReason('Tired of Renting')" class="gs-opt text-left p-4 rounded-xl border-2 border-slate-200 hover:border-[#5C2D91] hover:bg-[#5C2D91]/5 transition font-semibold text-slate-800">🔑 Tired of Renting</button>
+              <button type="button" onclick="gsPickReason('Need More Space')" class="gs-opt text-left p-4 rounded-xl border-2 border-slate-200 hover:border-[#5C2D91] hover:bg-[#5C2D91]/5 transition font-semibold text-slate-800">📦 Need More Space</button>
+              <button type="button" onclick="gsPickReason('Job Relocation')" class="gs-opt text-left p-4 rounded-xl border-2 border-slate-200 hover:border-[#5C2D91] hover:bg-[#5C2D91]/5 transition font-semibold text-slate-800">💼 Job Relocation</button>
+              <button type="button" onclick="gsPickReason('Better Schools')" class="gs-opt text-left p-4 rounded-xl border-2 border-slate-200 hover:border-[#5C2D91] hover:bg-[#5C2D91]/5 transition font-semibold text-slate-800">🎓 Better Schools</button>
+              <button type="button" onclick="gsPickReason('Want to be Closer to Family')" class="gs-opt text-left p-4 rounded-xl border-2 border-slate-200 hover:border-[#5C2D91] hover:bg-[#5C2D91]/5 transition font-semibold text-slate-800">❤️ Want to be Closer to Family</button>
+              <button type="button" onclick="gsPickReason('Other Reasons')" class="gs-opt text-left p-4 rounded-xl border-2 border-slate-200 hover:border-[#5C2D91] hover:bg-[#5C2D91]/5 transition font-semibold text-slate-800">✨ Other Reasons</button>
+            </div>
+            <div class="pt-2 flex justify-between items-center">
+              <button type="button" onclick="gsGo(2)" class="text-sm font-semibold text-slate-500 hover:text-slate-800">← Back</button>
+              <button type="button" onclick="gsSaveDraft(this)" class="text-xs font-semibold text-[#5C2D91] hover:underline">Save draft</button>
+            </div>
+          </div>
+
+          <!-- STEP 4: Timeline -->
+          <div data-gs-step="4" class="gs-step hidden p-6 sm:p-8 space-y-5">
+            <h2 class="text-xl font-extrabold text-[#0A192F]">What's your target timeline?</h2>
+            <div class="grid sm:grid-cols-2 gap-3">
+              <button type="button" onclick="gsPick('timeline','Under contract / ASAP',5)" class="gs-opt text-left p-4 rounded-xl border-2 border-slate-200 hover:border-[#5C2D91] hover:bg-[#5C2D91]/5 transition font-semibold text-slate-800">⚡ Under contract / ASAP</button>
+              <button type="button" onclick="gsPick('timeline','1–3 months',5)" class="gs-opt text-left p-4 rounded-xl border-2 border-slate-200 hover:border-[#5C2D91] hover:bg-[#5C2D91]/5 transition font-semibold text-slate-800">📅 Within 1–3 months</button>
+              <button type="button" onclick="gsPick('timeline','3–6 months',5)" class="gs-opt text-left p-4 rounded-xl border-2 border-slate-200 hover:border-[#5C2D91] hover:bg-[#5C2D91]/5 transition font-semibold text-slate-800">🗓️ 3–6 months out</button>
+              <button type="button" onclick="gsPick('timeline','6+ months / Planning',5)" class="gs-opt text-left p-4 rounded-xl border-2 border-slate-200 hover:border-[#5C2D91] hover:bg-[#5C2D91]/5 transition font-semibold text-slate-800">🧭 6+ months / planning ahead</button>
+            </div>
+            <div class="pt-2 flex justify-between items-center">
+              <button type="button" onclick="gsGo(3)" class="text-sm font-semibold text-slate-500 hover:text-slate-800">← Back</button>
+              <button type="button" onclick="gsSaveDraft(this)" class="text-xs font-semibold text-[#5C2D91] hover:underline">Save draft</button>
+            </div>
+          </div>
+
+          <!-- STEP 5: First-Time Buyer & Veteran Status -->
+          <div data-gs-step="5" class="gs-step hidden p-6 sm:p-8 space-y-5">
+            <h2 class="text-xl font-extrabold text-[#0A192F]">A couple quick program checks</h2>
+            <div class="space-y-4">
+              <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">First-time homebuyer?</div>
+                <div class="grid grid-cols-2 gap-3">
+                  <button type="button" onclick="gsSetField('firstTime','Yes',this,'.gs-ft')" class="gs-ft p-3 rounded-xl border-2 border-slate-200 text-sm font-semibold text-slate-800 hover:border-[#5C2D91] transition">Yes</button>
+                  <button type="button" onclick="gsSetField('firstTime','No',this,'.gs-ft')" class="gs-ft p-3 rounded-xl border-2 border-slate-200 text-sm font-semibold text-slate-800 hover:border-[#5C2D91] transition">No</button>
+                </div>
+              </div>
+              <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Veteran, Active Military, or Eligible Spouse?</div>
+                <div class="grid grid-cols-2 gap-3">
+                  <button type="button" onclick="gsSetField('military','Yes (VA eligible)',this,'.gs-va')" class="gs-va p-3 rounded-xl border-2 border-slate-200 text-sm font-semibold text-slate-800 hover:border-[#5C2D91] transition">Yes</button>
+                  <button type="button" onclick="gsSetField('military','No',this,'.gs-va')" class="gs-va p-3 rounded-xl border-2 border-slate-200 text-sm font-semibold text-slate-800 hover:border-[#5C2D91] transition">No</button>
+                </div>
+              </div>
+            </div>
+            <div class="pt-3 flex items-center justify-between gap-2">
+              <button type="button" onclick="gsGo(4)" class="text-sm font-semibold text-slate-500 hover:text-slate-800">← Back</button>
+              <div class="flex items-center gap-3">
+                <button type="button" onclick="gsSaveDraft(this)" class="text-xs font-semibold text-[#5C2D91] hover:underline">Save draft</button>
+                <button type="button" onclick="gsGo(6)" class="px-6 py-2.5 rounded-xl bg-[#5C2D91] hover:bg-[#410161] text-white text-sm font-bold transition">NEXT →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 6: Area, Price & Down Payment -->
+          <div data-gs-step="6" class="gs-step hidden p-6 sm:p-8 space-y-5">
+            <h2 class="text-xl font-extrabold text-[#0A192F]">Target area &amp; rough numbers</h2>
+            <div class="space-y-4">
+              <div>
+                <label for="gsLocation" class="block text-xs font-bold text-slate-700 mb-1.5">City or ZIP Code</label>
+                <input id="gsLocation" type="text" placeholder="e.g., Leander, TX or 78641" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#5C2D91]">
+              </div>
+              <div>
+                <label for="gsPrice" class="block text-xs font-bold text-slate-700 mb-1.5">Estimated Home Price / Loan Amount</label>
+                <select id="gsPrice" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#5C2D91]">
+                  <option value="Under $350,000">Under $350,000</option>
+                  <option value="$350,000 – $500,000" selected>$350,000 – $500,000</option>
+                  <option value="$500,000 – $750,000">$500,000 – $750,000</option>
+                  <option value="$750,000 – $1,000,000">$750,000 – $1,000,000</option>
+                  <option value="Over $1,000,000">Over $1,000,000</option>
+                  <option value="Not sure yet">Not sure yet</option>
+                </select>
+              </div>
+              <div>
+                <label for="gsDown" class="block text-xs font-bold text-slate-700 mb-1.5">Estimated Down Payment / Cash Available</label>
+                <select id="gsDown" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#5C2D91]">
+                  <option value="0% / Down Payment Assistance">0% / Interested in DPA</option>
+                  <option value="3% – 5%">3% – 5%</option>
+                  <option value="10% – 15%">10% – 15%</option>
+                  <option value="20% or more">20% or more</option>
+                  <option value="Refinance / Not sure">Refinance / Not sure yet</option>
+                </select>
+              </div>
+            </div>
+            <div class="pt-3 flex items-center justify-between gap-2">
+              <button type="button" onclick="gsGo(5)" class="text-sm font-semibold text-slate-500 hover:text-slate-800">← Back</button>
+              <div class="flex items-center gap-3">
+                <button type="button" onclick="gsSaveDraft(this)" class="text-xs font-semibold text-[#5C2D91] hover:underline">Save draft</button>
+                <button type="button" onclick="gsGo(7)" class="px-6 py-2.5 rounded-xl bg-[#5C2D91] hover:bg-[#410161] text-white text-sm font-bold transition">NEXT →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 7: Credit & Income Type -->
+          <div data-gs-step="7" class="gs-step hidden p-6 sm:p-8 space-y-5">
+            <h2 class="text-xl font-extrabold text-[#0A192F]">Credit &amp; income snapshot</h2>
+            <div class="space-y-4">
+              <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Estimated credit score</div>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+                  <button type="button" onclick="gsSetField('credit','740+',this,'.gs-cr')" class="gs-cr p-3 rounded-xl border-2 border-slate-200 text-sm font-semibold hover:border-[#5C2D91] transition">740+</button>
+                  <button type="button" onclick="gsSetField('credit','700–739',this,'.gs-cr')" class="gs-cr p-3 rounded-xl border-2 border-slate-200 text-sm font-semibold hover:border-[#5C2D91] transition">700–739</button>
+                  <button type="button" onclick="gsSetField('credit','660–699',this,'.gs-cr')" class="gs-cr p-3 rounded-xl border-2 border-slate-200 text-sm font-semibold hover:border-[#5C2D91] transition">660–699</button>
+                  <button type="button" onclick="gsSetField('credit','620–659',this,'.gs-cr')" class="gs-cr p-3 rounded-xl border-2 border-slate-200 text-sm font-semibold hover:border-[#5C2D91] transition">620–659</button>
+                  <button type="button" onclick="gsSetField('credit','Under 620',this,'.gs-cr')" class="gs-cr p-3 rounded-xl border-2 border-slate-200 text-sm font-semibold hover:border-[#5C2D91] transition">Under 620</button>
+                  <button type="button" onclick="gsSetField('credit','Not sure',this,'.gs-cr')" class="gs-cr p-3 rounded-xl border-2 border-slate-200 text-sm font-semibold hover:border-[#5C2D91] transition">Not sure</button>
+                </div>
+              </div>
+              <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Primary income type</div>
+                <div class="grid grid-cols-2 gap-2.5">
+                  <button type="button" onclick="gsSetField('income','W-2 Employee',this,'.gs-inc')" class="gs-inc p-3 rounded-xl border-2 border-slate-200 text-sm font-semibold hover:border-[#5C2D91] transition">W-2 Employee</button>
+                  <button type="button" onclick="gsSetField('income','Self-Employed / 1099',this,'.gs-inc')" class="gs-inc p-3 rounded-xl border-2 border-slate-200 text-sm font-semibold hover:border-[#5C2D91] transition">Self-Employed / 1099</button>
+                  <button type="button" onclick="gsSetField('income','Business Owner / Mix',this,'.gs-inc')" class="gs-inc p-3 rounded-xl border-2 border-slate-200 text-sm font-semibold hover:border-[#5C2D91] transition">Business Owner / Mix</button>
+                  <button type="button" onclick="gsSetField('income','Retired / Fixed Income',this,'.gs-inc')" class="gs-inc p-3 rounded-xl border-2 border-slate-200 text-sm font-semibold hover:border-[#5C2D91] transition">Retired / Fixed Income</button>
+                </div>
+              </div>
+            </div>
+            <div class="pt-3 flex items-center justify-between gap-2">
+              <button type="button" onclick="gsGo(6)" class="text-sm font-semibold text-slate-500 hover:text-slate-800">← Back</button>
+              <div class="flex items-center gap-3">
+                <button type="button" onclick="gsSaveDraft(this)" class="text-xs font-semibold text-[#5C2D91] hover:underline">Save draft</button>
+                <button type="button" onclick="gsGo(8)" class="px-6 py-2.5 rounded-xl bg-[#5C2D91] hover:bg-[#410161] text-white text-sm font-bold transition">NEXT →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 8: Monthly Rent (conditional) & Monthly Debt Payments -->
+          <div data-gs-step="8" class="gs-step hidden p-6 sm:p-8 space-y-6">
+            <!-- Rent check + conditional monthly rent amount -->
+            <div class="space-y-3 pb-5 border-b border-slate-200">
+              <div class="text-xs font-bold uppercase tracking-wider text-slate-500">Do you currently pay rent?</div>
+              <div class="grid grid-cols-2 gap-3">
+                <button type="button" onclick="gsSetRent('Yes',this)" class="gs-rent p-3 rounded-xl border-2 border-slate-200 text-sm font-semibold text-slate-800 hover:border-[#5C2D91] transition">Yes</button>
+                <button type="button" onclick="gsSetRent('No',this)" class="gs-rent p-3 rounded-xl border-2 border-slate-200 text-sm font-semibold text-slate-800 hover:border-[#5C2D91] transition">No</button>
+              </div>
+              <div id="gsRentAmountWrap" class="hidden pt-2">
+                <label for="gsRentAmount" class="block text-xs font-bold text-slate-700 mb-1.5">How much are you paying in rent per month?</label>
+                <input id="gsRentAmount" type="text" inputmode="decimal" placeholder="$2,000/month" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#5C2D91]">
+              </div>
+            </div>
+
+            <!-- Total Monthly Debt Payments -->
+            <div class="space-y-2">
+              <h2 class="text-xl font-extrabold text-[#0A192F]">What are your total Monthly Debt Payments?</h2>
+              <p class="text-sm text-slate-600 leading-relaxed">What's your total monthly debt? Include car payments, student loans, credit cards, child support, etc. This helps us calculate your buying power! 💳</p>
+              <p class="text-xs text-slate-500">Add up all your monthly payments: car loans, student loans, credit cards (minimum payments), child support, personal loans, etc. Don't include rent or utilities.</p>
+              <input id="gsMonthlyDebt" type="text" inputmode="decimal" placeholder="$500/month" class="mt-2 w-full px-3.5 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#5C2D91]">
+            </div>
+
+            <div class="pt-3 flex flex-wrap items-center justify-between gap-2">
+              <button type="button" onclick="gsGo(7)" class="text-sm font-semibold text-slate-500 hover:text-slate-800">← Back</button>
+              <div class="flex items-center gap-3">
+                <button type="button" onclick="gsSaveDraft(this)" class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 text-xs font-bold hover:border-[#5C2D91] transition">Save draft</button>
+                <button type="button" onclick="gsGo(9)" class="px-6 py-2.5 rounded-xl bg-[#5C2D91] hover:bg-[#410161] text-white text-sm font-bold transition">NEXT</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 9: Personal Details (1003 prep) -->
+          <div data-gs-step="9" class="gs-step hidden p-6 sm:p-8 space-y-5">
+            <div>
+              <h2 class="text-xl font-extrabold text-[#0A192F]">A few quick personal details</h2>
+              <p class="mt-1 text-sm text-slate-600">Required on the official 1003 application — quick to answer now, saves a back-and-forth later.</p>
+            </div>
+
+            <div class="space-y-4">
+              <div>
+                <div class="text-xs font-bold text-slate-700 mb-2">Citizenship <span class="text-rose-600">*</span></div>
+                <div class="grid gap-2">
+                  <button type="button" onclick="gsSetField('citizenship','U.S. Citizen',this,'.gs-cit')" class="gs-cit text-left p-3 rounded-xl border-2 border-slate-200 text-sm font-semibold text-slate-800 hover:border-[#5C2D91] transition">U.S. Citizen</button>
+                  <button type="button" onclick="gsSetField('citizenship','Permanent Resident Alien',this,'.gs-cit')" class="gs-cit text-left p-3 rounded-xl border-2 border-slate-200 text-sm font-semibold text-slate-800 hover:border-[#5C2D91] transition">Permanent Resident Alien</button>
+                  <button type="button" onclick="gsSetField('citizenship','Non-Permanent Resident Alien',this,'.gs-cit')" class="gs-cit text-left p-3 rounded-xl border-2 border-slate-200 text-sm font-semibold text-slate-800 hover:border-[#5C2D91] transition">Non-Permanent Resident Alien</button>
+                </div>
+              </div>
+
+              <div>
+                <div class="text-xs font-bold text-slate-700 mb-2">Marital Status <span class="text-rose-600">*</span></div>
+                <div class="grid gap-2">
+                  <button type="button" onclick="gsSetField('marital','Married',this,'.gs-mar')" class="gs-mar text-left p-3 rounded-xl border-2 border-slate-200 text-sm font-semibold text-slate-800 hover:border-[#5C2D91] transition">Married</button>
+                  <button type="button" onclick="gsSetField('marital','Unmarried (single, divorced, widowed)',this,'.gs-mar')" class="gs-mar text-left p-3 rounded-xl border-2 border-slate-200 text-sm font-semibold text-slate-800 hover:border-[#5C2D91] transition">Unmarried (single, divorced, widowed)</button>
+                  <button type="button" onclick="gsSetField('marital','Separated',this,'.gs-mar')" class="gs-mar text-left p-3 rounded-xl border-2 border-slate-200 text-sm font-semibold text-slate-800 hover:border-[#5C2D91] transition">Separated</button>
+                </div>
+              </div>
+
+              <div>
+                <label for="gsDependents" class="block text-xs font-bold text-slate-700 mb-1.5">Number of dependents</label>
+                <input id="gsDependents" type="number" min="0" max="20" placeholder="0" class="w-32 px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#5C2D91]">
+              </div>
+
+              <div>
+                <label for="gsNotes" class="block text-xs font-bold text-slate-700 mb-1.5">Any Additional Information that can be helpful?</label>
+                <textarea id="gsNotes" rows="3" placeholder="Examples: I may have a co-signer, I am starting a new job, I am selling my house to buy a new one, etc." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#5C2D91]"></textarea>
+              </div>
+            </div>
+
+            <div id="gsStep9Error" class="hidden text-xs font-semibold text-rose-700 bg-rose-50 border border-rose-200 rounded-xl p-3"></div>
+            <div class="pt-2 flex flex-wrap items-center justify-between gap-2">
+              <button type="button" onclick="gsGo(8)" class="text-sm font-semibold text-slate-500 hover:text-slate-800">← Back</button>
+              <div class="flex items-center gap-3">
+                <button type="button" onclick="gsSaveDraft(this)" class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 text-xs font-bold hover:border-[#5C2D91] transition">Save draft</button>
+                <button type="button" onclick="gsNextFromPersonal()" class="px-6 py-2.5 rounded-xl bg-[#5C2D91] hover:bg-[#410161] text-white text-sm font-bold transition">NEXT →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 10: Contact Info -->
+          <div data-gs-step="10" class="gs-step hidden p-6 sm:p-8 space-y-4">
+            <h2 class="text-xl font-extrabold text-[#0A192F]">Where should I send your options?</h2>
+            <p class="text-xs text-slate-500">No SSN, birth date, or bank info needed here—those only go through loanDepot's encrypted portal.</p>
+            <div class="grid sm:grid-cols-2 gap-3.5">
+              <div>
+                <label for="gsName" class="block text-xs font-bold text-slate-700 mb-1">Full Name <span class="text-rose-600">*</span></label>
+                <input id="gsName" type="text" required placeholder="Jane Doe" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#5C2D91]">
+              </div>
+              <div>
+                <label for="gsPhone" class="block text-xs font-bold text-slate-700 mb-1">Phone Number <span class="text-rose-600">*</span></label>
+                <input id="gsPhone" type="tel" required placeholder="(512) 555-0123" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#5C2D91]">
+              </div>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-3.5">
+              <div>
+                <label for="gsEmail" class="block text-xs font-bold text-slate-700 mb-1">Email Address <span class="text-rose-600">*</span></label>
+                <input id="gsEmail" type="email" required placeholder="you@example.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#5C2D91]">
+              </div>
+              <div>
+                <label for="gsPref" class="block text-xs font-bold text-slate-700 mb-1">Best way to reach you?</label>
+                <select id="gsPref" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#5C2D91]">
+                  <option value="Text Message" selected>Text Message</option>
+                  <option value="Phone Call">Phone Call</option>
+                  <option value="Email">Email</option>
+                </select>
+              </div>
+            </div>
+            <div id="gsStep10Error" class="hidden text-xs font-semibold text-rose-700 bg-rose-50 border border-rose-200 rounded-xl p-3"></div>
+            <div class="pt-2 flex flex-wrap items-center justify-between gap-2">
+              <button type="button" onclick="gsGo(9)" class="text-sm font-semibold text-slate-500 hover:text-slate-800">← Back</button>
+              <div class="flex items-center gap-3">
+                <button type="button" onclick="gsSaveDraft(this)" class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 text-xs font-bold hover:border-[#5C2D91] transition">Save draft</button>
+                <button type="button" onclick="gsOpenReview()" class="px-6 py-2.5 rounded-xl bg-[#5C2D91] hover:bg-[#410161] text-white text-sm font-bold transition">Review Summary →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 11: Review Summary + Consent + Submit -->
+          <form id="gsForm" onsubmit="gsSubmit(event)" data-gs-step="11" class="gs-step hidden p-6 sm:p-8 space-y-5">
+            <div>
+              <h2 class="text-xl font-extrabold text-[#0A192F]">Review Your Answers</h2>
+              <p class="mt-1 text-xs text-slate-500">Double-check everything below before submitting your questionnaire.</p>
+            </div>
+
+            <div id="gsSummaryBox" class="rounded-xl border border-slate-200 divide-y divide-slate-100 overflow-hidden text-sm"></div>
+
+            <!-- Equal Housing Lender & Marketing Consent Box -->
+            <div class="rounded-xl bg-slate-50 border border-slate-200 p-4 space-y-3 text-xs text-slate-600 leading-relaxed">
+              <div class="flex items-center gap-2 font-bold text-[#0A192F]">
+                <span aria-hidden="true">🏠</span>
+                <span>Equal Housing Lender</span>
+              </div>
+              <p>
+                By selecting "Submit Questionnaire", you agree to receive automated, promotional and personalized marketing communication from <strong>Brandon Burkhardt, NMLS #917247</strong>, <strong>loanDepot, LLC NMLS #174457</strong>. We do not sell or share your data. Msg and data rates may apply. Reply STOP to opt-out.
+              </p>
+              <div class="text-[11px] font-semibold text-slate-500 flex flex-wrap gap-x-2 gap-y-1">
+                <a href="https://www.loandepot.com/privacy" target="_blank" rel="noopener noreferrer" class="hover:text-[#5C2D91] underline">Privacy Policy</a>
+                <span>·</span>
+                <a href="https://www.loandepot.com/terms" target="_blank" rel="noopener noreferrer" class="hover:text-[#5C2D91] underline">Terms of Service</a>
+                <span>·</span>
+                <a href="https://www.nmlsconsumeraccess.org/" target="_blank" rel="noopener noreferrer" class="hover:text-[#5C2D91] underline">Licensing</a>
+              </div>
+              <label class="flex items-start gap-2.5 pt-2 border-t border-slate-200 cursor-pointer text-slate-800 font-semibold">
+                <input id="gsConsent" type="checkbox" required class="mt-0.5 w-4 h-4 accent-[#5C2D91]">
+                <span>I have read and agree to the terms above.</span>
+              </label>
+            </div>
+
+            <div id="gsError" class="hidden text-xs font-semibold text-rose-700 bg-rose-50 border border-rose-200 rounded-xl p-3"></div>
+
+            <div class="pt-1 flex flex-wrap items-center justify-between gap-3">
+              <button type="button" onclick="gsGo(10)" class="text-sm font-semibold text-slate-500 hover:text-slate-800">← Back</button>
+              <button id="gsSubmitBtn" type="submit" class="px-7 py-3 rounded-xl bg-[#A6CE39] hover:bg-[#96BE2B] text-[#0A192F] text-sm font-extrabold shadow-sm transition">
+                Submit Questionnaire
+              </button>
+            </div>
+          </form>
+
+          <!-- STEP 12: Confirmation -->
+          <div data-gs-step="12" class="gs-step hidden p-7 sm:p-10 text-center space-y-5">
+            <div class="w-16 h-16 mx-auto rounded-full bg-[#A6CE39]/25 text-[#0A192F] flex items-center justify-center text-3xl font-extrabold">✓</div>
+            <div class="space-y-2 max-w-md mx-auto">
+              <h2 class="text-2xl font-extrabold text-[#0A192F]">Got it — thank you!</h2>
+              <p id="gsDoneMsg" class="text-sm text-slate-600 leading-relaxed">Your answers have been sent to Brandon. I'll review them and reach out shortly with tailored options.</p>
+            </div>
+            <div class="flex flex-col sm:flex-row justify-center gap-3 pt-2">
+              <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="px-6 py-3 rounded-xl bg-[#5C2D91] hover:bg-[#410161] text-white text-sm font-bold transition">
+                Complete Official Application ↗
+              </a>
+              <button type="button" onclick="gsReset()" class="px-5 py-3 rounded-xl border border-slate-300 text-slate-700 text-sm font-semibold hover:border-[#5C2D91] transition">
+                Start Over
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Separate Direct Application Card -->
+        <div class="mt-5 bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-7 space-y-3">
+          <div class="space-y-1">
+            <h3 class="text-base font-extrabold text-[#0A192F]">Ready for the full application?</h3>
+            <p class="text-xs sm:text-sm text-slate-600">Skip the questionnaire and go straight to my loanDepot secure online application.</p>
+          </div>
+          <div>
+            <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-6 py-3 rounded-xl bg-[#5C2D91] hover:bg-[#410161] text-white text-sm font-bold shadow-sm transition">
+              Apply Now <span aria-hidden="true">↗</span>
             </a>
           </div>
-          <!-- HOMEBOT EMBED SLOT: Paste your Homebot Buyer Widget script/embed snippet directly below -->
         </div>
       </div>
     </section>
@@ -3161,7 +3657,7 @@
           </div>
         </div>
 
-        <div id="tpEditor" contenteditable="true" oninput="tpSaveDraft()" data-placeholder="Paste your blog post or video script here…" class="min-h-[340px] max-h-[55vh] overflow-y-auto rounded-2xl bg-[#0A192F] border border-slate-700 focus:border-[#A6CE39] focus:outline-none p-5 sm:p-7 text-slate-100 text-base sm:text-lg leading-relaxed space-y-3 [&amp;_h1]:text-2xl [&amp;_h1]:font-extrabold [&amp;_h1]:text-[#A6CE39] [&amp;_h2]:text-xl [&amp;_h2]:font-bold [&amp;_h2]:text-[#CBB2F5] [&amp;_h3]:text-lg [&amp;_h3]:font-bold [&amp;_h3]:text-white [&amp;_strong]:text-white [&amp;_strong]:font-bold [&amp;_ul]:list-disc [&amp;_ul]:pl-6 [&amp;_ol]:list-decimal [&amp;_ol]:pl-6" data-loaded="1"><div _ngcontent-ng-c1884571801="" class="container"><message-content _ngcontent-ng-c1884571801="" _nghost-ng-c2884866960="" id="message-content-id-r_22cd12bb540213f6" class="ng-star-inserted"><div _ngcontent-ng-c2884866960="" inline-copy-host="" class="markdown markdown-main-panel md-content enable-luminous-fast-follows enable-updated-hr-color stronger tutor-markdown-rendering" id="model-response-message-contentr_22cd12bb540213f6" aria-busy="false" aria-live="polite" dir="ltr" style="--animation-duration: 400ms; --fade-animation-function: ease-out;"><p dir="ltr" data-path-to-node="0">Hey y'all, welcome back! I've got a big personal update at the end, plus current rates and a wild mortgage story.</p><p dir="ltr" data-path-to-node="1">First, two quick year-end reminders:</p><ul dir="ltr" data-path-to-node="2"><li><p dir="ltr" data-path-to-node="2,0,0">If you bought your home this year, make sure your Texas Homestead Exemption is ready to file—it’s free, one-and-done, and protects your property taxes.</p></li><li><p dir="ltr" data-path-to-node="2,1,0">Check your escrow account so if taxes or insurance jumped, you can pay a shortage early in a lump sum instead of taking a higher monthly payment next year.</p></li></ul><p dir="ltr" data-path-to-node="3">Now for a crazy deal:</p><ul dir="ltr" data-path-to-node="4"><li id="p-rc_11c751ffcd18fb33-20"><p dir="ltr" data-path-to-node="4,0,0" id="p-rc_11c751ffcd18fb33-21"><span data-path-to-node="4,0,0,0">I had a family member who was a contractor buy a rough metal hunter’s cabin—no insulation, broken solar, sketchy wiring, and off-grid utilities—that the first appraiser flagged hard, so he negotiated a 180-day contract, spent about $60K rebuilding it with his family in under six weeks, got a local appraiser who valued it over $100K above the sales price, and we closed two days later</span><span data-path-to-node="4,0,0,1"><response-element class="no-md" ng-version="0.0.0-PLACEHOLDER" _nghost-ng-c1616022055=""><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><source-footnote _ngcontent-ng-c1616022055="" _nghost-ng-c353407923="" class="ng-star-inserted"><sup _ngcontent-ng-c353407923="" class="superscript"><!----></sup></source-footnote><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----></response-element></span><span data-path-to-node="4,0,0,2">.</span><sources-carousel-inline ng-version="0.0.0-PLACEHOLDER" _nghost-ng-c2598773803=""><!----></sources-carousel-inline></p></li></ul><p dir="ltr" data-path-to-node="5">As for rates, here are Optimal Blue’s actual locked-in averages as of mid-December 2026:</p><ul dir="ltr" data-path-to-node="6"><li><p dir="ltr" data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">30-Year Conforming:</b> ~7.12% to 7.14%</p></li><li><p dir="ltr" data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">15-Year Conforming:</b> ~6.49%</p></li><li><p dir="ltr" data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">30-Year FHA:</b> ~6.93% to 7.01%</p></li><li><p dir="ltr" data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">30-Year VA:</b> ~6.82%</p></li></ul><p dir="ltr" data-path-to-node="7">If you're in the mid-to-high 7s, let's run the numbers. If you already have a low rate and need cash, let's look at a HELOC instead of touching your first mortgage.</p><p dir="ltr" data-path-to-node="8">Finally, the big news: I’ve officially moved over to loanDepot here in Cedar Park! That means stronger tech, faster turnarounds—like home equity loans in as fast as 5 days—and loanDepot’s Lifetime Guarantee with zero lender fees on eligible future refinances.</p><p dir="ltr" data-path-to-node="9">Before I wrap up, Merry Christmas and Happy New Year to you and your family! And here’s my quick piece of advice heading into January: don't make a New Year's resolution. The turn of the year is about as useful as a rotary phone when it comes to holding yourself accountable. Instead, just make a choice on what you want to do—or stop doing—and take action. For me, that was finally deciding to start working out. It wasn’t about the calendar; it was just choosing to show up and do it. And once you actually take action on what you’ve been wanting to do, you’re going to feel SO much better.</p><p dir="ltr" data-path-to-node="10">Reach out anytime to run numbers for 2027. Keep the faith, and that's all I got!</p></div><!----></message-content><!----><!----></div></div>
+        <div id="tpEditor" contenteditable="true" oninput="tpSaveDraft()" data-placeholder="Paste your blog post or video script here…" class="min-h-[340px] max-h-[55vh] overflow-y-auto rounded-2xl bg-[#0A192F] border border-slate-700 focus:border-[#A6CE39] focus:outline-none p-5 sm:p-7 text-slate-100 text-base sm:text-lg leading-relaxed space-y-3 [&amp;_h1]:text-2xl [&amp;_h1]:font-extrabold [&amp;_h1]:text-[#A6CE39] [&amp;_h2]:text-xl [&amp;_h2]:font-bold [&amp;_h2]:text-[#CBB2F5] [&amp;_h3]:text-lg [&amp;_h3]:font-bold [&amp;_h3]:text-white [&amp;_strong]:text-white [&amp;_strong]:font-bold [&amp;_ul]:list-disc [&amp;_ul]:pl-6 [&amp;_ol]:list-decimal [&amp;_ol]:pl-6" data-loaded="1"><p dir="ltr" data-path-to-node="0">Hey y'all, welcome back! I've got a big personal update at the end, plus current rates and a wild mortgage story.</p><p dir="ltr" data-path-to-node="1">First, two quick year-end reminders:</p><ul dir="ltr" data-path-to-node="2"><li><p dir="ltr" data-path-to-node="2,0,0">If you bought your home this year, make sure your Texas Homestead Exemption is ready to file—it’s free, one-and-done, and protects your property taxes.</p></li><li><p dir="ltr" data-path-to-node="2,1,0">Check your escrow account so if taxes or insurance jumped, you can pay a shortage early in a lump sum instead of taking a higher monthly payment next year.</p></li></ul><p dir="ltr" data-path-to-node="3">Now for a crazy deal:</p><ul dir="ltr" data-path-to-node="4"><li id="p-rc_11c751ffcd18fb33-23"><p dir="ltr" data-path-to-node="4,0,0" id="p-rc_11c751ffcd18fb33-24"><span data-path-to-node="4,0,0,0">I had a family member who was a contractor buy a rough metal hunter’s cabin—no insulation, broken solar, sketchy wiring, and off-grid utilities—that the first appraiser flagged hard, so he negotiated a 180-day contract, spent about $60K rebuilding it with his family in under six weeks, got a local appraiser who valued it over $100K above the sales price, and we closed two days later</span><span data-path-to-node="4,0,0,1"><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><source-footnote _ngcontent-ng-c1616022055="" _nghost-ng-c353407923="" class="ng-star-inserted"><sup _ngcontent-ng-c353407923="" class="superscript"><!----></sup></source-footnote><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----></span><span data-path-to-node="4,0,0,2">.</span><sources-carousel-inline ng-version="0.0.0-PLACEHOLDER" _nghost-ng-c2598773803=""><!----></sources-carousel-inline></p></li></ul><p dir="ltr" data-path-to-node="5">As for rates, here are Optimal Blue’s actual locked-in averages as of mid-December 2026:</p><ul dir="ltr" data-path-to-node="6"><li><p dir="ltr" data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">30-Year Conforming:</b> ~7.12% to 7.14%</p></li><li><p dir="ltr" data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">15-Year Conforming:</b> ~6.49%</p></li><li><p dir="ltr" data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">30-Year FHA:</b> ~6.93% to 7.01%</p></li><li><p dir="ltr" data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">30-Year VA:</b> ~6.82%</p></li></ul><p dir="ltr" data-path-to-node="7">If you're in the mid-to-high 7s, let's run the numbers. If you already have a low rate and need cash, let's look at a HELOC instead of touching your first mortgage.</p><p dir="ltr" data-path-to-node="8">Finally, the big news: I’ve officially moved over to loanDepot here in Cedar Park! That means stronger tech, faster turnarounds—like home equity loans in as fast as 5 days—and loanDepot’s Lifetime Guarantee with zero lender fees on eligible future refinances.</p><p dir="ltr" data-path-to-node="9">Before I wrap up, Merry Christmas and Happy New Year to you and your family! And here’s my quick piece of advice heading into January: don't make a New Year's resolution. The turn of the year is about as useful as a rotary phone when it comes to holding yourself accountable. Instead, just make a choice on what you want to do—or stop doing—and take action. For me, that was finally deciding to start working out. It wasn’t about the calendar; it was just choosing to show up and do it. And once you actually take action on what you’ve been wanting to do, you’re going to feel SO much better.</p><p dir="ltr" data-path-to-node="10">Reach out anytime to run numbers for 2027. Keep the faith, and that's all I got!</p></div>
 
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-[#0A192F] border border-slate-800 rounded-2xl p-4 sm:p-5">
           <div class="flex flex-wrap items-center gap-5 text-xs text-slate-300">
@@ -3177,7 +3673,7 @@
             </label>
             <label class="flex items-center gap-2">
               <span class="font-bold text-slate-200">Width</span>
-              <input id="tpInitWidth" type="range" min="40" max="100" value="80" oninput="tpSyncWidth(this.value)" class="w-24 accent-[#A6CE39]" />
+              <input id="tpInitWidth" type="range" min="40" max="100" value="80" oninput="tpSyncWidth(this.value)" class="w-24 accent-[#A6CE39]">
               <span id="tpInitWidthVal" class="font-mono text-[#A6CE39] w-10">80%</span>
             </label>
             <label class="inline-flex items-center gap-2 cursor-pointer">
@@ -3214,7 +3710,7 @@
             </label>
             <label class="flex items-center gap-1.5">
               <span class="text-slate-400 font-semibold">Width</span>
-              <input id="tpWidth" type="range" min="40" max="100" value="80" oninput="tpSyncWidth(this.value)" class="w-20 sm:w-24 accent-[#A6CE39]" />
+              <input id="tpWidth" type="range" min="40" max="100" value="80" oninput="tpSyncWidth(this.value)" class="w-20 sm:w-24 accent-[#A6CE39]">
               <span id="tpWidthVal" class="font-mono text-[#A6CE39] w-9">80%</span>
             </label>
             <label class="inline-flex items-center gap-1.5 cursor-pointer text-slate-300">
@@ -3254,7 +3750,7 @@
       <div id="bmBody" class="mt-5 space-y-4 text-sm sm:text-base text-slate-700 leading-relaxed"></div>
       <div id="bmRelated" class="hidden mt-8 pt-6 border-t border-slate-200"></div>
       <div class="mt-6 pt-4 border-t border-slate-200 flex justify-between items-center">
-        <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-[#5C2D91] hover:underline">Get Pre-Qualified ↗</a>
+        <button type="button" onclick="closeBlogModal(); navigate('get-started')" class="text-sm font-bold text-[#5C2D91] hover:underline">Get Started</button>
         <button onclick="closeBlogModal()" class="px-4 py-2 rounded-lg bg-[#0A192F] text-white text-sm font-semibold">Close</button>
       </div>
     </div>
@@ -3296,9 +3792,7 @@
             <button onclick="navigate('partners')" class="hover:text-[#A6CE39] transition">Agents &amp; Builders</button>
             <button onclick="navigate('about')" class="hover:text-[#A6CE39] transition">About &amp; Contact</button>
           </div>
-          <a href="https://www.loandepot.com/loan-officers/bburkhardt/" target="_blank" rel="noopener noreferrer" class="inline-flex justify-center items-center px-4 py-2 rounded-lg bg-ld-lime text-xs font-bold">
-            Get Pre-Qualified ↗
-          </a>
+          <button type="button" onclick="navigate('get-started')" class="inline-flex justify-center items-center px-4 py-2 rounded-lg bg-ld-lime text-xs font-bold">Get Started</button>
           <div class="flex flex-wrap items-center justify-center sm:justify-end gap-x-3 gap-y-2 text-xs text-slate-300">
             <a href="tel:5125853153" class="inline-flex items-center gap-1 font-semibold hover:text-[#A6CE39] transition"><span>📞</span><span>Call Me</span></a>
             <span class="text-slate-600">·</span>
@@ -3576,9 +4070,17 @@
 
     // ==================== NAVIGATION & SEO ====================
     const VIEW_META = {
+      'live-rates': {
+        title: 'Live Mortgage Rates (OBMMI™) | Brandon Burkhardt',
+        desc: 'Daily locked-rate mortgage market averages powered by Optimal Blue OBMMI™. Track 30-year and 15-year Conforming, Jumbo, FHA, VA, and USDA rate trends.'
+      },
       home: {
         title: 'Brandon Burkhardt | Central Texas Home Loans',
         desc: 'Central Texas mortgage lending with Brandon Burkhardt. Compare Conventional, FHA, VA, and USDA loans.'
+      },
+      'dos-donts': {
+        title: "Mortgage Do's & Don'ts | Brandon Burkhardt",
+        desc: 'Critical rules to follow from pre-qualification through closing day so your credit, income, and assets stay approved.'
       },
       process: {
         title: 'The Complete Mortgage Loan Process | Brandon Burkhardt',
@@ -3591,6 +4093,14 @@
       'home-search': {
         title: 'Central Texas Home Search & Payment Launcher | Brandon Burkhardt',
         desc: 'Filter Central Texas homes by area, price, and loan type—then open live listings or pre-load your exact price into the Payment Estimator.'
+      },
+      homebot: {
+        title: 'Homebot Home Wealth Digest & Ad-Free Search | Brandon Burkhardt',
+        desc: 'Free monthly home equity tracking for Central Texas homeowners and ad-free branded home search for buyers, powered by Homebot.'
+      },
+      'get-started': {
+        title: 'Get Started — Loan Questionnaire | Brandon Burkhardt',
+        desc: 'Quick 2-minute mortgage questionnaire to help Brandon Burkhardt prepare personalized Central Texas loan options.'
       },
       'quick-match': {
         title: '4-Tap Loan Quick Match | Brandon Burkhardt',
@@ -3622,6 +4132,7 @@
 
     const LOAN_ROUTE_MAP = {
       'process': ['loan-guides', 'guides', 'process'],
+      'dos-donts': ['loan-guides', 'guides', 'dos-donts'],
       'partners': ['loan-guides', 'guides', 'partners'],
       'loan-process': ['loan-guides', 'guides', 'process'],
       'loan-down-payment': ['loan-guides', 'guides', 'down-payment'],
@@ -3791,6 +4302,7 @@ ${notes}`);
 
     const LOAN_TAB_TO_ROUTE = {
       'guides:process': 'process',
+      'guides:dos-donts': 'dos-donts',
       'guides:partners': 'partners',
       'guides:down-payment': 'loan-down-payment',
       'guides:first-time-buyer': 'loan-first-time-buyer',
@@ -3825,12 +4337,7 @@ ${notes}`);
       });
       document.querySelectorAll(`[data-loan-tab^="${group}:"]`).forEach(btn => {
         const isActive = btn.dataset.loanTab === `${group}:${tabKey}`;
-        btn.classList.toggle('bg-[#5C2D91]', isActive);
-        btn.classList.toggle('text-white', isActive);
-        btn.classList.toggle('border-[#5C2D91]', isActive);
-        btn.classList.toggle('bg-white', !isActive);
-        btn.classList.toggle('text-slate-700', !isActive);
-        btn.classList.toggle('border-slate-300', !isActive);
+        btn.classList.toggle('kb-tab-active', isActive);
       });
       if (!skipHash) {
         const route = LOAN_TAB_TO_ROUTE[`${group}:${tabKey}`];
@@ -3838,7 +4345,21 @@ ${notes}`);
       }
     }
 
+    function closeHeaderDropdowns() {
+      const active = document.activeElement;
+      if (active && typeof active.blur === 'function' && active.closest('header .group')) {
+        active.blur();
+      }
+      document.querySelectorAll('header .group').forEach(g => {
+        g.classList.add('nav-dd-closed');
+      });
+    }
+    document.querySelectorAll('header .group').forEach(g => {
+      g.addEventListener('mouseleave', () => g.classList.remove('nav-dd-closed'));
+    });
+
     function navigate(view, skipHash) {
+      closeHeaderDropdowns();
       const scrollToContact = (view === 'contact');
       const loanRoute = LOAN_ROUTE_MAP[view];
       const actualView = scrollToContact ? 'about' : (loanRoute ? loanRoute[0] : view);
@@ -3851,6 +4372,7 @@ ${notes}`);
         const isMatch = nav === view || nav === actualView
           || (actualView.startsWith('loan-') && nav === 'loan-programs')
           || (actualView === 'refinance' && nav === 'calculator')
+          || (actualView === 'live-rates' && nav === 'calculator')
           || (actualView === 'events' && nav === 'blog');
         if (isMatch) {
           btn.classList.add('bg-[#5C2D91]', 'text-white');
@@ -4194,10 +4716,38 @@ ${notes}`);
         });
       }
       const escHtml = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-      const inlineMd = s => escHtml(s)
-        .replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer" class="text-[#5C2D91] font-semibold underline">$1</a>')
-        .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
-        .replace(/\*([^*]+)\*/g, '<em>$1</em>');
+      const escAttr = s => escHtml(s).replace(/"/g, '&quot;');
+      const inlineMd = s => {
+        const ph = [];
+        const stash = h => { ph.push(h); return `\x00PH${ph.length - 1}\x00`; };
+        let out = escHtml(s);
+        // Inline images ![alt](src)
+        out = out.replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g, (m, alt, src) => {
+          if (!/^(https?:\/\/|\/|\.{1,2}\/)/.test(src)) return m;
+          const cap = alt.trim() ? `<figcaption class="mt-2 text-xs text-slate-500 text-center italic">${alt.trim()}</figcaption>` : '';
+          return stash(`<figure class="my-4"><img src="${escAttr(src)}" alt="${escAttr(alt.trim())}" loading="lazy" class="w-full rounded-xl border border-slate-200 shadow-sm object-cover" />${cap}</figure>`);
+        });
+        // Markdown links [label](url) supporting http(s), /, #, mailto:, tel:
+        out = out.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, label, url) => {
+          if (!/^(https?:\/\/|\/|#|mailto:|tel:|\.{1,2}\/)/.test(url)) return m;
+          const isExt = /^https?:\/\//.test(url);
+          const extra = isExt ? ' target="_blank" rel="noopener noreferrer"' : '';
+          return stash(`<a href="${escAttr(url)}"${extra} class="text-[#5C2D91] font-semibold underline break-words">${label}</a>`);
+        });
+        // Bare pasted URLs https://... or http://...
+        out = out.replace(/(https?:\/\/[^\s<]+)/g, (m, rawUrl) => {
+          let url = rawUrl;
+          let trail = '';
+          while (url && /[.,;:!?)]$/.test(url)) { trail = url.slice(-1) + trail; url = url.slice(0, -1); }
+          return stash(`<a href="${escAttr(url)}" target="_blank" rel="noopener noreferrer" class="text-[#5C2D91] font-semibold underline break-words">${url}</a>`) + trail;
+        });
+        out = out
+          .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+          .replace(/\*([^*]+)\*/g, '<em>$1</em>')
+          .replace(/`([^`]+)`/g, '<code class="bg-slate-100 px-1.5 py-0.5 rounded text-sm">$1</code>');
+        ph.forEach((h, i) => { out = out.replace(`\x00PH${i}\x00`, h); });
+        return out;
+      };
       const blocks = bodyText.trim().split(/\n\s*\n/).filter(Boolean);
       const bodyHtml = blocks.map(blk => {
         const t = blk.trim();
@@ -4208,6 +4758,7 @@ ${notes}`);
           const items = t.split(/\r?\n/).map(li => `<li>${inlineMd(li.replace(/^[-*]\s+/, ''))}</li>`).join('');
           return `<ul class="list-disc pl-5 space-y-1">${items}</ul>`;
         }
+        if (/^!\[[^\]]*\]\([^)\s]+\)$/.test(t)) return inlineMd(t);
         return `<p>${inlineMd(t.replace(/\r?\n/g, ' '))}</p>`;
       }).join('');
       const plainPars = blocks.map(b => b.replace(/[#*_`]/g, '').trim()).filter(Boolean);
@@ -4220,6 +4771,7 @@ ${notes}`);
         seoDesc: meta.seoDesc || '',
         focusKw: meta.focusKw || '',
         date: meta.date || '2026-12-01',
+        coverImage: (meta.coverImage || '').trim(),
         excerpt: meta.excerpt || (plainPars[0] ? plainPars[0].slice(0, 160) + '...' : ''),
         body: plainPars,
         bodyHtml: bodyHtml
@@ -4386,6 +4938,7 @@ ${notes}`);
         <article onclick="openBlogPostUrl('${slugAttr}', '${p.id}')"
                  class="group cursor-pointer bg-white rounded-2xl p-6 border border-slate-200 hover:border-[#5C2D91] shadow-sm hover:shadow-md transition flex flex-col justify-between">
           <div>
+            ${p.coverImage ? `<img src="${p.coverImage}" alt="${p.title.replace(/"/g, '&quot;')}" loading="lazy" class="w-full h-40 object-cover rounded-xl border border-slate-100 mb-3" />` : ''}
             <div class="flex items-center justify-between gap-2">
               <button type="button" onclick="event.stopPropagation(); openBlogByCategory('${catAttr}')"
                       class="text-xs font-bold uppercase tracking-wider text-[#5C2D91] hover:underline text-left cursor-pointer"
@@ -4424,7 +4977,8 @@ ${notes}`);
       document.getElementById('bmCat').textContent = post.category;
       document.getElementById('bmTitle').textContent = post.title;
       document.getElementById('bmDate').textContent = post.date;
-      document.getElementById('bmBody').innerHTML = post.bodyHtml || post.body.map(par => `<p>${par}</p>`).join('');
+      const modalCover = post.coverImage ? `<img src="${post.coverImage}" alt="${post.title.replace(/"/g, '&quot;')}" class="w-full max-h-72 object-cover rounded-xl border border-slate-200 mb-4" />` : '';
+      document.getElementById('bmBody').innerHTML = modalCover + (post.bodyHtml || post.body.map(par => `<p>${par}</p>`).join(''));
       const relWrap = document.getElementById('bmRelated');
       if (relWrap) {
         const others = blogPosts.filter(x => x.id !== post.id);
@@ -4449,8 +5003,10 @@ ${notes}`);
       document.title = VIEW_META.blog.title;
     }
 
+    let globalToastTimer = null;
     function showToastGlobal(msg) {
       const el = document.getElementById('mcToastOverlay');
+      if (!el) return;
       el.textContent = msg;
       el.classList.remove('hidden');
       clearTimeout(globalToastTimer);
@@ -4666,13 +5222,7 @@ ${notes}`);
         $('mcDownPct').value = defaults[prog];
 
         document.querySelectorAll('.mc-tab').forEach(btn => {
-          if (btn.dataset.prog === prog) {
-            btn.classList.add('tab-active');
-            btn.classList.remove('bg-white', 'text-slate-700');
-          } else {
-            btn.classList.remove('tab-active');
-            btn.classList.add('bg-white', 'text-slate-700');
-          }
+          btn.classList.toggle('tab-active', btn.dataset.prog === prog);
         });
 
         $('mcCreditBox').classList.toggle('hidden', prog !== 'conv');
@@ -5008,14 +5558,15 @@ ${notes}`);
     calcRefi();
 
 
-    function applyCustomObmmiRate() {
-      const rEl = document.getElementById('obmmiCustomRate');
-      const tEl = document.getElementById('obmmiCustomTerm');
+    function applyCustomObmmiRate(rateInputId = 'obmmiCustomRate', termInputId = 'obmmiCustomTerm', openRefi = false) {
+      const rEl = document.getElementById(rateInputId);
+      const tEl = document.getElementById(termInputId);
       const newRateEl = document.getElementById('rfNewRate');
       const newTermEl = document.getElementById('rfNewTerm');
       const val = parseFloat(rEl ? rEl.value : '');
       if (newRateEl && !isNaN(val) && val > 0) newRateEl.value = val.toFixed(3);
       if (newTermEl && tEl) newTermEl.value = tEl.value;
+      if (openRefi) navigate('refinance');
       calcRefi();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
@@ -5065,6 +5616,274 @@ ${notes}`);
       window.location.href = `mailto:brandon.burkhardt@gmail.com?subject=${subject}&body=${body}`;
     }
 
+  
+    // ==================== GET STARTED INTAKE QUESTIONNAIRE ====================
+    const GS_DRAFT_KEY = 'bb_intake_draft_v1';
+    const gsState = {
+      goal: '',
+      propertyType: '',
+      reason: '',
+      timeline: '',
+      firstTime: '',
+      military: '',
+      credit: '',
+      income: '',
+      paysRent: '',
+      citizenship: '',
+      marital: ''
+    };
+    let gsCurrentStep = 0;
+
+    function gsGo(step) {
+      gsCurrentStep = step;
+      document.querySelectorAll('.gs-step').forEach(el => {
+        el.classList.toggle('hidden', Number(el.dataset.gsStep) !== step);
+      });
+      const wrap = document.getElementById('gsProgressWrap');
+      if (wrap) {
+        if (step >= 1 && step <= 11) {
+          wrap.classList.remove('hidden');
+          const pct = Math.round((step / 11) * 100);
+          document.getElementById('gsStepLabel').textContent = `Step ${step} of 11`;
+          document.getElementById('gsStepPct').textContent = pct + '%';
+          document.getElementById('gsProgressBar').style.width = pct + '%';
+        } else {
+          wrap.classList.add('hidden');
+        }
+      }
+      if (step === 0) {
+        try {
+          const rb = document.getElementById('gsResumeBtn');
+          if (rb) rb.classList.toggle('hidden', !localStorage.getItem(GS_DRAFT_KEY));
+        } catch (e) {}
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function gsPick(key, val, nextStep) {
+      gsState[key] = val;
+      gsGo(nextStep);
+    }
+
+    function gsPickReason(val) {
+      gsState.reason = val;
+      if (val === 'Tired of Renting') {
+        const yesBtn = document.querySelector('.gs-rent');
+        gsSetRent('Yes', yesBtn);
+      }
+      gsGo(4);
+    }
+
+    function gsMarkActive(btn, groupSel) {
+      document.querySelectorAll(groupSel).forEach(b => {
+        b.classList.remove('border-[#5C2D91]', 'bg-[#5C2D91]/10', 'text-[#5C2D91]');
+        b.classList.add('border-slate-200');
+      });
+      if (btn) {
+        btn.classList.remove('border-slate-200');
+        btn.classList.add('border-[#5C2D91]', 'bg-[#5C2D91]/10', 'text-[#5C2D91]');
+      }
+    }
+
+    function gsSetField(key, val, btn, groupSel) {
+      gsState[key] = val;
+      gsMarkActive(btn, groupSel);
+    }
+
+    function gsSetRent(val, btn) {
+      gsState.paysRent = val;
+      gsMarkActive(btn, '.gs-rent');
+      const wrap = document.getElementById('gsRentAmountWrap');
+      if (wrap) wrap.classList.toggle('hidden', val !== 'Yes');
+    }
+
+    function gsNextFromPersonal() {
+      const err = document.getElementById('gsStep9Error');
+      if (!gsState.citizenship || !gsState.marital) {
+        err.textContent = 'Please select both Citizenship and Marital Status to continue.';
+        err.classList.remove('hidden');
+        return;
+      }
+      err.classList.add('hidden');
+      gsGo(10);
+    }
+
+    function gsCollectPayload() {
+      const v = id => (document.getElementById(id)?.value || '').trim();
+      return {
+        Goal: gsState.goal || 'Not specified',
+        PropertyType: gsState.propertyType || 'Not specified',
+        ReasonForBuying: gsState.reason || 'Not specified',
+        Timeline: gsState.timeline || 'Not specified',
+        FirstTimeBuyer: gsState.firstTime || 'Not specified',
+        MilitaryVA: gsState.military || 'Not specified',
+        Location: v('gsLocation') || 'Not specified',
+        PriceRange: v('gsPrice'),
+        DownPayment: v('gsDown'),
+        CreditRange: gsState.credit || 'Not specified',
+        IncomeType: gsState.income || 'Not specified',
+        PaysRent: gsState.paysRent || 'Not specified',
+        MonthlyRent: gsState.paysRent === 'Yes' ? (v('gsRentAmount') || 'Not provided') : 'N/A',
+        MonthlyDebtPayments: v('gsMonthlyDebt') || 'Not provided',
+        Citizenship: gsState.citizenship || 'Not specified',
+        MaritalStatus: gsState.marital || 'Not specified',
+        Dependents: v('gsDependents') || '0',
+        AdditionalInfo: v('gsNotes') || 'None',
+        Name: v('gsName'),
+        Phone: v('gsPhone'),
+        Email: v('gsEmail'),
+        PreferredContact: v('gsPref') || 'Text Message'
+      };
+    }
+
+    function gsOpenReview() {
+      const err = document.getElementById('gsStep10Error');
+      const name = (document.getElementById('gsName').value || '').trim();
+      const phone = (document.getElementById('gsPhone').value || '').trim();
+      const email = (document.getElementById('gsEmail').value || '').trim();
+      if (!name || !phone || !email) {
+        err.textContent = 'Please enter your Full Name, Phone Number, and Email Address.';
+        err.classList.remove('hidden');
+        return;
+      }
+      err.classList.add('hidden');
+      const data = gsCollectPayload();
+      const rows = [
+        ['Goal', data.Goal, 1],
+        ['Property Type', data.PropertyType, 2],
+        ['Why Buying', data.ReasonForBuying, 3],
+        ['Timeline', data.Timeline, 4],
+        ['First-Time Buyer / VA', `${data.FirstTimeBuyer} / ${data.MilitaryVA}`, 5],
+        ['Area / Price / Down', `${data.Location} · ${data.PriceRange} · ${data.DownPayment}`, 6],
+        ['Credit / Income', `${data.CreditRange} · ${data.IncomeType}`, 7],
+        ['Rent / Monthly Debt', `${data.PaysRent === 'Yes' ? data.MonthlyRent + ' rent' : 'No rent'} · ${data.MonthlyDebtPayments} debt`, 8],
+        ['Citizenship / Marital', `${data.Citizenship} · ${data.MaritalStatus}`, 9],
+        ['Dependents', data.Dependents, 9],
+        ['Additional Info', data.AdditionalInfo, 9],
+        ['Contact', `${data.Name} · ${data.Phone} · ${data.Email} (${data.PreferredContact})`, 10]
+      ];
+      const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      document.getElementById('gsSummaryBox').innerHTML = rows.map(([k, val, step]) =>
+        `<div class="flex items-start justify-between gap-3 px-4 py-2.5 bg-white">
+          <div class="min-w-0">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400">${esc(k)}</div>
+            <div class="text-sm font-medium text-slate-800 break-words">${esc(val)}</div>
+          </div>
+          <button type="button" onclick="gsGo(${step})" class="shrink-0 text-xs font-bold text-[#5C2D91] hover:underline">Edit</button>
+        </div>`
+      ).join('');
+      gsGo(11);
+    }
+
+    function gsSaveDraft(btn) {
+      try {
+        const draft = {
+          step: gsCurrentStep,
+          state: { ...gsState },
+          fields: {
+            gsLocation: document.getElementById('gsLocation')?.value || '',
+            gsPrice: document.getElementById('gsPrice')?.value || '',
+            gsDown: document.getElementById('gsDown')?.value || '',
+            gsRentAmount: document.getElementById('gsRentAmount')?.value || '',
+            gsMonthlyDebt: document.getElementById('gsMonthlyDebt')?.value || '',
+            gsDependents: document.getElementById('gsDependents')?.value || '',
+            gsNotes: document.getElementById('gsNotes')?.value || '',
+            gsName: document.getElementById('gsName')?.value || '',
+            gsPhone: document.getElementById('gsPhone')?.value || '',
+            gsEmail: document.getElementById('gsEmail')?.value || '',
+            gsPref: document.getElementById('gsPref')?.value || 'Text Message'
+          }
+        };
+        localStorage.setItem(GS_DRAFT_KEY, JSON.stringify(draft));
+        if (btn) {
+          const orig = btn.textContent;
+          btn.textContent = 'Draft saved ✓';
+          setTimeout(() => { btn.textContent = orig; }, 1800);
+        }
+      } catch (e) {}
+    }
+
+    function gsLoadDraft() {
+      try {
+        const raw = localStorage.getItem(GS_DRAFT_KEY);
+        if (!raw) return;
+        const draft = JSON.parse(raw);
+        Object.assign(gsState, draft.state || {});
+        if (draft.fields) {
+          Object.entries(draft.fields).forEach(([id, val]) => {
+            const el = document.getElementById(id);
+            if (el) el.value = val;
+          });
+        }
+        const wrap = document.getElementById('gsRentAmountWrap');
+        if (wrap) wrap.classList.toggle('hidden', gsState.paysRent !== 'Yes');
+        gsGo(draft.step || 1);
+      } catch (e) {}
+    }
+
+    function gsReset() {
+      Object.keys(gsState).forEach(k => gsState[k] = '');
+      try { localStorage.removeItem(GS_DRAFT_KEY); } catch (e) {}
+      ['gsLocation','gsRentAmount','gsMonthlyDebt','gsDependents','gsNotes','gsName','gsPhone','gsEmail'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.value = '';
+      });
+      const c = document.getElementById('gsConsent');
+      if (c) c.checked = false;
+      const rw = document.getElementById('gsRentAmountWrap');
+      if (rw) rw.classList.add('hidden');
+      document.querySelectorAll('.gs-ft,.gs-va,.gs-cr,.gs-inc,.gs-rent,.gs-cit,.gs-mar').forEach(b => {
+        b.classList.remove('border-[#5C2D91]', 'bg-[#5C2D91]/10', 'text-[#5C2D91]');
+        b.classList.add('border-slate-200');
+      });
+      gsGo(0);
+    }
+
+    async function gsSubmit(e) {
+      e.preventDefault();
+      const btn = document.getElementById('gsSubmitBtn');
+      const err = document.getElementById('gsError');
+      const consent = document.getElementById('gsConsent');
+      if (!consent || !consent.checked) {
+        err.textContent = 'Please check the box agreeing to the terms before submitting.';
+        err.classList.remove('hidden');
+        return;
+      }
+      err.classList.add('hidden');
+      const data = gsCollectPayload();
+      const payload = {
+        _subject: `New Loan Questionnaire: ${data.Name}`,
+        _template: 'table',
+        _captcha: 'false',
+        ...data,
+        ConsentAgreed: 'Yes'
+      };
+      btn.disabled = true;
+      btn.textContent = 'Submitting...';
+      try {
+        const res = await fetch('https://formsubmit.co/ajax/brandon.burkhardt@gmail.com', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        if (!res.ok) throw new Error('Form service unavailable');
+        try { localStorage.removeItem(GS_DRAFT_KEY); } catch (ex) {}
+        document.getElementById('gsDoneMsg').textContent = 'Your answers were emailed straight to Brandon. I will review them and reach out shortly with tailored options.';
+        gsGo(12);
+      } catch (ex) {
+        const bodyLines = Object.entries(data).map(([k, v]) => `${k}: ${v}`).join('\n');
+        const mailto = `mailto:brandon.burkhardt@gmail.com?subject=${encodeURIComponent(payload._subject)}&body=${encodeURIComponent(bodyLines)}`;
+        document.getElementById('gsDoneMsg').innerHTML = `Your browser couldn't reach the auto-email service, so <a href="${mailto}" class="text-[#5C2D91] font-bold underline">click here to send via your email app</a>—or jump straight to the official loanDepot application below.`;
+        gsGo(12);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Submit Questionnaire';
+      }
+    }
+    try {
+      const rb = document.getElementById('gsResumeBtn');
+      if (rb && localStorage.getItem(GS_DRAFT_KEY)) rb.classList.remove('hidden');
+    } catch (e) {}
   </script>
 
 </body></html>
