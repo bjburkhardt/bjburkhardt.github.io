@@ -14,11 +14,11 @@ seoDesc: >-
   a $100K Airbnb tax return puzzle, and check late December 2026 real rates.
 focusKw: self-employed mortgage
 ---
-*Script from todays client email and video:*
+# *Script from today's client email and video:*
 
 Hey y'all, welcome back! Today I’ve got a quick tip that could lower your monthly payment without touching your mortgage rate, a wild self-employed mortgage story that took 18 months of credit card statements to pull off, the latest real-world interest rates from [Optimal Blue](https://www2.optimalblue.com/obmmi), and a quick thought heading into the new year about why I actually do this job.
 
-#### 🏡 FIRST — Your Homeowner Tip:
+## 🏡 FIRST — Your Homeowner Tip:
 
 **Shop your homeowners insurance once a year—don’t just let it auto-renew.**
 
@@ -27,7 +27,7 @@ Hey y'all, welcome back! Today I’ve got a quick tip that could lower your mont
 - Reach out to an insurance broker—someone who can shop 15 or 20 different carriers at once—and have them run your home and auto side by side. Even saving $500 to $1,000 a year lowers your monthly payment right away without touching your interest rate or refinancing. (And if you need a solid local broker, call me and I’ll connect you.)
 - And of course, my constant reminder: did you file your [Texas Homestead Exemption](https://comptroller.texas.gov/taxes/property-tax/exemptions/residence-faq.php)?
 
-#### 🔥 Now for a Wild Mortgage Success Story: The $100K Airbnb Tax Return Puzzle
+## 🔥 Now for a Wild Mortgage Success Story: The $100K Airbnb Tax Return Puzzle
 
 If you are self-employed, pay close attention to this one.
 
@@ -40,7 +40,7 @@ If you are self-employed, pay close attention to this one.
 - Once we proved those weren't ongoing expenses, their qualifying income was right back in line—DONE, we got them in their first real home!
 - **The takeaway:** If you're self-employed and someone tells you "no" just by glancing at your taxes, don't assume it's over. Sometimes it just takes someone willing to do the actual homework of understanding your business and overall financial picture better!
 
-#### 📈 Next Up: Real-World Rates for Late December 2026
+## 📈 Next Up: Real-World Rates for Late December 2026
 
 *Quick note BEFORE I say anything about rates:* If you have any questions about the rate market or want a more personalized rate quote, call me! I can run some scenarios anytime without an application or credit pull!
 
@@ -54,7 +54,7 @@ Let’s look at where actual mortgage rates are sitting right now. As always, th
 
 Here’s the quick math: if you’re currently sitting in the high 7s or 8s, give me a call and let’s run a side-by-side to see if a refinance makes sense. And if you’re sitting on a great low rate from a few years ago, don't let anyone touch that first mortgage just to get cash for debt or renovations—let’s look at a HELOC or [home equity loan option](https://www.loandepot.com/home-loans/home-equity-loan/) instead.
 
-#### 🎯 Before I Sign Off: A Quick Note on Mission vs. Goals
+## 🎯 Before I Sign Off: A Quick Note on Mission vs. Goals
 
 I want to leave you with something that’s been on my mind as we head into this new year.
 
@@ -72,7 +72,7 @@ That’s really what this job is about for me—helping lift the real weight fam
 
 That’s why I do the hard work behind the scenes, and that’s why I’m so pumped to be here at [loanDepot](https://www.loandepot.com/loan-officers/bburkhardt/) with the tools and loan options to actually back up that mission.
 
-#### 🏁 Wrapping Up
+## 🏁 Wrapping Up
 
 If you have any mortgage or financial questions at all, give me a call—I’d love to help you out or at least point you in the right direction.
 
