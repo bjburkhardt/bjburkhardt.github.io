@@ -3,6 +3,13 @@ title: WilCo rents went up 5%. Guess what home prices did?
 category: Homebuying
 date: 2026-12-30
 slug: central-texas-housing-market-december-2026
+excerpt: >-
+  Skip the rate talk for a minute—let’s look at who actually holds the leverage
+  in Central Texas right now. With 71% of Austin-area homes selling under list
+  price and Williamson County rents jumping 5% as rental inventory plunges, the
+  balance of power between renters and buyers is shifting fast. Here’s what the
+  latest Austin, Williamson County, and Leander numbers mean for your 2027 game
+  plan.
 seoTitle: >-
   Why 71% of Austin Homes Sell Under List—and Why Williamson County Renters Are
   Losing Leverage
@@ -10,6 +17,7 @@ seoDesc: >-
   71% of Austin-area homes are selling under list price while Williamson County
   rents jumped 5%. Here’s what the late-2026 numbers mean for Leander buyers.
   (153 characters)
+focusKw: Central Texas real estate market
 ---
 Hey y'all, welcome back!
 
