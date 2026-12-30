@@ -29,13 +29,32 @@ def parse_frontmatter(raw: str) -> tuple[dict[str, str], str]:
     if not m:
         return {}, raw.strip()
     meta: dict[str, str] = {}
-    for line in m.group(1).splitlines():
-        kv = re.match(r"^([A-Za-z0-9_]+)\s*:\s*(.*)$", line)
+    lines = m.group(1).splitlines()
+    i = 0
+    while i < len(lines):
+        kv = re.match(r"^([A-Za-z0-9_-]+)\s*:\s*(.*)$", lines[i])
         if kv:
+            key = kv.group(1).strip()
             val = kv.group(2).strip()
+            if re.match(r"^[>|][-+0-9]*$", val):
+                is_literal = val.startswith("|")
+                block: list[str] = []
+                i += 1
+                while i < len(lines) and (re.match(r"^[ \t]+", lines[i]) or lines[i].strip() == ""):
+                    block.append(re.sub(r"^[ \t]+", "", lines[i]))
+                    i += 1
+                while block and block[-1] == "":
+                    block.pop()
+                if is_literal:
+                    val = "\n".join(block).strip()
+                else:
+                    val = re.sub(r"\s+", " ", " ".join(block)).strip()
+                meta[key] = val
+                continue
             if (val.startswith('"') and val.endswith('"')) or (val.startswith("'") and val.endswith("'")):
                 val = val[1:-1].replace('\\"', '"').replace("\\'", "'")
-            meta[kv.group(1)] = val
+            meta[key] = val
+        i += 1
     return meta, m.group(2).strip()
 
 
