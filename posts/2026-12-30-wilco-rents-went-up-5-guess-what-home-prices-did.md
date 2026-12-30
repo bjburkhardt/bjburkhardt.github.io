@@ -71,7 +71,7 @@ Whether you’re tired of lease renewals in Williamson County or you already own
 
 [Book a Free Mortgage Strategy Call](https://bookings.cloud.microsoft/bookwithme/user/5f343589fcd0452d8298f276ba52e118%40loandepot.com?anonymous&ismsaljsauthenabled) — Let’s look at real local numbers (resale vs. new construction) with zero pressure.
 
-Or just [call](tel:5125853153)/[text](sms:5125853153?body=Hi%20Brandon%2C%20I%20have%20a%20mortgage%20question) me directly at [(512) 585-3153](tel:5125853153).
+Or just [call](tel:5125853153) / [text](sms:5125853153?body=Hi%20Brandon%2C%20I%20have%20a%20mortgage%20question) me directly at [(512) 585-3153](tel:5125853153).
 
 Or email me at [bburkhardt@loandepot.com](mailto:bburkhardt@loandepot.com).
 
