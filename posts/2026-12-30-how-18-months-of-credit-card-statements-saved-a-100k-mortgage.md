@@ -1,7 +1,7 @@
 ---
 title: How 18 months of credit card statements saved a $100K mortgage
 category: Self-Employed & Income
-date: 2026-12-30
+date: 2027-01-01
 excerpt: >-
   A quick tip that can lower your monthly payment without touching your mortgage
   rate, a wild self-employed deal that took 18 months of credit card statements
