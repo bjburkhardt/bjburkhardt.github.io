@@ -4,7 +4,7 @@ title: >-
   & Big Personal News
 category: Rates & Market
 date: 2026-12-26
-slug: weeklycoffeeupdate1
+slug: weekly-coffee-update-1
 excerpt: >-
   By Brandon Burkhardt | Central Texas, Leander & North Austin Mortgage
   Consultant
