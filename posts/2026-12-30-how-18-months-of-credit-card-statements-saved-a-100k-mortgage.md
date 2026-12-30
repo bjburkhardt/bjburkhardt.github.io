@@ -16,6 +16,8 @@ focusKw: self-employed mortgage
 ---
 # *Script from today's client email and video:*
 
+*See videos here: [https://www.youtube.com/@teamburkhardt](https://www.youtube.com/@teamburkhardt)*
+
 Hey y'all, welcome back! Today I’ve got a quick tip that could lower your monthly payment without touching your mortgage rate, a wild self-employed mortgage story that took 18 months of credit card statements to pull off, the latest real-world interest rates from [Optimal Blue](https://www2.optimalblue.com/obmmi), and a quick thought heading into the new year about why I actually do this job.
 
 ## 🏡 FIRST — Your Homeowner Tip:
