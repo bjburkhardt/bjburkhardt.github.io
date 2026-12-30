@@ -23,6 +23,8 @@ focusKw: Central Texas mortgage update
 ---
 **By Brandon Burkhardt | Central Texas, Leander &amp; North Austin Mortgage Consultant**
 
+Image
+
 Before we close out the year and step into 2027, I wanted to share a quick roundup for homeowners and buyers across Central Texas—starting with two simple year-end reminders, followed by my all-time favorite mortgage success story, a real-world look at December 2026 interest rates, and a big personal update on where I’m hanging my hat next.
 
 ### Two Quick Year-End Reminders for Homeowners
