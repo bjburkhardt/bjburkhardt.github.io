@@ -19,7 +19,7 @@ seoDesc: >-
   (153 characters)
 focusKw: Central Texas real estate market
 ---
-Hey y'all, welcome back!
+# Hey y'all, welcome back!
 
 Usually, when we talk about the housing market, everybody immediately jumps straight to interest rates. Today? We’re skipping rates completely and talking about something just as important in Central Texas right now: supply, demand, and pure negotiating leverage.
 
@@ -27,7 +27,7 @@ Because if you look closely at the late-2026 numbers across the Austin metro, Wi
 
 ## **1. Over 71% of Austin-Area Homes Are Selling Under List Price**
 
-According to the \[December 24, 2026 Austin Market Update from Team Price Real Estate\], 71.18% of all sold homes in the Austin Area MLS closed under list price. Let that sink in for a second. Nearly three out of every four sellers accepted less than they were asking, while only 9.94% sold over list.
+According to the [December 24, 2026 Austin Market Update from Team Price Real Estate](https://teamprice.com/articles/austin-city-home-inventory-up-listings-down-december-2026), 71.18% of all sold homes in the Austin Area MLS closed under list price. Let that sink in for a second. Nearly three out of every four sellers accepted less than they were asking, while only 9.94% sold over list.
 
 Supply is giving buyers breathing room across the board:
 
@@ -69,7 +69,7 @@ You don’t have to time the exact bottom of the market—you just have to recog
 
 Whether you’re tired of lease renewals in Williamson County or you already own a home and want to track your equity heading into the new year, let’s keep it simple:
 
-\[[Book a Free Mortgage Strategy Call](https://bookings.cloud.microsoft/bookwithme/user/5f343589fcd0452d8298f276ba52e118%40loandepot.com?anonymous&ismsaljsauthenabled)\] — Let’s look at real local numbers (resale vs. new construction) with zero pressure.
+[Book a Free Mortgage Strategy Call](https://bookings.cloud.microsoft/bookwithme/user/5f343589fcd0452d8298f276ba52e118%40loandepot.com?anonymous&ismsaljsauthenabled) — Let’s look at real local numbers (resale vs. new construction) with zero pressure.
 
 Or just [call](tel:5125853153)/[text](sms:5125853153?body=Hi%20Brandon%2C%20I%20have%20a%20mortgage%20question) me directly at [(512) 585-3153](tel:5125853153).
 
